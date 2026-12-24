@@ -1,5 +1,5 @@
 {
- "id": "35ab87ad-bd6d-4fdd-9436-4ad4fe32891c",
+ "id": "d26cf7b3-3602-4f8b-a8dc-6159c74f142d",
  "revision": 0,
  "last_node_id": 11,
  "last_link_id": 18,
@@ -8,12 +8,12 @@
    "id": 1,
    "type": "HimeCHARACTERSUPERLIGHT_subject",
    "pos": [
-    20,
-    90
+    100,
+    130
    ],
    "size": [
-    400,
-    420.0000000000001
+    300,
+    620
    ],
    "flags": {},
    "order": 0,
@@ -142,18 +142,20 @@
     "HAIR": "",
     "hair_color": "long orange hair",
     "hair_style": "hime cut with blunt bangs and very short sidelocks"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 2,
    "type": "HimeCHARACTERSUPERLIGHT_face",
    "pos": [
-    20,
-    570.0000000000001
+    450,
+    130
    ],
    "size": [
-    400,
-    572
+    300,
+    620
    ],
    "flags": {},
    "order": 1,
@@ -326,18 +328,20 @@
     "make_up": "black eyeliner, red eyeshadow and red lips",
     "face_jewelry": "crescent earrings",
     "nails": "long black nails"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 3,
    "type": "HimeCHARACTERSUPERLIGHT_body",
    "pos": [
-    20,
-    1202
+    800,
+    130
    ],
    "size": [
-    400,
-    616
+    300,
+    620
    ],
    "flags": {},
    "order": 2,
@@ -530,18 +534,20 @@
     "GENITALS": "",
     "genitals": "a fat mons pussy with orange pubic hair",
     "anus": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 4,
    "type": "HimeCHARACTERSUPERLIGHT_outfit",
    "pos": [
-    460,
-    90
+    100,
+    830
    ],
    "size": [
-    400,
-    626
+    300,
+    630
    ],
    "flags": {},
    "order": 3,
@@ -726,18 +732,20 @@
     "head_wear": "",
     "face_wear": "",
     "neck_wear": "black ribbon choker"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 5,
    "type": "HimeCHARACTERSUPERLIGHT_top",
    "pos": [
-    460,
-    776
+    450,
+    830
    ],
    "size": [
-    400,
-    214
+    300,
+    630
    ],
    "flags": {},
    "order": 4,
@@ -810,18 +818,20 @@
     "TOP": "",
     "upperbody_wear": "open black leather jacket over a red shirt tied above the navel, large cleavage",
     "hand_wear": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 6,
    "type": "HimeCHARACTERSUPERLIGHT_bottom",
    "pos": [
-    460,
-    1050
+    800,
+    830
    ],
    "size": [
-    400,
-    312
+    300,
+    630
    ],
    "flags": {},
    "order": 5,
@@ -926,18 +936,20 @@
     "legwear": "",
     "SHOES": "",
     "feet_wear": "black ankle boots with heels"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 7,
    "type": "HimeCHARACTERassembleSUPERLIGHT",
    "pos": [
-    960,
-    90
+    1150,
+    130
    ],
    "size": [
-    377.68515625,
-    416
+    300,
+    780
    ],
    "flags": {},
    "order": 6,
@@ -1080,18 +1092,20 @@
    ],
    "widgets_values_named": {
     "character_name": "My_Character"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 8,
    "type": "HimeCHARACTERloader",
    "pos": [
-    1377.68515625,
-    90
+    1500,
+    130
    ],
    "size": [
-    270,
-    78
+    300,
+    80
    ],
    "flags": {},
    "order": 7,
@@ -1133,18 +1147,20 @@
    ],
    "widgets_values_named": {
     "file_name": "/redHime_superlight.txt"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 9,
    "type": "PreviewImage",
    "pos": [
-    1377.68515625,
-    228
+    1500,
+    290
    ],
    "size": [
     300,
-    380
+    620
    ],
    "flags": {},
    "order": 8,
@@ -1167,18 +1183,20 @@
    ],
    "properties": {
     "Node name for S&R": "PreviewImage"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 10,
    "type": "HimeCHARACTERcomposerSUPERLIGHT",
    "pos": [
-    1717.68515625,
-    90
+    1850,
+    130
    ],
    "size": [
-    400,
-    772
+    300,
+    780
    ],
    "flags": {},
    "order": 9,
@@ -1427,17 +1445,19 @@
     "SHOES": "assembled",
     "UNSORTED_PROMPT": "none",
     "additional_prompt": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 11,
    "type": "Note",
    "pos": [
-    2217.68515625,
-    90
+    2450,
+    130
    ],
    "size": [
-    380,
+    300,
     260
    ],
    "flags": {},
@@ -1605,36 +1625,24 @@
  "groups": [
   {
    "id": 1,
-   "title": "CHARACTER SUPER-LIGHT: choose the tags",
+   "title": "HimeCHARACTER SUPER-LIGHT",
    "bounding": [
     0,
     0,
-    890,
-    1868
+    2250,
+    1560
    ],
-   "color": "#8a3b3b",
+   "color": "#3f789e",
    "flags": {}
   },
   {
    "id": 2,
-   "title": "CHARACTER: save, load, compose",
-   "bounding": [
-    940,
-    0,
-    1207.68515625,
-    912
-   ],
-   "color": "#8a3b3b",
-   "flags": {}
-  },
-  {
-   "id": 3,
    "title": "HOW TO USE",
    "bounding": [
-    2197.68515625,
+    2350,
     0,
-    430,
-    400
+    500,
+    490
    ],
    "color": "#555",
    "flags": {}

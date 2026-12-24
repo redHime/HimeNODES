@@ -1,19 +1,19 @@
 {
- "id": "287dff17-257c-4cd5-8839-99dab0cc82e1",
+ "id": "855947f7-9ce3-4b38-ad77-26d85261ba38",
  "revision": 0,
- "last_node_id": 35,
- "last_link_id": 65,
+ "last_node_id": 37,
+ "last_link_id": 67,
  "nodes": [
   {
    "id": 1,
    "type": "HimeCHARACTERgeneral",
    "pos": [
-    20,
-    90
+    100,
+    1960
    ],
    "size": [
-    400,
-    524
+    300,
+    700
    ],
    "flags": {},
    "order": 0,
@@ -222,18 +222,20 @@
     "body_weight": "curvy",
     "body_height": "none",
     "bodyshape_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 2,
    "type": "HimeCHARACTERhair",
    "pos": [
-    20,
-    674
+    450,
+    1960
    ],
    "size": [
-    400,
-    668
+    300,
+    700
    ],
    "flags": {},
    "order": 1,
@@ -514,18 +516,20 @@
     "mustache": "none",
     "sideburns": "none",
     "facial_hair_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 3,
    "type": "HimeCHARACTERface",
    "pos": [
-    460,
-    90
+    800,
+    1960
    ],
    "size": [
-    400,
-    692
+    300,
+    700
    ],
    "flags": {},
    "order": 2,
@@ -818,18 +822,20 @@
     "face_scar": "none",
     "face_mole": "none",
     "face_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 4,
    "type": "HimeCHARACTERstyling",
    "pos": [
-    460,
-    842
+    1150,
+    1960
    ],
    "size": [
-    400,
-    572
+    300,
+    700
    ],
    "flags": {},
    "order": 3,
@@ -1062,18 +1068,20 @@
     "fingernails": "long_fingernails",
     "nails_colors": "black_nails",
     "nails_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 5,
    "type": "HimeCHARACTERbody",
    "pos": [
-    900,
-    90
+    1500,
+    1960
    ],
    "size": [
-    400,
-    670
+    300,
+    700
    ],
    "flags": {},
    "order": 4,
@@ -1338,18 +1346,20 @@
     "thighs": "none",
     "legs": "none",
     "legs_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 6,
    "type": "HimeCHARACTERdress",
    "pos": [
-    900,
-    820
+    100,
+    2740
    ],
    "size": [
-    400,
-    812
+    300,
+    1460
    ],
    "flags": {},
    "order": 5,
@@ -1702,18 +1712,20 @@
     "coat_trims": "none",
     "raincoat_variations": "none",
     "overcoat_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 7,
    "type": "HimeCHARACTERheadwear",
    "pos": [
-    1340,
-    90
+    450,
+    2740
    ],
    "size": [
-    400,
-    1028
+    300,
+    1460
    ],
    "flags": {},
    "order": 6,
@@ -2174,18 +2186,20 @@
     "scarf_color": "none",
     "necklaces": "none",
     "neck_wear_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 8,
    "type": "HimeCHARACTERupperwear",
    "pos": [
-    1340,
-    1178
+    800,
+    2740
    ],
    "size": [
-    400,
-    1458
+    300,
+    1460
    ],
    "flags": {},
    "order": 7,
@@ -2878,18 +2892,20 @@
     "sleeves_style": "none",
     "sleeves_trim": "none",
     "upperbody_wear_notes": "tied_shirt, leather_jacket, cleavage, midriff"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 9,
    "type": "HimeCHARACTERlowerwear",
    "pos": [
-    1780,
-    90
+    1150,
+    2740
    ],
    "size": [
-    400,
-    1458
+    300,
+    1460
    ],
    "flags": {},
    "order": 8,
@@ -3582,18 +3598,20 @@
     "footwear_color_details": "none",
     "footwear_brands": "none",
     "feet_wear_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 10,
    "type": "HimeCHARACTERsexy",
    "pos": [
-    1780,
-    1608
+    1500,
+    2740
    ],
    "size": [
-    400,
-    1226
+    300,
+    1460
    ],
    "flags": {},
    "order": 9,
@@ -4102,18 +4120,20 @@
     "ANUS": "",
     "anus": "none",
     "ass_nsfw_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 11,
    "type": "HimeCHARACTERassemble",
    "pos": [
-    2280,
-    90
+    1850,
+    1960
    ],
    "size": [
-    342.427734375,
-    756
+    300,
+    1180
    ],
    "flags": {},
    "order": 10,
@@ -4375,18 +4395,20 @@
    ],
    "widgets_values_named": {
     "character_name": "My_Character"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 12,
    "type": "HimeCHARACTERloader",
    "pos": [
-    2662.427734375,
-    90
+    2200,
+    1960
    ],
    "size": [
-    270,
-    78
+    300,
+    80
    ],
    "flags": {},
    "order": 11,
@@ -4428,18 +4450,20 @@
    ],
    "widgets_values_named": {
     "file_name": "/redHime_full.txt"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 13,
    "type": "PreviewImage",
    "pos": [
-    2662.427734375,
-    228
+    2200,
+    2120
    ],
    "size": [
     300,
-    380
+    1020
    ],
    "flags": {},
    "order": 12,
@@ -4462,17 +4486,19 @@
    ],
    "properties": {
     "Node name for S&R": "PreviewImage"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 14,
    "type": "HimeCHARACTERcomposer",
    "pos": [
-    3002.427734375,
-    90
+    2550,
+    1960
    ],
    "size": [
-    400,
+    300,
     1180
    ],
    "flags": {},
@@ -4807,7 +4833,7 @@
      "name": "character",
      "type": "STRING",
      "links": [
-      52
+      53
      ]
     }
    ],
@@ -4928,18 +4954,20 @@
     "ANUS": "none",
     "UNSORTED_PROMPT": "none",
     "additional_prompt": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 15,
    "type": "HimeSCENEcomposition",
    "pos": [
-    3502.427734375,
-    90
+    100,
+    660
    ],
    "size": [
-    400,
-    802
+    300,
+    970
    ],
    "flags": {},
    "order": 14,
@@ -5276,18 +5304,20 @@
     "diegetic_censorship": "none",
     "convenient_censorship": "none",
     "censorship_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 16,
    "type": "HimeSCENEsubject",
    "pos": [
-    3502.427734375,
-    952
+    450,
+    660
    ],
    "size": [
-    400,
-    724
+    300,
+    970.0000000000002
    ],
    "flags": {},
    "order": 15,
@@ -5600,18 +5630,20 @@
     "character_focus": "none",
     "nonhuman_focus": "none",
     "subject_focus_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 17,
    "type": "HimeSCENEstyle",
    "pos": [
-    3942.427734375,
-    90
+    800,
+    660
    ],
    "size": [
-    400,
-    604
+    300,
+    970
    ],
    "flags": {},
    "order": 16,
@@ -5864,18 +5896,20 @@
     "palette_character": "none",
     "color_theory": "none",
     "color_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 18,
    "type": "HimeSCENEpose",
    "pos": [
-    3942.427734375,
-    754
+    1150,
+    660
    ],
    "size": [
-    400,
-    892
+    300,
+    970
    ],
    "flags": {},
    "order": 17,
@@ -6272,18 +6306,20 @@
     "adult_gesture": "none",
     "other_gesture": "none",
     "gesture_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 19,
    "type": "HimeSCENEpositioning",
    "pos": [
-    4382.427734375,
-    90
+    1500,
+    660
    ],
    "size": [
-    400,
-    580
+    300,
+    970
    ],
    "flags": {},
    "order": 18,
@@ -6524,18 +6560,20 @@
     "hugging": "none",
     "carrying": "none",
     "interaction_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 20,
    "type": "HimeSCENEnsfw",
    "pos": [
-    4382.427734375,
-    730
+    1850,
+    660
    ],
    "size": [
-    400,
-    964
+    300,
+    970
    ],
    "flags": {},
    "order": 19,
@@ -6968,18 +7006,20 @@
     "misc": "none",
     "extreme": "none",
     "fetishes_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 21,
    "type": "HimeSCENEambient",
    "pos": [
-    4822.427734375,
-    90
+    2200,
+    660
    ],
    "size": [
-    400,
-    850
+    300,
+    970
    ],
    "flags": {},
    "order": 20,
@@ -7340,18 +7380,20 @@
     "postprocessing": "none",
     "silhouette_effect": "none",
     "effects_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 22,
    "type": "HimeSCENEassemble",
    "pos": [
-    5322.427734375,
-    90
+    2550,
+    660
    ],
    "size": [
-    275.71875,
-    256
+    300,
+    970
    ],
    "flags": {},
    "order": 21,
@@ -7438,18 +7480,20 @@
    ],
    "widgets_values_named": {
     "scene_name": "My_Scene"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 23,
    "type": "HimeSCENEloader",
    "pos": [
-    5638.146484375,
-    90
+    2900,
+    660
    ],
    "size": [
-    270,
-    58
+    300,
+    60
    ],
    "flags": {},
    "order": 22,
@@ -7483,18 +7527,20 @@
    ],
    "widgets_values_named": {
     "file_name": "None"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 24,
    "type": "HimeSCENEcomposer",
    "pos": [
-    5638.146484375,
-    208
+    2900,
+    800
    ],
    "size": [
-    275.71875,
-    370
+    300,
+    830
    ],
    "flags": {},
    "order": 23,
@@ -7584,7 +7630,7 @@
      "name": "composition",
      "type": "STRING",
      "links": [
-      53
+      54
      ]
     },
     {
@@ -7592,7 +7638,7 @@
      "name": "subject",
      "type": "STRING",
      "links": [
-      54
+      55
      ]
     },
     {
@@ -7600,7 +7646,7 @@
      "name": "style",
      "type": "STRING",
      "links": [
-      59
+      60
      ]
     },
     {
@@ -7608,7 +7654,7 @@
      "name": "pose",
      "type": "STRING",
      "links": [
-      55
+      56
      ]
     },
     {
@@ -7616,7 +7662,7 @@
      "name": "positioning",
      "type": "STRING",
      "links": [
-      56
+      57
      ]
     },
     {
@@ -7624,7 +7670,7 @@
      "name": "nsfw",
      "type": "STRING",
      "links": [
-      57
+      58
      ]
     },
     {
@@ -7632,7 +7678,7 @@
      "name": "ambient",
      "type": "STRING",
      "links": [
-      58
+      59
      ]
     }
    ],
@@ -7668,21 +7714,114 @@
     "positioning": "assembled",
     "nsfw": "assembled",
     "ambient": "assembled"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 25,
-   "type": "HimeSTRENGTH",
+   "type": "CheckpointLoaderSimple",
    "pos": [
-    6013.865234375,
-    90
+    100,
+    130
    ],
    "size": [
-    400,
-    1102
+    300,
+    100
    ],
    "flags": {},
    "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "ckpt_name",
+     "name": "ckpt_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "ckpt_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      48
+     ]
+    },
+    {
+     "localized_name": "CLIP",
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      46,
+      47
+     ]
+    },
+    {
+     "localized_name": "VAE",
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      45,
+      49
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CheckpointLoaderSimple"
+   },
+   "widgets_values": [
+    "YOUR_ILLUSTRIOUS_MODEL.safetensors"
+   ],
+   "widgets_values_named": {
+    "ckpt_name": "YOUR_ILLUSTRIOUS_MODEL.safetensors"
+   },
+   "color": "#323",
+   "bgcolor": "#535"
+  },
+  {
+   "id": 26,
+   "type": "Note",
+   "pos": [
+    450,
+    130
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 25,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "MODEL\nLoad Checkpoint shows a placeholder: choose your own Illustrious (SDXL) checkpoint.\n\nPress RUN to generate."
+   ],
+   "widgets_values_named": {
+    "text": "MODEL\nLoad Checkpoint shows a placeholder: choose your own Illustrious (SDXL) checkpoint.\n\nPress RUN to generate."
+   },
+   "color": "#323",
+   "bgcolor": "#535"
+  },
+  {
+   "id": 27,
+   "type": "HimeSTRENGTH",
+   "pos": [
+    3500,
+    130
+   ],
+   "size": [
+    400,
+    1400
+   ],
+   "flags": {},
+   "order": 26,
    "mode": 0,
    "inputs": [
     {
@@ -7711,7 +7850,7 @@
      "widget": {
       "name": "text_1"
      },
-     "link": 59
+     "link": 60
     },
     {
      "localized_name": "enable_1",
@@ -8010,7 +8149,7 @@
      "name": "full_prompt",
      "type": "STRING",
      "links": [
-      60
+      61
      ]
     }
    ],
@@ -8119,21 +8258,76 @@
     "text_10": "",
     "enable_10": false,
     "strength_10": 1
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
-   "id": 26,
-   "type": "HimePOSITIVEillustrious",
+   "id": 28,
+   "type": "CLIPTextEncode",
    "pos": [
-    6453.865234375,
-    90
+    3950,
+    130
    ],
    "size": [
-    427.8541015625,
-    1222
+    400,
+    90
    ],
    "flags": {},
-   "order": 25,
+   "order": 27,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 46
+    },
+    {
+     "localized_name": "text",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": 63
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "CONDITIONING",
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      50
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    ""
+   ],
+   "widgets_values_named": {
+    "text": ""
+   },
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 29,
+   "type": "HimePOSITIVEillustrious",
+   "pos": [
+    3950,
+    300
+   ],
+   "size": [
+    400,
+    1230
+   ],
+   "flags": {},
+   "order": 28,
    "mode": 0,
    "inputs": [
     {
@@ -8222,7 +8416,7 @@
      "widget": {
       "name": "composition"
      },
-     "link": 53
+     "link": 54
     },
     {
      "localized_name": "composition_status",
@@ -8242,7 +8436,7 @@
      "widget": {
       "name": "subject"
      },
-     "link": 54
+     "link": 55
     },
     {
      "localized_name": "subject_status",
@@ -8262,7 +8456,7 @@
      "widget": {
       "name": "style"
      },
-     "link": 60
+     "link": 61
     },
     {
      "localized_name": "style_status",
@@ -8282,7 +8476,7 @@
      "widget": {
       "name": "character"
      },
-     "link": 52
+     "link": 53
     },
     {
      "localized_name": "character_status",
@@ -8302,7 +8496,7 @@
      "widget": {
       "name": "pose"
      },
-     "link": 55
+     "link": 56
     },
     {
      "localized_name": "pose_status",
@@ -8322,7 +8516,7 @@
      "widget": {
       "name": "positioning"
      },
-     "link": 56
+     "link": 57
     },
     {
      "localized_name": "positioning_status",
@@ -8342,7 +8536,7 @@
      "widget": {
       "name": "nsfw"
      },
-     "link": 57
+     "link": 58
     },
     {
      "localized_name": "nsfw_status",
@@ -8362,7 +8556,7 @@
      "widget": {
       "name": "ambient"
      },
-     "link": 58
+     "link": 59
     },
     {
      "localized_name": "ambient_status",
@@ -8401,7 +8595,7 @@
      "name": "complete_prompt",
      "type": "STRING",
      "links": [
-      61
+      63
      ]
     },
     {
@@ -8409,7 +8603,7 @@
      "name": "for_negative",
      "type": "STRING",
      "links": [
-      62
+      64
      ]
     }
    ],
@@ -8471,21 +8665,76 @@
     "ambient_status": "only positive",
     "extra": "",
     "extra_status": "only positive"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
-   "id": 27,
-   "type": "HimeNEGATIVE",
+   "id": 30,
+   "type": "CLIPTextEncode",
    "pos": [
-    6921.7193359375,
-    90
+    4400,
+    130
    ],
    "size": [
     400,
-    602
+    90
    ],
    "flags": {},
-   "order": 26,
+   "order": 29,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 47
+    },
+    {
+     "localized_name": "text",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": 52
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "CONDITIONING",
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      51
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    ""
+   ],
+   "widgets_values_named": {
+    "text": ""
+   },
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 31,
+   "type": "HimeNEGATIVE",
+   "pos": [
+    4400,
+    300
+   ],
+   "size": [
+    400,
+    1230
+   ],
+   "flags": {},
+   "order": 30,
    "mode": 0,
    "inputs": [
     {
@@ -8493,7 +8742,7 @@
      "name": "from_positive",
      "shape": 7,
      "type": "STRING",
-     "link": 62
+     "link": 64
     },
     {
      "localized_name": "tidy_tags",
@@ -8610,7 +8859,7 @@
      "name": "complete_prompt",
      "type": "STRING",
      "links": [
-      51
+      52
      ]
     }
    ],
@@ -8642,83 +8891,87 @@
     "negative_3": "",
     "negative_3_active": false,
     "positive_strength": 0.95
-   }
+   },
+   "color": "#322",
+   "bgcolor": "#533"
   },
   {
-   "id": 28,
-   "type": "CheckpointLoaderSimple",
+   "id": 32,
+   "type": "LoadImage",
    "pos": [
-    7421.7193359375,
-    90
+    5100,
+    130
    ],
    "size": [
-    270,
-    98
+    400,
+    560
    ],
    "flags": {},
-   "order": 27,
-   "mode": 0,
+   "order": 31,
+   "mode": 4,
    "inputs": [
     {
-     "localized_name": "ckpt_name",
-     "name": "ckpt_name",
+     "localized_name": "image",
+     "name": "image",
      "type": "COMBO",
      "widget": {
-      "name": "ckpt_name"
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choose file to upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
      },
      "link": null
     }
    ],
    "outputs": [
     {
-     "localized_name": "MODEL",
-     "name": "MODEL",
-     "type": "MODEL",
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
      "links": [
-      47
+      62
      ]
     },
     {
-     "localized_name": "CLIP",
-     "name": "CLIP",
-     "type": "CLIP",
-     "links": [
-      45,
-      46
-     ]
-    },
-    {
-     "localized_name": "VAE",
-     "name": "VAE",
-     "type": "VAE",
-     "links": [
-      48
-     ]
+     "localized_name": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": null
     }
    ],
    "properties": {
-    "Node name for S&R": "CheckpointLoaderSimple"
+    "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "YOUR_ILLUSTRIOUS_MODEL.safetensors"
+    "example.png",
+    "image"
    ],
    "widgets_values_named": {
-    "ckpt_name": "YOUR_ILLUSTRIOUS_MODEL.safetensors"
-   }
+    "image": "example.png",
+    "upload": "image"
+   },
+   "color": "#233",
+   "bgcolor": "#355"
   },
   {
-   "id": 29,
+   "id": 33,
    "type": "HimeLATENT",
    "pos": [
-    7421.7193359375,
-    248
+    5550,
+    130
    ],
    "size": [
-    292.595703125,
-    214
+    400,
+    220
    ],
    "flags": {},
-   "order": 28,
+   "order": 32,
    "mode": 0,
    "inputs": [
     {
@@ -8726,14 +8979,14 @@
      "name": "image",
      "shape": 7,
      "type": "IMAGE",
-     "link": null
+     "link": 62
     },
     {
      "localized_name": "vae",
      "name": "vae",
      "shape": 7,
      "type": "VAE",
-     "link": null
+     "link": 45
     },
     {
      "localized_name": "empty_latent_override",
@@ -8787,7 +9040,7 @@
      "name": "latent",
      "type": "LATENT",
      "links": [
-      63
+      65
      ]
     },
     {
@@ -8825,174 +9078,118 @@
     "batch_size": 1,
     "empty_width_override": 0,
     "empty_height_override": 0
-   }
+   },
+   "color": "#233",
+   "bgcolor": "#355"
   },
   {
-   "id": 30,
+   "id": 34,
    "type": "Note",
    "pos": [
-    7421.7193359375,
-    522
+    5550,
+    430
    ],
    "size": [
-    380,
-    200
+    400,
+    260
    ],
    "flags": {},
-   "order": 29,
+   "order": 33,
    "mode": 0,
    "inputs": [],
    "outputs": [],
    "properties": {},
    "widgets_values": [
-    "MODEL\nLoad Checkpoint shows a placeholder: choose your own Illustrious (SDXL) checkpoint.\n\nHimeLATENT sets the image size.\n\nPress RUN to generate."
+    "IMAGE SIZE\nChoose it in HimeLATENT.\n\nSTART FROM YOUR OWN IMAGE\n1. Click Load Image and press Ctrl+B to switch it on (it is bypassed, so it is purple).\n2. Choose your image.\n3. In HimeLATENT, turn empty_latent_override off.\n4. In KSampler, lower denoise to about 0.6. A lower number stays closer to your image."
    ],
    "widgets_values_named": {
-    "text": "MODEL\nLoad Checkpoint shows a placeholder: choose your own Illustrious (SDXL) checkpoint.\n\nHimeLATENT sets the image size.\n\nPress RUN to generate."
+    "text": "IMAGE SIZE\nChoose it in HimeLATENT.\n\nSTART FROM YOUR OWN IMAGE\n1. Click Load Image and press Ctrl+B to switch it on (it is bypassed, so it is purple).\n2. Choose your image.\n3. In HimeLATENT, turn empty_latent_override off.\n4. In KSampler, lower denoise to about 0.6. A lower number stays closer to your image."
    },
-   "color": "#432",
-   "bgcolor": "#653"
+   "color": "#233",
+   "bgcolor": "#355"
   },
   {
-   "id": 31,
-   "type": "CLIPTextEncode",
+   "id": 35,
+   "type": "VAEDecode",
    "pos": [
-    7841.7193359375,
-    90
+    5100,
+    1020
    ],
    "size": [
-    400,
-    200
+    300,
+    50
    ],
    "flags": {},
-   "order": 30,
+   "order": 34,
    "mode": 0,
    "inputs": [
     {
-     "localized_name": "clip",
-     "name": "clip",
-     "type": "CLIP",
-     "link": 45
+     "localized_name": "samples",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 66
     },
     {
-     "localized_name": "text",
-     "name": "text",
-     "type": "STRING",
-     "widget": {
-      "name": "text"
-     },
-     "link": 61
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 49
     }
    ],
    "outputs": [
     {
-     "localized_name": "CONDITIONING",
-     "name": "CONDITIONING",
-     "type": "CONDITIONING",
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
      "links": [
-      49
+      67
      ]
     }
    ],
    "properties": {
-    "Node name for S&R": "CLIPTextEncode"
+    "Node name for S&R": "VAEDecode"
    },
-   "widgets_values": [
-    ""
-   ],
-   "widgets_values_named": {
-    "text": ""
-   }
+   "color": "#223",
+   "bgcolor": "#335"
   },
   {
-   "id": 32,
-   "type": "CLIPTextEncode",
-   "pos": [
-    7841.7193359375,
-    350
-   ],
-   "size": [
-    400,
-    200
-   ],
-   "flags": {},
-   "order": 31,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "clip",
-     "name": "clip",
-     "type": "CLIP",
-     "link": 46
-    },
-    {
-     "localized_name": "text",
-     "name": "text",
-     "type": "STRING",
-     "widget": {
-      "name": "text"
-     },
-     "link": 51
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "CONDITIONING",
-     "name": "CONDITIONING",
-     "type": "CONDITIONING",
-     "links": [
-      50
-     ]
-    }
-   ],
-   "properties": {
-    "Node name for S&R": "CLIPTextEncode"
-   },
-   "widgets_values": [
-    ""
-   ],
-   "widgets_values_named": {
-    "text": ""
-   }
-  },
-  {
-   "id": 33,
+   "id": 36,
    "type": "KSampler",
    "pos": [
-    7841.7193359375,
-    610
+    5100,
+    1150
    ],
    "size": [
-    270,
-    262
+    300,
+    470
    ],
    "flags": {},
-   "order": 32,
+   "order": 35,
    "mode": 0,
    "inputs": [
     {
      "localized_name": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 47
+     "link": 48
     },
     {
      "localized_name": "positive",
      "name": "positive",
      "type": "CONDITIONING",
-     "link": 49
+     "link": 50
     },
     {
      "localized_name": "negative",
      "name": "negative",
      "type": "CONDITIONING",
-     "link": 50
+     "link": 51
     },
     {
      "localized_name": "latent_image",
      "name": "latent_image",
      "type": "LATENT",
-     "link": 63
+     "link": 65
     },
     {
      "localized_name": "seed",
@@ -9055,7 +9252,7 @@
      "name": "LATENT",
      "type": "LATENT",
      "links": [
-      64
+      66
      ]
     }
    ],
@@ -9079,70 +9276,30 @@
     "sampler_name": "euler",
     "scheduler": "karras",
     "denoise": 1
-   }
+   },
+   "color": "#223",
+   "bgcolor": "#335"
   },
   {
-   "id": 34,
-   "type": "VAEDecode",
-   "pos": [
-    8281.7193359375,
-    90
-   ],
-   "size": [
-    140,
-    46
-   ],
-   "flags": {},
-   "order": 33,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "samples",
-     "name": "samples",
-     "type": "LATENT",
-     "link": 64
-    },
-    {
-     "localized_name": "vae",
-     "name": "vae",
-     "type": "VAE",
-     "link": 48
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "IMAGE",
-     "name": "IMAGE",
-     "type": "IMAGE",
-     "links": [
-      65
-     ]
-    }
-   ],
-   "properties": {
-    "Node name for S&R": "VAEDecode"
-   }
-  },
-  {
-   "id": 35,
+   "id": 37,
    "type": "SaveImage",
    "pos": [
-    8281.7193359375,
-    196
+    5450,
+    1020
    ],
    "size": [
-    420,
-    520
+    500,
+    600
    ],
    "flags": {},
-   "order": 34,
+   "order": 36,
    "mode": 0,
    "inputs": [
     {
      "localized_name": "images",
      "name": "images",
      "type": "IMAGE",
-     "link": 65
+     "link": 67
     },
     {
      "localized_name": "filename_prefix",
@@ -9168,7 +9325,9 @@
    ],
    "widgets_values_named": {
     "filename_prefix": "HimeNODES"
-   }
+   },
+   "color": "#223",
+   "bgcolor": "#335"
   }
  ],
  "links": [
@@ -9526,169 +9685,185 @@
   ],
   [
    45,
-   28,
+   25,
+   2,
+   33,
    1,
-   31,
-   0,
-   "CLIP"
+   "VAE"
   ],
   [
    46,
-   28,
+   25,
    1,
-   32,
+   28,
    0,
    "CLIP"
   ],
   [
    47,
-   28,
+   25,
+   1,
+   30,
    0,
-   33,
+   "CLIP"
+  ],
+  [
+   48,
+   25,
+   0,
+   36,
    0,
    "MODEL"
   ],
   [
-   48,
-   28,
+   49,
+   25,
    2,
-   34,
+   35,
    1,
    "VAE"
   ],
   [
-   49,
-   31,
-   0,
-   33,
-   1,
-   "CONDITIONING"
-  ],
-  [
    50,
-   32,
+   28,
    0,
-   33,
-   2,
+   36,
+   1,
    "CONDITIONING"
   ],
   [
    51,
-   27,
+   30,
    0,
-   32,
+   36,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   52,
+   31,
+   0,
+   30,
    1,
    "STRING"
   ],
   [
-   52,
-   14,
-   0,
-   26,
-   14,
-   "STRING"
-  ],
-  [
    53,
-   24,
+   14,
    0,
-   26,
-   8,
+   29,
+   14,
    "STRING"
   ],
   [
    54,
    24,
-   1,
-   26,
-   10,
+   0,
+   29,
+   8,
    "STRING"
   ],
   [
    55,
    24,
-   3,
-   26,
-   16,
+   1,
+   29,
+   10,
    "STRING"
   ],
   [
    56,
    24,
-   4,
-   26,
-   18,
+   3,
+   29,
+   16,
    "STRING"
   ],
   [
    57,
    24,
-   5,
-   26,
-   20,
+   4,
+   29,
+   18,
    "STRING"
   ],
   [
    58,
    24,
-   6,
-   26,
-   22,
+   5,
+   29,
+   20,
    "STRING"
   ],
   [
    59,
    24,
-   2,
-   25,
-   2,
+   6,
+   29,
+   22,
    "STRING"
   ],
   [
    60,
-   25,
-   0,
-   26,
-   12,
+   24,
+   2,
+   27,
+   2,
    "STRING"
   ],
   [
    61,
-   26,
+   27,
    0,
-   31,
-   1,
+   29,
+   12,
    "STRING"
   ],
   [
    62,
-   26,
-   1,
-   27,
+   32,
    0,
-   "STRING"
+   33,
+   0,
+   "IMAGE"
   ],
   [
    63,
    29,
    0,
+   28,
+   1,
+   "STRING"
+  ],
+  [
+   64,
+   29,
+   1,
+   31,
+   0,
+   "STRING"
+  ],
+  [
+   65,
    33,
+   0,
+   36,
    3,
    "LATENT"
   ],
   [
-   64,
-   33,
+   66,
+   36,
    0,
-   34,
+   35,
    0,
    "LATENT"
   ],
   [
-   65,
-   34,
-   0,
+   67,
    35,
+   0,
+   37,
    0,
    "IMAGE"
   ]
@@ -9696,74 +9871,74 @@
  "groups": [
   {
    "id": 1,
-   "title": "CHARACTER FULL: choose the tags",
+   "title": "MODEL loader",
    "bounding": [
     0,
     0,
-    2210,
-    2884
+    850,
+    430
    ],
-   "color": "#8a3b3b",
+   "color": "#a1309b",
    "flags": {}
   },
   {
    "id": 2,
-   "title": "CHARACTER: save, load, compose",
+   "title": "HimeSCENE",
    "bounding": [
-    2260,
     0,
-    1172.427734375,
-    1320
+    530,
+    3300,
+    1200
    ],
-   "color": "#8a3b3b",
+   "color": "#8A8",
    "flags": {}
   },
   {
    "id": 3,
-   "title": "SCENE FULL: choose the tags",
+   "title": "HimeCHARACTER",
    "bounding": [
-    3482.427734375,
     0,
-    1770,
-    1744
+    1830,
+    2950,
+    2470
    ],
-   "color": "#3f5a8a",
+   "color": "#3f789e",
    "flags": {}
   },
   {
    "id": 4,
-   "title": "SCENE: save, load, compose",
+   "title": "PROMPT",
    "bounding": [
-    5302.427734375,
+    3400,
     0,
-    641.4375,
-    628
+    1500,
+    1630
    ],
-   "color": "#3f5a8a",
+   "color": "#8A8",
    "flags": {}
   },
   {
    "id": 5,
-   "title": "PROMPT",
+   "title": "LOAD IMAGE and LATENT",
    "bounding": [
-    5993.865234375,
+    5000,
     0,
-    1357.8541015624996,
-    1362
+    1050,
+    790
    ],
-   "color": "#7a5a2a",
+   "color": "#8AA",
    "flags": {}
   },
   {
    "id": 6,
-   "title": "MODEL AND IMAGE",
+   "title": "GENERATION",
    "bounding": [
-    7401.7193359375,
-    0,
-    1330,
-    922
+    5000,
+    890,
+    1050,
+    830
    ],
-   "color": "#3b6b4a",
+   "color": "#88A",
    "flags": {}
   }
  ],

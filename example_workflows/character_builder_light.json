@@ -1,5 +1,5 @@
 {
- "id": "f88d0638-fa57-4895-89bc-0424bcd8ba55",
+ "id": "c9d64b35-c86f-478f-99e7-ecce385e1837",
  "revision": 0,
  "last_node_id": 11,
  "last_link_id": 18,
@@ -8,12 +8,12 @@
    "id": 1,
    "type": "HimeCHARACTERLIGHT_subject",
    "pos": [
-    20,
-    90
+    100,
+    130
    ],
    "size": [
-    400,
-    666
+    300,
+    980
    ],
    "flags": {},
    "order": 0,
@@ -310,17 +310,19 @@
     "misc_hair": "none",
     "fantasy": "none",
     "hair_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 2,
    "type": "HimeCHARACTERLIGHT_face",
    "pos": [
-    20,
-    816
+    450,
+    130
    ],
    "size": [
-    400,
+    300,
     980
    ],
    "flags": {},
@@ -758,18 +760,20 @@
     "fingernails": "long_fingernails",
     "nails_colors": "black_nails",
     "make_up_notes": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 3,
    "type": "HimeCHARACTERLIGHT_body",
    "pos": [
-    460,
-    90
+    800,
+    130
    ],
    "size": [
-    400,
-    838
+    300,
+    980
    ],
    "flags": {},
    "order": 2,
@@ -1118,18 +1122,20 @@
     "pussy_testicles": "cleft_of_venus",
     "anus": "none",
     "genitals_notes": "red_pubic_hair"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 4,
    "type": "HimeCHARACTERLIGHT_outfit",
    "pos": [
-    460,
-    988
+    100,
+    1190
    ],
    "size": [
-    400,
-    1124.0000000000002
+    300,
+    1130
    ],
    "flags": {},
    "order": 3,
@@ -1638,18 +1644,20 @@
     "neckwear_details": "ribbon_choker",
     "necklaces": "none",
     "headwear_notes": "round_eyewear"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 5,
    "type": "HimeCHARACTERLIGHT_top",
    "pos": [
-    900,
-    90
+    450,
+    1190
    ],
    "size": [
-    400,
-    592
+    300,
+    1130
    ],
    "flags": {},
    "order": 4,
@@ -1926,18 +1934,20 @@
     "hand_wear": "none",
     "hand_jewelry": "none",
     "top_notes": "tied_shirt, leather_jacket, cleavage, midriff"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 6,
    "type": "HimeCHARACTERLIGHT_bottom",
    "pos": [
-    900,
-    742
+    800,
+    1190
    ],
    "size": [
-    400,
-    738
+    300,
+    1130
    ],
    "flags": {},
    "order": 5,
@@ -2270,18 +2280,20 @@
     "toenails": "none",
     "toenails_colors": "none",
     "shoes_notes": "platform_footwear"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 7,
    "type": "HimeCHARACTERassembleLIGHT",
    "pos": [
-    1400,
-    90
+    1150,
+    130
    ],
    "size": [
-    331.9185546875,
-    416
+    300,
+    980
    ],
    "flags": {},
    "order": 6,
@@ -2424,18 +2436,20 @@
    ],
    "widgets_values_named": {
     "character_name": "My_Character"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 8,
    "type": "HimeCHARACTERloader",
    "pos": [
-    1771.9185546875,
-    90
+    1500,
+    130
    ],
    "size": [
-    270,
-    78
+    300,
+    80
    ],
    "flags": {},
    "order": 7,
@@ -2477,18 +2491,20 @@
    ],
    "widgets_values_named": {
     "file_name": "/redHime_light.txt"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 9,
    "type": "PreviewImage",
    "pos": [
-    1771.9185546875,
-    228
+    1500,
+    290
    ],
    "size": [
     300,
-    380
+    820
    ],
    "flags": {},
    "order": 8,
@@ -2511,18 +2527,20 @@
    ],
    "properties": {
     "Node name for S&R": "PreviewImage"
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 10,
    "type": "HimeCHARACTERcomposerLIGHT",
    "pos": [
-    2111.9185546875,
-    90
+    1850,
+    130
    ],
    "size": [
-    400,
-    772
+    300,
+    980
    ],
    "flags": {},
    "order": 9,
@@ -2771,17 +2789,19 @@
     "SHOES": "assembled",
     "UNSORTED_PROMPT": "none",
     "additional_prompt": ""
-   }
+   },
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   },
   {
    "id": 11,
    "type": "Note",
    "pos": [
-    2611.9185546875,
-    90
+    2450,
+    130
    ],
    "size": [
-    380,
+    300,
     260
    ],
    "flags": {},
@@ -2949,36 +2969,24 @@
  "groups": [
   {
    "id": 1,
-   "title": "CHARACTER LIGHT: choose the tags",
+   "title": "HimeCHARACTER LIGHT",
    "bounding": [
     0,
     0,
-    1330,
-    2162
+    2250,
+    2420
    ],
-   "color": "#8a3b3b",
+   "color": "#3f789e",
    "flags": {}
   },
   {
    "id": 2,
-   "title": "CHARACTER: save, load, compose",
-   "bounding": [
-    1380,
-    0,
-    1161.9185546875,
-    912
-   ],
-   "color": "#8a3b3b",
-   "flags": {}
-  },
-  {
-   "id": 3,
    "title": "HOW TO USE",
    "bounding": [
-    2591.9185546875,
+    2350,
     0,
-    430,
-    400
+    500,
+    490
    ],
    "color": "#555",
    "flags": {}

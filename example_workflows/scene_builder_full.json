@@ -1,5 +1,5 @@
 {
- "id": "61737fc0-a15e-4ce5-b8c1-d564ab46fd67",
+ "id": "6d46be5c-9a47-4d71-b5a1-2b55f29d8ecc",
  "revision": 0,
  "last_node_id": 12,
  "last_link_id": 16,
@@ -8,12 +8,12 @@
    "id": 1,
    "type": "HimeSCENEcomposition",
    "pos": [
-    20,
-    90
+    100,
+    130
    ],
    "size": [
-    400,
-    802
+    300,
+    970
    ],
    "flags": {},
    "order": 0,
@@ -350,18 +350,20 @@
     "diegetic_censorship": "none",
     "convenient_censorship": "none",
     "censorship_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 2,
    "type": "HimeSCENEsubject",
    "pos": [
-    20,
-    952
+    450,
+    130
    ],
    "size": [
-    400,
-    724
+    300,
+    970.0000000000002
    ],
    "flags": {},
    "order": 1,
@@ -674,18 +676,20 @@
     "character_focus": "none",
     "nonhuman_focus": "none",
     "subject_focus_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 3,
    "type": "HimeSCENEstyle",
    "pos": [
-    460,
-    90
+    800,
+    130
    ],
    "size": [
-    400,
-    604
+    300,
+    970
    ],
    "flags": {},
    "order": 2,
@@ -938,18 +942,20 @@
     "palette_character": "none",
     "color_theory": "none",
     "color_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 4,
    "type": "HimeSCENEpose",
    "pos": [
-    460,
-    754
+    1150,
+    130
    ],
    "size": [
-    400,
-    892
+    300,
+    970
    ],
    "flags": {},
    "order": 3,
@@ -1346,18 +1352,20 @@
     "adult_gesture": "none",
     "other_gesture": "none",
     "gesture_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 5,
    "type": "HimeSCENEpositioning",
    "pos": [
-    900,
-    90
+    1500,
+    130
    ],
    "size": [
-    400,
-    580
+    300,
+    970
    ],
    "flags": {},
    "order": 4,
@@ -1598,18 +1606,20 @@
     "hugging": "none",
     "carrying": "none",
     "interaction_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 6,
    "type": "HimeSCENEnsfw",
    "pos": [
-    900,
-    730
+    1850,
+    130
    ],
    "size": [
-    400,
-    964
+    300,
+    970
    ],
    "flags": {},
    "order": 5,
@@ -2042,18 +2052,20 @@
     "misc": "none",
     "extreme": "none",
     "fetishes_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 7,
    "type": "HimeSCENEambient",
    "pos": [
-    1340,
-    90
+    2200,
+    130
    ],
    "size": [
-    400,
-    850
+    300,
+    970
    ],
    "flags": {},
    "order": 6,
@@ -2414,18 +2426,20 @@
     "postprocessing": "none",
     "silhouette_effect": "none",
     "effects_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 8,
    "type": "HimeSCENEassemble",
    "pos": [
-    1840,
-    90
+    2550,
+    130
    ],
    "size": [
-    275.71875,
-    256
+    300,
+    970
    ],
    "flags": {},
    "order": 7,
@@ -2512,18 +2526,20 @@
    ],
    "widgets_values_named": {
     "scene_name": "My_Scene"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 9,
    "type": "HimeSCENEloader",
    "pos": [
-    2155.71875,
-    90
+    2900,
+    130
    ],
    "size": [
-    270,
-    58
+    300,
+    60
    ],
    "flags": {},
    "order": 8,
@@ -2557,18 +2573,20 @@
    ],
    "widgets_values_named": {
     "file_name": "None"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 10,
    "type": "HimeSCENEcomposer",
    "pos": [
-    2155.71875,
-    208
+    2900,
+    270
    ],
    "size": [
-    275.71875,
-    370
+    300,
+    830
    ],
    "flags": {},
    "order": 9,
@@ -2742,18 +2760,20 @@
     "positioning": "assembled",
     "nsfw": "assembled",
     "ambient": "assembled"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 11,
    "type": "Note",
    "pos": [
-    2531.4375,
-    90
+    3500,
+    130
    ],
    "size": [
-    380,
-    240
+    300,
+    1110
    ],
    "flags": {},
    "order": 10,
@@ -2774,12 +2794,12 @@
    "id": 12,
    "type": "HimeSTRENGTH",
    "pos": [
-    2951.4375,
-    90
+    3850,
+    130
    ],
    "size": [
-    400,
-    1102
+    300,
+    1110
    ],
    "flags": {},
    "order": 11,
@@ -3353,36 +3373,24 @@
  "groups": [
   {
    "id": 1,
-   "title": "SCENE FULL: choose the tags",
+   "title": "HimeSCENE",
    "bounding": [
     0,
     0,
-    1770,
-    1744
+    3300,
+    1200
    ],
-   "color": "#3f5a8a",
+   "color": "#8A8",
    "flags": {}
   },
   {
    "id": 2,
-   "title": "SCENE: save, load, compose",
-   "bounding": [
-    1820,
-    0,
-    641.4375,
-    628
-   ],
-   "color": "#3f5a8a",
-   "flags": {}
-  },
-  {
-   "id": 3,
    "title": "HOW TO USE",
    "bounding": [
-    2511.4375,
+    3400,
     0,
-    870,
-    1242
+    850,
+    1340
    ],
    "color": "#555",
    "flags": {}

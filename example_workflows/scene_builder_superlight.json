@@ -1,5 +1,5 @@
 {
- "id": "a28a7cf4-1f51-41ae-a3fe-cdc7816071de",
+ "id": "36c72d5b-36ca-4206-a58c-d1e07a655d30",
  "revision": 0,
  "last_node_id": 13,
  "last_link_id": 18,
@@ -8,12 +8,12 @@
    "id": 1,
    "type": "HimeSCENESUPERLIGHT_camera",
    "pos": [
-    20,
-    90
+    100,
+    130
    ],
    "size": [
-    400,
-    322
+    300,
+    330
    ],
    "flags": {},
    "order": 0,
@@ -110,18 +110,20 @@
     "composition": "",
     "focus": "",
     "censorship": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 2,
    "type": "HimeSCENESUPERLIGHT_subject",
    "pos": [
-    20,
-    472
+    450,
+    130
    ],
    "size": [
-    400,
-    268
+    300,
+    330
    ],
    "flags": {},
    "order": 1,
@@ -206,18 +208,20 @@
     "subject": "",
     "group": "",
     "solo_subject_focus": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 3,
    "type": "HimeSCENESUPERLIGHT_style",
    "pos": [
-    20,
-    800
+    800,
+    130
    ],
    "size": [
-    400,
-    268
+    300,
+    330
    ],
    "flags": {},
    "order": 2,
@@ -302,18 +306,20 @@
     "style": "anime screencap, flat colors",
     "medium_linework": "",
     "color": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 4,
    "type": "HimeSCENESUPERLIGHT_pose",
    "pos": [
-    20,
-    1128
+    1150,
+    130
    ],
    "size": [
-    400,
-    268
+    300,
+    330
    ],
    "flags": {},
    "order": 3,
@@ -398,18 +404,20 @@
     "gaze_orientation": "she stands relaxed and looks at the viewer",
     "posture": "",
     "gesture": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 5,
    "type": "HimeSCENESUPERLIGHT_positioning",
    "pos": [
-    460,
-    90
+    100,
+    540
    ],
    "size": [
-    400,
-    268
+    300,
+    270
    ],
    "flags": {},
    "order": 4,
@@ -494,18 +502,20 @@
     "placement": "",
     "spacing": "",
     "interaction": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 6,
    "type": "HimeSCENESUPERLIGHT_nsfw",
    "pos": [
-    460,
-    418
+    450,
+    540
    ],
    "size": [
-    400,
-    268
+    300,
+    270
    ],
    "flags": {},
    "order": 5,
@@ -590,18 +600,20 @@
     "petting": "",
     "sex": "",
     "fetishes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 7,
    "type": "HimeSCENESUPERLIGHT_background",
    "pos": [
-    460,
-    746
+    800,
+    540
    ],
    "size": [
-    400,
-    214
+    300,
+    270
    ],
    "flags": {},
    "order": 6,
@@ -674,18 +686,20 @@
     "BACKGROUND": "",
     "background": "plain white background",
     "environment": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 8,
    "type": "HimeSCENESUPERLIGHT_lighting",
    "pos": [
-    460,
-    1020
+    1150,
+    540
    ],
    "size": [
-    400,
-    214
+    300,
+    270
    ],
    "flags": {},
    "order": 7,
@@ -758,18 +772,20 @@
     "LIGHTING": "",
     "lighting": "soft studio light",
     "image_effects": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 9,
    "type": "HimeSCENEassembleSUPERLIGHT",
    "pos": [
-    960,
-    90
+    1500,
+    130
    ],
    "size": [
-    339.103125,
-    276
+    300,
+    560
    ],
    "flags": {},
    "order": 8,
@@ -863,18 +879,20 @@
    ],
    "widgets_values_named": {
     "scene_name": "My_Scene"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 10,
    "type": "HimeSCENEloader",
    "pos": [
-    1339.103125,
-    90
+    1850,
+    130
    ],
    "size": [
-    270,
-    58
+    300,
+    60
    ],
    "flags": {},
    "order": 9,
@@ -908,18 +926,20 @@
    ],
    "widgets_values_named": {
     "file_name": "None"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 11,
    "type": "HimeSCENEcomposerSUPERLIGHT",
    "pos": [
-    1339.103125,
-    208
+    1850,
+    270
    ],
    "size": [
-    342.35703125,
-    414
+    300,
+    420
    ],
    "flags": {},
    "order": 10,
@@ -1113,18 +1133,20 @@
     "nsfw": "assembled",
     "background": "assembled",
     "lighting": "assembled"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 12,
    "type": "Note",
    "pos": [
-    1781.4601562500002,
-    90
+    2450,
+    130
    ],
    "size": [
-    380,
-    240
+    300,
+    1110
    ],
    "flags": {},
    "order": 11,
@@ -1145,12 +1167,12 @@
    "id": 13,
    "type": "HimeSTRENGTH",
    "pos": [
-    2201.46015625,
-    90
+    2800,
+    130
    ],
    "size": [
-    400,
-    1102
+    300,
+    1110
    ],
    "flags": {},
    "order": 12,
@@ -1740,36 +1762,24 @@
  "groups": [
   {
    "id": 1,
-   "title": "SCENE SUPER-LIGHT: choose the tags",
+   "title": "HimeSCENE SUPER-LIGHT",
    "bounding": [
     0,
     0,
-    890,
-    1446
+    2250,
+    910
    ],
-   "color": "#3f5a8a",
+   "color": "#8A8",
    "flags": {}
   },
   {
    "id": 2,
-   "title": "SCENE: save, load, compose",
-   "bounding": [
-    940,
-    0,
-    771.4601562500002,
-    672
-   ],
-   "color": "#3f5a8a",
-   "flags": {}
-  },
-  {
-   "id": 3,
    "title": "HOW TO USE",
    "bounding": [
-    1761.4601562500002,
+    2350,
     0,
-    870,
-    1242
+    850,
+    1340
    ],
    "color": "#555",
    "flags": {}

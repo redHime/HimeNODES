@@ -58,6 +58,7 @@ In ComfyUI, open **Templates** and look for HimeNODES, or drag a file from `exam
 Before you press Run:
 
 - **Model:** the loader nodes show placeholders (`YOUR_ILLUSTRIOUS_MODEL`, `YOUR_KREA2_TURBO_MODEL`...). Choose your own files.
+- **Start from your own image (optional):** Load Image is already connected to HimeLATENT, but bypassed (purple). Select it and press Ctrl+B, choose your image, turn off `empty_latent_override` in HimeLATENT and lower `denoise` to about 0.6.
 - **Style:** the *choose a style* node has four generic styles. Switch on the one you want, or write your own.
 
 | | Steps | CFG | Sampler | Scheduler | Denoise |

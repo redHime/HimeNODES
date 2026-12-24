@@ -1,5 +1,5 @@
 {
- "id": "0a826406-7a03-4fea-b69f-e74af6850f8b",
+ "id": "b6faf0be-cc28-4b43-9651-3d37e60afc4c",
  "revision": 0,
  "last_node_id": 13,
  "last_link_id": 18,
@@ -8,12 +8,12 @@
    "id": 1,
    "type": "HimeSCENELIGHT_camera",
    "pos": [
-    20,
-    90
+    100,
+    130
    ],
    "size": [
-    400,
-    568
+    300,
+    810
    ],
    "flags": {},
    "order": 0,
@@ -278,18 +278,20 @@
     "diegetic_censorship": "none",
     "convenient_censorship": "none",
     "camera_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 2,
    "type": "HimeSCENELIGHT_subject",
    "pos": [
-    20,
-    718
+    450,
+    130
    ],
    "size": [
-    400,
-    568
+    300,
+    810
    ],
    "flags": {},
    "order": 1,
@@ -554,18 +556,20 @@
     "character_focus": "none",
     "nonhuman_focus": "none",
     "subject_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 3,
    "type": "HimeSCENELIGHT_style",
    "pos": [
-    460,
-    90
+    800,
+    130
    ],
    "size": [
-    400,
-    448
+    300,
+    810
    ],
    "flags": {},
    "order": 2,
@@ -770,18 +774,20 @@
     "palette_character": "none",
     "color_theory": "none",
     "style_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 4,
    "type": "HimeSCENELIGHT_pose",
    "pos": [
-    460,
-    598
+    1150,
+    130
    ],
    "size": [
-    400,
-    736
+    300,
+    810
    ],
    "flags": {},
    "order": 3,
@@ -1130,18 +1136,20 @@
     "adult_gesture": "none",
     "other_gesture": "none",
     "pose_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 5,
    "type": "HimeSCENELIGHT_positioning",
    "pos": [
-    900,
-    90
+    1500,
+    130
    ],
    "size": [
-    400,
-    424
+    300,
+    810
    ],
    "flags": {},
    "order": 4,
@@ -1334,18 +1342,20 @@
     "hugging": "none",
     "carrying": "none",
     "positioning_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 6,
    "type": "HimeSCENELIGHT_nsfw",
    "pos": [
-    900,
-    574
+    1850,
+    130
    ],
    "size": [
-    400,
-    808
+    300,
+    810
    ],
    "flags": {},
    "order": 5,
@@ -1730,18 +1740,20 @@
     "misc": "none",
     "extreme": "none",
     "nsfw_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 7,
    "type": "HimeSCENELIGHT_background",
    "pos": [
-    1340,
-    90
+    2200,
+    130
    ],
    "size": [
-    400,
-    400
+    300,
+    810
    ],
    "flags": {},
    "order": 6,
@@ -1922,18 +1934,20 @@
     "weather": "none",
     "time_of_day": "none",
     "background_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 8,
    "type": "HimeSCENELIGHT_lighting",
    "pos": [
-    1340,
-    550
+    2550,
+    130
    ],
    "size": [
-    400,
-    376
+    300,
+    810
    ],
    "flags": {},
    "order": 7,
@@ -2102,18 +2116,20 @@
     "postprocessing": "none",
     "silhouette_effect": "none",
     "lighting_notes": ""
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 9,
    "type": "HimeSCENEassembleLIGHT",
    "pos": [
-    1840,
-    90
+    2900,
+    130
    ],
    "size": [
-    293.3365234375,
-    276
+    300,
+    810
    ],
    "flags": {},
    "order": 8,
@@ -2207,18 +2223,20 @@
    ],
    "widgets_values_named": {
     "scene_name": "My_Scene"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 10,
    "type": "HimeSCENEloader",
    "pos": [
-    2173.3365234375,
-    90
+    3250,
+    130
    ],
    "size": [
-    270,
-    58
+    300,
+    60
    ],
    "flags": {},
    "order": 9,
@@ -2252,18 +2270,20 @@
    ],
    "widgets_values_named": {
     "file_name": "None"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 11,
    "type": "HimeSCENEcomposerLIGHT",
    "pos": [
-    2173.3365234375,
-    208
+    3250,
+    270
    ],
    "size": [
-    296.5904296875,
-    414
+    300,
+    670
    ],
    "flags": {},
    "order": 10,
@@ -2457,18 +2477,20 @@
     "nsfw": "assembled",
     "background": "assembled",
     "lighting": "assembled"
-   }
+   },
+   "color": "#232",
+   "bgcolor": "#353"
   },
   {
    "id": 12,
    "type": "Note",
    "pos": [
-    2569.926953125,
-    90
+    3850,
+    130
    ],
    "size": [
-    380,
-    240
+    300,
+    1110
    ],
    "flags": {},
    "order": 11,
@@ -2489,12 +2511,12 @@
    "id": 13,
    "type": "HimeSTRENGTH",
    "pos": [
-    2989.926953125,
-    90
+    4200,
+    130
    ],
    "size": [
-    400,
-    1102
+    300,
+    1110
    ],
    "flags": {},
    "order": 12,
@@ -3084,36 +3106,24 @@
  "groups": [
   {
    "id": 1,
-   "title": "SCENE LIGHT: choose the tags",
+   "title": "HimeSCENE LIGHT",
    "bounding": [
     0,
     0,
-    1770,
-    1432
+    3650,
+    1040
    ],
-   "color": "#3f5a8a",
+   "color": "#8A8",
    "flags": {}
   },
   {
    "id": 2,
-   "title": "SCENE: save, load, compose",
-   "bounding": [
-    1820,
-    0,
-    679.9269531250002,
-    672
-   ],
-   "color": "#3f5a8a",
-   "flags": {}
-  },
-  {
-   "id": 3,
    "title": "HOW TO USE",
    "bounding": [
-    2549.926953125,
+    3750,
     0,
-    870,
-    1242
+    850,
+    1340
    ],
    "color": "#555",
    "flags": {}
