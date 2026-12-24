@@ -1,0 +1,16 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 7
+
+
+["BACKGROUND"]
+type = "group"
+includes = ["BACKGROUND", "ENVIRONMENT", "AMBIENT"]
+
+["background"]
+type = "multiline"
+label = "background"
+
+["environment"]
+type = "multiline"
+label = "environment"

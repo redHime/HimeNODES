@@ -1,0 +1,35 @@
+[SUBJECT]
+1girl, curvy
+
+[HAIR]
+orange_hair, long_hair, hime_cut
+
+[EYES]
+thick_eyelashes, red_eyes
+
+[MAKE-UP]
+eyeliner, red_eyeshadow, red_lips, crescent_earrings, long_fingernails, black_nails
+
+[UPPER BODY]
+large_breasts, muffin_top
+
+[BREAST]
+inverted_nipples, puffy_nipples
+
+[GENITALS]
+navel, colored_pubic_hair, cleft_of_venus, red_pubic_hair
+
+[UNDERWEAR]
+red_bra, red_panties, frilled_bra, string_panties
+
+[HEADWEAR]
+sunglasses, black_choker, ribbon_choker, round_eyewear
+
+[TOP]
+red_shirt, black_jacket, tied_shirt, leather_jacket, cleavage, midriff
+
+[BOTTOM]
+denim_skirt, black_thighhighs, high-waist_skirt, over-kneehighs
+
+[SHOES]
+black_boots, leather_boots, knee_boots, platform_footwear

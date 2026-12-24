@@ -1,0 +1,20 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 2
+
+
+["SUBJECT"]
+type = "group"
+includes = ["SUBJECT", "GROUP", "SOLO / SUBJECT FOCUS"]
+
+["subject"]
+type = "multiline"
+label = "subject"
+
+["group"]
+type = "multiline"
+label = "group"
+
+["solo_subject_focus"]
+type = "multiline"
+label = "solo / subject focus"

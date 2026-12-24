@@ -1,0 +1,559 @@
+file_priority = 8
+
+["HAND_WEAR"]
+type = "group"
+frame = ["UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED"]
+
+[hand_wear]
+elbow_gloves = "elbow_gloves"
+fingerless_gloves = "fingerless_gloves"
+partially_fingerless_gloves = "partially_fingerless_gloves"
+fold_over_gloves = "fold_over_gloves"
+glove_cuffs = "glove_cuffs"
+half_gloves = "half_gloves"
+paw_gloves = "paw_gloves"
+cat_paws = "cat_paws"
+torn_gloves = "torn_gloves"
+layered_gloves = "layered_gloves"
+cross_laced_gloves = "cross_laced_gloves"
+glove_cutout = "glove_cutout"
+glove_prints = "glove_prints"
+print_gloves = "print_gloves"
+striped_gloves = "striped_gloves"
+paw_print_palms = "paw_print_palms"
+cow_print_gloves = "cow_print_gloves"
+unworn_gloves = "unworn_gloves"
+archery_shooting_glove = "archery_shooting_glove"
+artist_glove = "artist_glove"
+falconry_glove = "falconry_glove"
+mechanical_hands = "mechanical_hands"
+doll_joints = "doll_joints"
+baseball_mitt = "baseball_mitt"
+boxing_gloves = "boxing_gloves"
+bridal_gauntlets = "bridal_gauntlets"
+finger_cots = "finger_cots"
+gauntlets = "gauntlets"
+kote = "kote"
+kurokote = "kurokote"
+mittens = "mittens"
+oven_mitts = "oven_mitts"
+hand_puppets = "hand_puppets"
+bandaged_hand = "bandaged_hand"
+bandaid_on_hand = "bandaid_on_hand"
+claw_ring = "claw_ring"
+finger_puppet = "finger_puppet"
+hand_chains = "hand_chains"
+string_around_finger = "string_around_finger"
+thimble = "thimble"
+
+[glove_accessories]
+glove_bow = "glove_bow"
+spiked_gloves = "spiked_gloves"
+glove_trims = "glove_trims"
+fur_trimmed_gloves = "fur_trimmed_gloves"
+frilled_gloves = "frilled_gloves"
+lace_trimmed_gloves = "lace_trimmed_gloves"
+ribbon_trimmed_gloves = "ribbon_trimmed_gloves"
+
+[asymmetrical_gloves]
+single_glove = "single_glove"
+mismatched_gloves = "mismatched_gloves"
+single_elbow_glove = "single_elbow_glove"
+single_fingerless_glove = "single_fingerless_glove"
+uneven_gloves = "uneven_gloves"
+yugake = "yugake"
+
+[glove_colors_and_materials]
+aqua_gloves = "aqua_gloves"
+black_gloves = "black_gloves"
+blue_gloves = "blue_gloves"
+brown_gloves = "brown_gloves"
+green_gloves = "green_gloves"
+grey_gloves = "grey_gloves"
+multicolored_gloves = "multicolored_gloves"
+orange_gloves = "orange_gloves"
+pink_gloves = "pink_gloves"
+purple_gloves = "purple_gloves"
+red_gloves = "red_gloves"
+white_gloves = "white_gloves"
+yellow_gloves = "yellow_gloves"
+fishnet_gloves = "fishnet_gloves"
+lace_gloves = "lace_gloves"
+latex_gloves = "latex_gloves"
+leather_gloves = "leather_gloves"
+rubber_gloves = "rubber_gloves"
+see_through_gloves = "see_through_gloves"
+
+[rings]
+ring = "ring"
+butterfly_ring = "butterfly_ring"
+ornate_ring = "ornate_ring"
+finger_bow = "finger_bow"
+wedding_ring = "wedding_ring"
+claw_ring = "claw_ring"
+middle_ring = "middle_ring"
+
+[hand_arm_jewelry]
+armlet = "armlet"
+bracelet = "bracelet"
+bangle = "bangle"
+bead_bracelet = "bead_bracelet"
+chain_bracelet = "chain_bracelet"
+friendship_bracelet = "friendship_bracelet"
+hand_chains = "hand_chains"
+
+[hands_notes]
+type = "multiline"
+
+["UPPERBODY_WEAR"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED"]
+
+
+[shirt_colors]
+aqua_shirt = "aqua_shirt"
+black_shirt = "black_shirt"
+blue_shirt = "blue_shirt"
+brown_shirt = "brown_shirt"
+green_shirt = "green_shirt"
+grey_shirt = "grey_shirt"
+orange_shirt = "orange_shirt"
+pink_shirt = "pink_shirt"
+purple_shirt = "purple_shirt"
+red_shirt = "red_shirt"
+white_shirt = "white_shirt"
+yellow_shirt = "yellow_shirt"
+gradient_shirt = "gradient_shirt"
+multicolored_shirt = "multicolored_shirt"
+
+[shirt_types]
+shirt = "shirt"
+blouse = "blouse"
+collared_shirt = "collared_shirt"
+dress_shirt = "dress_shirt"
+t_shirt = "t-shirt"
+compression_shirt = "compression_shirt"
+
+[shirt_patterns]
+camouflage_shirt = "camouflage_shirt"
+checkered_shirt = "checkered_shirt"
+hawaiian_shirt = "hawaiian_shirt"
+pinstripe_shirt = "pinstripe_shirt"
+plaid_shirt = "plaid_shirt"
+polka_dot_shirt = "polka_dot_shirt"
+print_shirt = "print_shirt"
+striped_shirt = "striped_shirt"
+vertical_striped_shirt = "vertical-striped_shirt"
+
+[shirt_variations]
+frilled_shirt = "frilled_shirt"
+sleeveless_shirt = "sleeveless_shirt"
+off_shoulder_shirt = "off-shoulder_shirt"
+
+
+[tank_top_colors]
+aqua_tank_top = "aqua_tank_top"
+black_tank_top = "black_tank_top"
+blue_tank_top = "blue_tank_top"
+brown_tank_top = "brown_tank_top"
+green_tank_top = "green_tank_top"
+grey_tank_top = "grey_tank_top"
+orange_tank_top = "orange_tank_top"
+pink_tank_top = "pink_tank_top"
+purple_tank_top = "purple_tank_top"
+red_tank_top = "red_tank_top"
+white_tank_top = "white_tank_top"
+yellow_tank_top = "yellow_tank_top"
+
+[tank_top_types]
+tank_top = "tank_top"
+stringer = "stringer"
+
+[tank_top_patterns]
+camouflage_tank_top = "camouflage_tank_top"
+checkered_tank_top = "checkered_tank_top"
+plaid_tank_top = "plaid_tank_top"
+polka_dot_tank_top = "polka_dot_tank_top"
+print_tank_top = "print_tank_top"
+striped_tank_top = "striped_tank_top"
+
+
+[camisole_colors]
+camisole = "camisole"
+aqua_camisole = "aqua_camisole"
+black_camisole = "black_camisole"
+blue_camisole = "blue_camisole"
+brown_camisole = "brown_camisole"
+green_camisole = "green_camisole"
+grey_camisole = "grey_camisole"
+orange_camisole = "orange_camisole"
+pink_camisole = "pink_camisole"
+purple_camisole = "purple_camisole"
+red_camisole = "red_camisole"
+white_camisole = "white_camisole"
+yellow_camisole = "yellow_camisole"
+two_tone_camisole = "two-tone_camisole"
+
+[camisole_patterns]
+pinstripe_camisole = "pinstripe_camisole"
+plaid_camisole = "plaid_camisole"
+polka_dot_camisole = "polka_dot_camisole"
+print_camisole = "print_camisole"
+striped_camisole = "striped_camisole"
+
+
+[tube_top_colors]
+tube_top = "tube_top"
+aqua_tube_top = "aqua_tube_top"
+black_tube_top = "black_tube_top"
+blue_tube_top = "blue_tube_top"
+brown_tube_top = "brown_tube_top"
+green_tube_top = "green_tube_top"
+grey_tube_top = "grey_tube_top"
+orange_tube_top = "orange_tube_top"
+pink_tube_top = "pink_tube_top"
+purple_tube_top = "purple_tube_top"
+red_tube_top = "red_tube_top"
+white_tube_top = "white_tube_top"
+yellow_tube_top = "yellow_tube_top"
+
+[tube_top_patterns]
+print_tube_top = "print_tube_top"
+
+
+[bandeau_colors]
+bandeau = "bandeau"
+aqua_bandeau = "aqua_bandeau"
+black_bandeau = "black_bandeau"
+blue_bandeau = "blue_bandeau"
+brown_bandeau = "brown_bandeau"
+green_bandeau = "green_bandeau"
+grey_bandeau = "grey_bandeau"
+orange_bandeau = "orange_bandeau"
+pink_bandeau = "pink_bandeau"
+purple_bandeau = "purple_bandeau"
+red_bandeau = "red_bandeau"
+white_bandeau = "white_bandeau"
+yellow_bandeau = "yellow_bandeau"
+
+[bandeau_patterns]
+print_bandeau = "print_bandeau"
+striped_bandeau = "striped_bandeau"
+
+
+[bustier_colors]
+bustier = "bustier"
+black_bustier = "black_bustier"
+blue_bustier = "blue_bustier"
+brown_bustier = "brown_bustier"
+green_bustier = "green_bustier"
+pink_bustier = "pink_bustier"
+purple_bustier = "purple_bustier"
+red_bustier = "red_bustier"
+white_bustier = "white_bustier"
+yellow_bustier = "yellow_bustier"
+
+
+[corset_colors]
+corset = "corset"
+aqua_corset = "aqua_corset"
+black_corset = "black_corset"
+blue_corset = "blue_corset"
+brown_corset = "brown_corset"
+green_corset = "green_corset"
+grey_corset = "grey_corset"
+orange_corset = "orange_corset"
+pink_corset = "pink_corset"
+purple_corset = "purple_corset"
+red_corset = "red_corset"
+white_corset = "white_corset"
+yellow_corset = "yellow_corset"
+
+[corset_patterns]
+plaid_corset = "plaid_corset"
+
+
+[sweater_colors]
+aqua_sweater = "aqua_sweater"
+black_sweater = "black_sweater"
+blue_sweater = "blue_sweater"
+brown_sweater = "brown_sweater"
+green_sweater = "green_sweater"
+grey_sweater = "grey_sweater"
+orange_sweater = "orange_sweater"
+pink_sweater = "pink_sweater"
+purple_sweater = "purple_sweater"
+red_sweater = "red_sweater"
+white_sweater = "white_sweater"
+yellow_sweater = "yellow_sweater"
+two_tone_sweater = "two-tone_sweater"
+multicolored_sweater = "multicolored_sweater"
+
+[sweater_types]
+sweater = "sweater"
+turtleneck_sweater = "turtleneck_sweater"
+ribbed_sweater = "ribbed_sweater"
+aran_sweater = "aran_sweater"
+
+[sweater_patterns]
+argyle_sweater = "argyle_sweater"
+plaid_sweater = "plaid_sweater"
+polka_dot_sweater = "polka_dot_sweater"
+print_sweater = "print_sweater"
+striped_sweater = "striped_sweater"
+
+
+[cardigan_colors]
+aqua_cardigan = "aqua_cardigan"
+black_cardigan = "black_cardigan"
+blue_cardigan = "blue_cardigan"
+brown_cardigan = "brown_cardigan"
+green_cardigan = "green_cardigan"
+grey_cardigan = "grey_cardigan"
+orange_cardigan = "orange_cardigan"
+pink_cardigan = "pink_cardigan"
+purple_cardigan = "purple_cardigan"
+red_cardigan = "red_cardigan"
+white_cardigan = "white_cardigan"
+yellow_cardigan = "yellow_cardigan"
+multicolored_cardigan = "multicolored_cardigan"
+
+[cardigan_types]
+cardigan = "cardigan"
+cardigan_vest = "cardigan_vest"
+
+[cardigan_patterns]
+plaid_cardigan = "plaid_cardigan"
+print_cardigan = "print_cardigan"
+striped_cardigan = "striped_cardigan"
+
+
+[vest_colors]
+aqua_vest = "aqua_vest"
+black_vest = "black_vest"
+blue_vest = "blue_vest"
+brown_vest = "brown_vest"
+green_vest = "green_vest"
+grey_vest = "grey_vest"
+orange_vest = "orange_vest"
+pink_vest = "pink_vest"
+purple_vest = "purple_vest"
+red_vest = "red_vest"
+white_vest = "white_vest"
+yellow_vest = "yellow_vest"
+
+[vest_types]
+vest = "vest"
+waistcoat = "waistcoat"
+
+[vest_patterns]
+checkered_vest = "checkered_vest"
+pinstripe_vest = "pinstripe_vest"
+plaid_vest = "plaid_vest"
+striped_vest = "striped_vest"
+
+
+[sweater_vest_colors]
+sweater_vest = "sweater_vest"
+aqua_sweater_vest = "aqua_sweater_vest"
+black_sweater_vest = "black_sweater_vest"
+blue_sweater_vest = "blue_sweater_vest"
+brown_sweater_vest = "brown_sweater_vest"
+green_sweater_vest = "green_sweater_vest"
+grey_sweater_vest = "grey_sweater_vest"
+orange_sweater_vest = "orange_sweater_vest"
+pink_sweater_vest = "pink_sweater_vest"
+purple_sweater_vest = "purple_sweater_vest"
+red_sweater_vest = "red_sweater_vest"
+white_sweater_vest = "white_sweater_vest"
+yellow_sweater_vest = "yellow_sweater_vest"
+two_tone_sweater_vest = "two-tone_sweater_vest"
+
+[sweater_vest_patterns]
+argyle_sweater_vest = "argyle_sweater_vest"
+checkered_sweater_vest = "checkered_sweater_vest"
+gingham_sweater_vest = "gingham_sweater_vest"
+plaid_sweater_vest = "plaid_sweater_vest"
+striped_sweater_vest = "striped_sweater_vest"
+
+
+[jacket_colors]
+aqua_jacket = "aqua_jacket"
+black_jacket = "black_jacket"
+blue_jacket = "blue_jacket"
+brown_jacket = "brown_jacket"
+green_jacket = "green_jacket"
+grey_jacket = "grey_jacket"
+orange_jacket = "orange_jacket"
+pink_jacket = "pink_jacket"
+purple_jacket = "purple_jacket"
+red_jacket = "red_jacket"
+white_jacket = "white_jacket"
+yellow_jacket = "yellow_jacket"
+gradient_jacket = "gradient_jacket"
+multicolored_jacket = "multicolored_jacket"
+
+[jacket_types]
+jacket = "jacket"
+blazer = "blazer"
+cropped_jacket = "cropped_jacket_(bolero)"
+letterman_jacket = "letterman_jacket"
+safari_jacket = "safari_jacket"
+suit_jacket = "suit_jacket"
+sukajan = "sukajan"
+
+[jacket_patterns]
+camouflage_jacket = "camouflage_jacket"
+checkered_jacket = "checkered_jacket"
+plaid_jacket = "plaid_jacket"
+polka_dot_jacket = "polka_dot_jacket"
+print_jacket = "print_jacket"
+striped_jacket = "striped_jacket"
+
+
+[hoodie_colors]
+hoodie = "hoodie"
+aqua_hoodie = "aqua_hoodie"
+black_hoodie = "black_hoodie"
+blue_hoodie = "blue_hoodie"
+brown_hoodie = "brown_hoodie"
+green_hoodie = "green_hoodie"
+grey_hoodie = "grey_hoodie"
+orange_hoodie = "orange_hoodie"
+pink_hoodie = "pink_hoodie"
+purple_hoodie = "purple_hoodie"
+red_hoodie = "red_hoodie"
+white_hoodie = "white_hoodie"
+yellow_hoodie = "yellow_hoodie"
+multicolored_hoodie = "multicolored_hoodie"
+
+[hoodie_patterns]
+camouflage_hoodie = "camouflage_hoodie"
+plaid_hoodie = "plaid_hoodie"
+polka_dot_hoodie = "polka_dot_hoodie"
+print_hoodie = "print_hoodie"
+striped_hoodie = "striped_hoodie"
+
+
+[shrug_colors]
+shrug = "shrug"
+aqua_shrug = "aqua_shrug"
+black_shrug = "black_shrug"
+blue_shrug = "blue_shrug"
+brown_shrug = "brown_shrug"
+green_shrug = "green_shrug"
+grey_shrug = "grey_shrug"
+orange_shrug = "orange_shrug"
+pink_shrug = "pink_shrug"
+purple_shrug = "purple_shrug"
+red_shrug = "red_shrug"
+white_shrug = "white_shrug"
+yellow_shrug = "yellow_shrug"
+multicolored_shrug = "multicolored_shrug"
+
+[shrug_patterns]
+print_shrug = "print_shrug"
+
+
+[generic_clothes_prints]
+animal_print = "animal_print"
+bat_print = "bat_print"
+bear_print = "bear_print"
+butterfly_print = "butterfly_print"
+cow_print = "cow_print"
+leopard_print = "leopard_print"
+tiger_print = "tiger_print"
+snake_print = "snake_print"
+floral_print = "floral_print"
+houndstooth = "houndstooth"
+paisley = "paisley"
+
+
+[top_lengths]
+crop_top = "crop_top"
+
+[top_necklines]
+halterneck = "halterneck"
+criss_cross_halter = "criss-cross_halter"
+sleeveless_turtleneck = "sleeveless_turtleneck"
+
+[top_cuts]
+underbust = "underbust"
+
+
+[sleeves_colors]
+see_through_sleeves = "see-through_sleeves"
+gradient_sleeves = "gradient_sleeves"
+two_tone_sleeves = "two-tone_sleeves"
+multicolored_sleeves = "multicolored_sleeves"
+aqua_sleeves = "aqua_sleeves"
+black_sleeves = "black_sleeves"
+blue_sleeves = "blue_sleeves"
+brown_sleeves = "brown_sleeves"
+green_sleeves = "green_sleeves"
+grey_sleeves = "grey_sleeves"
+orange_sleeves = "orange_sleeves"
+pink_sleeves = "pink_sleeves"
+purple_sleeves = "purple_sleeves"
+red_sleeves = "red_sleeves"
+white_sleeves = "white_sleeves"
+yellow_sleeves = "yellow_sleeves"
+
+[sleeves_types]
+bell_sleeves = "bell_sleeves"
+compression_sleeve = "compression_sleeve"
+cross_laced_sleeves = "cross-laced_sleeves"
+elbow_sleeve = "elbow_sleeve"
+fishnet_sleeves = "fishnet_sleeves"
+furisode_sleeves = "furisode_sleeves"
+juliet_sleeves = "juliet_sleeves"
+lace_up_sleeves = "lace-up_sleeves"
+layered_sleeves = "layered_sleeves"
+mismatched_sleeves = "mismatched_sleeves"
+paw_sleeves = "paw_sleeves"
+puff_and_slash_sleeves = "puff_and_slash_sleeves"
+puffy_sleeves = "puffy_sleeves"
+puffy_detached_sleeves = "puffy_detached_sleeves"
+puffy_long_sleeves = "puffy_long_sleeves"
+puffy_short_sleeves = "puffy_short_sleeves"
+raglan_sleeves = "raglan_sleeves"
+thumb_hole_sleeves = "thumb-hole_sleeves"
+wide_sleeves = "wide_sleeves"
+
+[sleeves_patterns]
+checkered_sleeves = "checkered_sleeves"
+plaid_sleeves = "plaid_sleeves"
+polka_dot_sleeves = "polka_dot_sleeves"
+print_sleeves = "print_sleeves"
+ribbed_sleeves = "ribbed_sleeves"
+striped_sleeves = "striped_sleeves"
+
+[sleeves_length]
+short_sleeves = "short_sleeves"
+short_over_long_sleeves = "short_over_long_sleeves"
+three_quarter_sleeves = "three-quarter_sleeves"
+long_sleeves = "long_sleeves"
+sleeves_past_wrists = "sleeves_past_wrists"
+sleeves_past_fingers = "sleeves_past_fingers"
+uneven_sleeves = "uneven_sleeves"
+
+[sleeves_style]
+detached_sleeves = "detached_sleeves"
+single_detached_sleeve = "single_detached_sleeve"
+single_sleeve = "single_sleeve"
+sleeves_pushed_up = "sleeves_pushed_up"
+sleeves_rolled_up = "sleeves_rolled_up"
+torn_sleeves = "torn_sleeves"
+
+[sleeves_trim]
+feather_trimmed_sleeves = "feather-trimmed_sleeves"
+frilled_sleeves = "frilled_sleeves"
+fur_trimmed_sleeves = "fur-trimmed_sleeves"
+lace_trimmed_sleeves = "lace-trimmed_sleeves"
+ribbon_trimmed_sleeves = "ribbon-trimmed_sleeves"
+
+
+[upperbody_wear_notes]
+type = "multiline"

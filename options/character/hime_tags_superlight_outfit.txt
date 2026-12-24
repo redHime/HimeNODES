@@ -1,0 +1,54 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 4
+
+
+["OUTFIT"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR"]
+includes = ["AESTHETIC", "DRESS", "OVERCOAT"]
+
+["aesthetic"]
+type = "multiline"
+label = "aesthetic"
+
+["dress"]
+type = "multiline"
+label = "dress"
+
+["overcoat"]
+type = "multiline"
+label = "overcoat"
+
+["UNDERWEAR"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["UNDERWEAR"]
+includes = ["BRA", "PANTIES"]
+
+["bra"]
+type = "multiline"
+label = "bra"
+
+["panties"]
+type = "multiline"
+label = "panties"
+
+["HEADWEAR"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED"]
+includes = ["HEAD_WEAR", "FACE_WEAR", "NECK_WEAR"]
+
+["head_wear"]
+type = "multiline"
+label = "head_wear"
+
+["face_wear"]
+type = "multiline"
+label = "face_wear"
+
+["neck_wear"]
+type = "multiline"
+label = "neck_wear"

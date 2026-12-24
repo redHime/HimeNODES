@@ -1,0 +1,151 @@
+file_priority = 2
+
+["SUBJECT"]
+type = "group"
+
+[single_subject]
+"1girl (one female character)" = "1girl"
+"1boy (one male character)" = "1boy"
+"1other (one character outside girl/boy counters)" = "1other"
+
+[subject_traits]
+androgynous = "androgynous"
+trap = "trap"
+male_with_breasts = "male_with_breasts"
+cuntboy = "cuntboy"
+
+[futanari_subject]
+futanari = "futanari"
+full_package_futanari = "full-package_futanari"
+intravaginal_futanari = "intravaginal_futanari"
+futa_without_pussy = "futa_without_pussy"
+male_futanari = "male_futanari"
+
+[gender_variation]
+genderswap = "genderswap"
+genderswap_mtf = "genderswap_(mtf)"
+genderswap_ftm = "genderswap_(ftm)"
+genderswap_otf = "genderswap_(otf)"
+genderswap_otm = "genderswap_(otm)"
+crossdressing = "crossdressing"
+crossdressing_mtf = "crossdressing_(mtf)"
+crossdressing_ftm = "crossdressing_(ftm)"
+
+[nonhuman_subject]
+animal = "animal"
+creature = "creature"
+monster = "monster"
+mecha = "mecha"
+no_humans = "no_humans"
+
+[environment_subject]
+cityscape = "cityscape"
+landscape = "landscape"
+nature = "nature"
+scenery = "scenery"
+still_life = "still_life"
+
+[subject_notes]
+type = "multiline"
+
+["GROUP"]
+type = "group"
+
+[girls_in_group]
+"1girl" = "1girl"
+"2girls" = "2girls"
+"3girls" = "3girls"
+"4girls" = "4girls"
+"5girls" = "5girls"
+"6+girls" = "6+girls"
+multiple_girls = "multiple_girls"
+
+[boys_in_group]
+"1boy" = "1boy"
+"2boys" = "2boys"
+"3boys" = "3boys"
+"4boys" = "4boys"
+"5boys" = "5boys"
+"6+boys" = "6+boys"
+multiple_boys = "multiple_boys"
+
+[others_in_group]
+"1other" = "1other"
+"2others" = "2others"
+"3others" = "3others"
+"4others" = "4others"
+"5others" = "5others"
+"6+others" = "6+others"
+multiple_others = "multiple_others"
+
+[group_scale]
+people = "people"
+crowd = "crowd"
+group_picture = "group_picture"
+everyone = "everyone"
+absolutely_everyone = "absolutely_everyone"
+
+[group_relationship]
+couple = "couple"
+family = "family"
+siblings = "siblings"
+twins = "twins"
+triplets = "triplets"
+husband_and_wife = "husband_and_wife"
+husband_and_husband = "husband_and_husband"
+wife_and_wife = "wife_and_wife"
+harem = "harem"
+polyamory = "polyamory"
+selfcest = "selfcest"
+animal_couple = "animal_couple"
+
+[group_gender]
+hetero = "hetero"
+yuri = "yuri"
+yaoi = "yaoi"
+bisexual_female = "bisexual_female"
+bisexual_male = "bisexual_male"
+other_with_female = "other_with_female"
+other_with_male = "other_with_male"
+other_with_other = "other_with_other"
+
+[futanari_group]
+futa_with_female = "futa_with_female"
+futa_with_male = "futa_with_male"
+futa_with_futa = "futa_with_futa"
+futa_on_male = "futa_on_male"
+male_on_futa = "male_on_futa"
+cuntboy_with_female = "cuntboy_with_female"
+cuntboy_with_male = "cuntboy_with_male"
+newhalf_with_female = "newhalf_with_female"
+newhalf_with_male = "newhalf_with_male"
+futa_with_newhalf = "futa_with_newhalf"
+
+[sexual_group]
+threesome = "threesome"
+foursome = "foursome"
+group_sex = "group_sex"
+orgy = "orgy"
+
+[group_notes]
+type = "multiline"
+
+["SOLO / SUBJECT FOCUS"]
+type = "group"
+
+[solo_or_solo_focus]
+"solo (one visible character)" = "solo"
+"solo_focus (multiple characters, one dominant subject)" = "solo_focus"
+
+[character_focus]
+male_focus = "male_focus"
+other_focus = "other_focus"
+
+[nonhuman_focus]
+animal_focus = "animal_focus"
+creature_focus = "creature_focus"
+mecha_focus = "mecha_focus"
+monster_focus = "monster_focus"
+
+[subject_focus_notes]
+type = "multiline"

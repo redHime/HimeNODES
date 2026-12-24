@@ -1,0 +1,1654 @@
+{
+ "id": "35ab87ad-bd6d-4fdd-9436-4ad4fe32891c",
+ "revision": 0,
+ "last_node_id": 11,
+ "last_link_id": 18,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "HimeCHARACTERSUPERLIGHT_subject",
+   "pos": [
+    20,
+    90
+   ],
+   "size": [
+    400,
+    420.0000000000001
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "SUBJECT",
+     "name": "SUBJECT",
+     "type": "STRING",
+     "widget": {
+      "name": "SUBJECT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "count",
+     "name": "count",
+     "type": "STRING",
+     "widget": {
+      "name": "count"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "identity",
+     "name": "identity",
+     "type": "STRING",
+     "widget": {
+      "name": "identity"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "body_shape",
+     "name": "body_shape",
+     "type": "STRING",
+     "widget": {
+      "name": "body_shape"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAIR",
+     "name": "HAIR",
+     "type": "STRING",
+     "widget": {
+      "name": "HAIR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hair_color",
+     "name": "hair_color",
+     "type": "STRING",
+     "widget": {
+      "name": "hair_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hair_style",
+     "name": "hair_style",
+     "type": "STRING",
+     "widget": {
+      "name": "hair_style"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "SUBJECT",
+     "name": "SUBJECT",
+     "type": "STRING",
+     "links": [
+      1
+     ]
+    },
+    {
+     "localized_name": "HAIR",
+     "name": "HAIR",
+     "type": "STRING",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERSUPERLIGHT_subject",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "SUBJECT": "",
+     "count": "one adult woman",
+     "identity": "",
+     "body_shape": "curvy hourglass figure",
+     "HAIR": "",
+     "hair_color": "long orange hair",
+     "hair_style": "hime cut with blunt bangs and very short sidelocks"
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "one adult woman",
+    "",
+    "curvy hourglass figure",
+    "",
+    "long orange hair",
+    "hime cut with blunt bangs and very short sidelocks"
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "SUBJECT": "",
+    "count": "one adult woman",
+    "identity": "",
+    "body_shape": "curvy hourglass figure",
+    "HAIR": "",
+    "hair_color": "long orange hair",
+    "hair_style": "hime cut with blunt bangs and very short sidelocks"
+   }
+  },
+  {
+   "id": 2,
+   "type": "HimeCHARACTERSUPERLIGHT_face",
+   "pos": [
+    20,
+    570.0000000000001
+   ],
+   "size": [
+    400,
+    572
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "type": "STRING",
+     "widget": {
+      "name": "EYES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes_area",
+     "name": "eyes_area",
+     "type": "STRING",
+     "widget": {
+      "name": "eyes_area"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes",
+     "name": "eyes",
+     "type": "STRING",
+     "widget": {
+      "name": "eyes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "type": "STRING",
+     "widget": {
+      "name": "FACE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face",
+     "name": "face",
+     "type": "STRING",
+     "widget": {
+      "name": "face"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "facial_hair",
+     "name": "facial_hair",
+     "type": "STRING",
+     "widget": {
+      "name": "facial_hair"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "MAKE-UP",
+     "name": "MAKE-UP",
+     "type": "STRING",
+     "widget": {
+      "name": "MAKE-UP"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "make_up",
+     "name": "make_up",
+     "type": "STRING",
+     "widget": {
+      "name": "make_up"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_jewelry",
+     "name": "face_jewelry",
+     "type": "STRING",
+     "widget": {
+      "name": "face_jewelry"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nails",
+     "name": "nails",
+     "type": "STRING",
+     "widget": {
+      "name": "nails"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "type": "STRING",
+     "links": [
+      3
+     ]
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "type": "STRING",
+     "links": [
+      4
+     ]
+    },
+    {
+     "localized_name": "MAKE-UP",
+     "name": "MAKE-UP",
+     "type": "STRING",
+     "links": [
+      5
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERSUPERLIGHT_face",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "EYES": "",
+     "eyes_area": "thick eyelashes",
+     "eyes": "red eyes",
+     "FACE": "",
+     "face": "",
+     "facial_hair": "",
+     "MAKE-UP": "",
+     "make_up": "black eyeliner, red eyeshadow and red lips",
+     "face_jewelry": "crescent earrings",
+     "nails": "long black nails"
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "thick eyelashes",
+    "red eyes",
+    "",
+    "",
+    "",
+    "",
+    "black eyeliner, red eyeshadow and red lips",
+    "crescent earrings",
+    "long black nails"
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "EYES": "",
+    "eyes_area": "thick eyelashes",
+    "eyes": "red eyes",
+    "FACE": "",
+    "face": "",
+    "facial_hair": "",
+    "MAKE-UP": "",
+    "make_up": "black eyeliner, red eyeshadow and red lips",
+    "face_jewelry": "crescent earrings",
+    "nails": "long black nails"
+   }
+  },
+  {
+   "id": 3,
+   "type": "HimeCHARACTERSUPERLIGHT_body",
+   "pos": [
+    20,
+    1202
+   ],
+   "size": [
+    400,
+    616
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UPPER BODY",
+     "name": "UPPER BODY",
+     "type": "STRING",
+     "widget": {
+      "name": "UPPER BODY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "torso",
+     "name": "torso",
+     "type": "STRING",
+     "widget": {
+      "name": "torso"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "core",
+     "name": "core",
+     "type": "STRING",
+     "widget": {
+      "name": "core"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LOWER BODY",
+     "name": "LOWER BODY",
+     "type": "STRING",
+     "widget": {
+      "name": "LOWER BODY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ass",
+     "name": "ass",
+     "type": "STRING",
+     "widget": {
+      "name": "ass"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legs",
+     "name": "legs",
+     "type": "STRING",
+     "widget": {
+      "name": "legs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "type": "STRING",
+     "widget": {
+      "name": "BREAST"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "breast",
+     "name": "breast",
+     "type": "STRING",
+     "widget": {
+      "name": "breast"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "type": "STRING",
+     "widget": {
+      "name": "GENITALS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "genitals",
+     "name": "genitals",
+     "type": "STRING",
+     "widget": {
+      "name": "genitals"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "anus",
+     "name": "anus",
+     "type": "STRING",
+     "widget": {
+      "name": "anus"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "UPPER BODY",
+     "name": "UPPER BODY",
+     "type": "STRING",
+     "links": [
+      6
+     ]
+    },
+    {
+     "localized_name": "LOWER BODY",
+     "name": "LOWER BODY",
+     "type": "STRING",
+     "links": [
+      7
+     ]
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "type": "STRING",
+     "links": [
+      8
+     ]
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "type": "STRING",
+     "links": [
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERSUPERLIGHT_body",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "UPPER BODY": "",
+     "torso": "large breasts",
+     "core": "",
+     "LOWER BODY": "",
+     "ass": "",
+     "legs": "",
+     "BREAST": "",
+     "breast": "inverted nipples with very large areolae",
+     "GENITALS": "",
+     "genitals": "a fat mons pussy with orange pubic hair",
+     "anus": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "large breasts",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "inverted nipples with very large areolae",
+    "",
+    "a fat mons pussy with orange pubic hair",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "UPPER BODY": "",
+    "torso": "large breasts",
+    "core": "",
+    "LOWER BODY": "",
+    "ass": "",
+    "legs": "",
+    "BREAST": "",
+    "breast": "inverted nipples with very large areolae",
+    "GENITALS": "",
+    "genitals": "a fat mons pussy with orange pubic hair",
+    "anus": ""
+   }
+  },
+  {
+   "id": 4,
+   "type": "HimeCHARACTERSUPERLIGHT_outfit",
+   "pos": [
+    460,
+    90
+   ],
+   "size": [
+    400,
+    626
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "OUTFIT",
+     "name": "OUTFIT",
+     "type": "STRING",
+     "widget": {
+      "name": "OUTFIT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "aesthetic",
+     "name": "aesthetic",
+     "type": "STRING",
+     "widget": {
+      "name": "aesthetic"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "dress",
+     "name": "dress",
+     "type": "STRING",
+     "widget": {
+      "name": "dress"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "overcoat",
+     "name": "overcoat",
+     "type": "STRING",
+     "widget": {
+      "name": "overcoat"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UNDERWEAR",
+     "name": "UNDERWEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "UNDERWEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bra",
+     "name": "bra",
+     "type": "STRING",
+     "widget": {
+      "name": "bra"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "panties",
+     "name": "panties",
+     "type": "STRING",
+     "widget": {
+      "name": "panties"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HEADWEAR",
+     "name": "HEADWEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "HEADWEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "head_wear",
+     "name": "head_wear",
+     "type": "STRING",
+     "widget": {
+      "name": "head_wear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_wear",
+     "name": "face_wear",
+     "type": "STRING",
+     "widget": {
+      "name": "face_wear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "neck_wear",
+     "name": "neck_wear",
+     "type": "STRING",
+     "widget": {
+      "name": "neck_wear"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "OUTFIT",
+     "name": "OUTFIT",
+     "type": "STRING",
+     "links": [
+      10
+     ]
+    },
+    {
+     "localized_name": "UNDERWEAR",
+     "name": "UNDERWEAR",
+     "type": "STRING",
+     "links": [
+      11
+     ]
+    },
+    {
+     "localized_name": "HEADWEAR",
+     "name": "HEADWEAR",
+     "type": "STRING",
+     "links": [
+      12
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERSUPERLIGHT_outfit",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "OUTFIT": "",
+     "aesthetic": "",
+     "dress": "",
+     "overcoat": "",
+     "UNDERWEAR": "",
+     "bra": "",
+     "panties": "",
+     "HEADWEAR": "",
+     "head_wear": "",
+     "face_wear": "",
+     "neck_wear": "black ribbon choker"
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "black ribbon choker"
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "OUTFIT": "",
+    "aesthetic": "",
+    "dress": "",
+    "overcoat": "",
+    "UNDERWEAR": "",
+    "bra": "",
+    "panties": "",
+    "HEADWEAR": "",
+    "head_wear": "",
+    "face_wear": "",
+    "neck_wear": "black ribbon choker"
+   }
+  },
+  {
+   "id": 5,
+   "type": "HimeCHARACTERSUPERLIGHT_top",
+   "pos": [
+    460,
+    776
+   ],
+   "size": [
+    400,
+    214
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "TOP",
+     "name": "TOP",
+     "type": "STRING",
+     "widget": {
+      "name": "TOP"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "upperbody_wear",
+     "name": "upperbody_wear",
+     "type": "STRING",
+     "widget": {
+      "name": "upperbody_wear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hand_wear",
+     "name": "hand_wear",
+     "type": "STRING",
+     "widget": {
+      "name": "hand_wear"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "TOP",
+     "name": "TOP",
+     "type": "STRING",
+     "links": [
+      13
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERSUPERLIGHT_top",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "TOP": "",
+     "upperbody_wear": "open black leather jacket over a red shirt tied above the navel, large cleavage",
+     "hand_wear": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "open black leather jacket over a red shirt tied above the navel, large cleavage",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "TOP": "",
+    "upperbody_wear": "open black leather jacket over a red shirt tied above the navel, large cleavage",
+    "hand_wear": ""
+   }
+  },
+  {
+   "id": 6,
+   "type": "HimeCHARACTERSUPERLIGHT_bottom",
+   "pos": [
+    460,
+    1050
+   ],
+   "size": [
+    400,
+    312
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BOTTOM",
+     "name": "BOTTOM",
+     "type": "STRING",
+     "widget": {
+      "name": "BOTTOM"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lowerbody_wear",
+     "name": "lowerbody_wear",
+     "type": "STRING",
+     "widget": {
+      "name": "lowerbody_wear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legwear",
+     "name": "legwear",
+     "type": "STRING",
+     "widget": {
+      "name": "legwear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "SHOES",
+     "name": "SHOES",
+     "type": "STRING",
+     "widget": {
+      "name": "SHOES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "feet_wear",
+     "name": "feet_wear",
+     "type": "STRING",
+     "widget": {
+      "name": "feet_wear"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "BOTTOM",
+     "name": "BOTTOM",
+     "type": "STRING",
+     "links": [
+      14
+     ]
+    },
+    {
+     "localized_name": "SHOES",
+     "name": "SHOES",
+     "type": "STRING",
+     "links": [
+      15
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERSUPERLIGHT_bottom",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "BOTTOM": "",
+     "lowerbody_wear": "high-waisted denim skirt of medium length",
+     "legwear": "",
+     "SHOES": "",
+     "feet_wear": "black ankle boots with heels"
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "high-waisted denim skirt of medium length",
+    "",
+    "",
+    "black ankle boots with heels"
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "BOTTOM": "",
+    "lowerbody_wear": "high-waisted denim skirt of medium length",
+    "legwear": "",
+    "SHOES": "",
+    "feet_wear": "black ankle boots with heels"
+   }
+  },
+  {
+   "id": 7,
+   "type": "HimeCHARACTERassembleSUPERLIGHT",
+   "pos": [
+    960,
+    90
+   ],
+   "size": [
+    377.68515625,
+    416
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "SUBJECT",
+     "name": "SUBJECT",
+     "shape": 7,
+     "type": "STRING",
+     "link": 1
+    },
+    {
+     "localized_name": "HAIR",
+     "name": "HAIR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 2
+    },
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "shape": 7,
+     "type": "STRING",
+     "link": 3
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "shape": 7,
+     "type": "STRING",
+     "link": 4
+    },
+    {
+     "localized_name": "MAKE-UP",
+     "name": "MAKE-UP",
+     "shape": 7,
+     "type": "STRING",
+     "link": 5
+    },
+    {
+     "localized_name": "UPPER BODY",
+     "name": "UPPER BODY",
+     "shape": 7,
+     "type": "STRING",
+     "link": 6
+    },
+    {
+     "localized_name": "LOWER BODY",
+     "name": "LOWER BODY",
+     "shape": 7,
+     "type": "STRING",
+     "link": 7
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "shape": 7,
+     "type": "STRING",
+     "link": 8
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "shape": 7,
+     "type": "STRING",
+     "link": 9
+    },
+    {
+     "localized_name": "OUTFIT",
+     "name": "OUTFIT",
+     "shape": 7,
+     "type": "STRING",
+     "link": 10
+    },
+    {
+     "localized_name": "UNDERWEAR",
+     "name": "UNDERWEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 11
+    },
+    {
+     "localized_name": "HEADWEAR",
+     "name": "HEADWEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 12
+    },
+    {
+     "localized_name": "TOP",
+     "name": "TOP",
+     "shape": 7,
+     "type": "STRING",
+     "link": 13
+    },
+    {
+     "localized_name": "BOTTOM",
+     "name": "BOTTOM",
+     "shape": 7,
+     "type": "STRING",
+     "link": 14
+    },
+    {
+     "localized_name": "SHOES",
+     "name": "SHOES",
+     "shape": 7,
+     "type": "STRING",
+     "link": 15
+    },
+    {
+     "localized_name": "character_name",
+     "name": "character_name",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "character_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "assembled_character",
+     "name": "assembled_character",
+     "type": "STRING",
+     "links": [
+      16
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERassembleSUPERLIGHT",
+    "hime_widget_values": {
+     "character_name": "My_Character"
+    }
+   },
+   "widgets_values": [
+    "My_Character"
+   ],
+   "widgets_values_named": {
+    "character_name": "My_Character"
+   }
+  },
+  {
+   "id": 8,
+   "type": "HimeCHARACTERloader",
+   "pos": [
+    1377.68515625,
+    90
+   ],
+   "size": [
+    270,
+    78
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "file_name",
+     "name": "file_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "file_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "loaded_character",
+     "name": "loaded_character",
+     "type": "STRING",
+     "links": [
+      17
+     ]
+    },
+    {
+     "localized_name": "character_preview",
+     "name": "character_preview",
+     "type": "IMAGE",
+     "links": [
+      18
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERloader"
+   },
+   "widgets_values": [
+    "/redHime_superlight.txt"
+   ],
+   "widgets_values_named": {
+    "file_name": "/redHime_superlight.txt"
+   }
+  },
+  {
+   "id": 9,
+   "type": "PreviewImage",
+   "pos": [
+    1377.68515625,
+    228
+   ],
+   "size": [
+    300,
+    380
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 18
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   }
+  },
+  {
+   "id": 10,
+   "type": "HimeCHARACTERcomposerSUPERLIGHT",
+   "pos": [
+    1717.68515625,
+    90
+   ],
+   "size": [
+    400,
+    772
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "loaded_character",
+     "name": "loaded_character",
+     "shape": 7,
+     "type": "STRING",
+     "link": 17
+    },
+    {
+     "localized_name": "assembled_character",
+     "name": "assembled_character",
+     "shape": 7,
+     "type": "STRING",
+     "link": 16
+    },
+    {
+     "localized_name": "SUBJECT",
+     "name": "SUBJECT",
+     "type": "COMBO",
+     "widget": {
+      "name": "SUBJECT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAIR",
+     "name": "HAIR",
+     "type": "COMBO",
+     "widget": {
+      "name": "HAIR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "type": "COMBO",
+     "widget": {
+      "name": "EYES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "type": "COMBO",
+     "widget": {
+      "name": "FACE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "MAKE-UP",
+     "name": "MAKE-UP",
+     "type": "COMBO",
+     "widget": {
+      "name": "MAKE-UP"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UPPER BODY",
+     "name": "UPPER BODY",
+     "type": "COMBO",
+     "widget": {
+      "name": "UPPER BODY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LOWER BODY",
+     "name": "LOWER BODY",
+     "type": "COMBO",
+     "widget": {
+      "name": "LOWER BODY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "type": "COMBO",
+     "widget": {
+      "name": "BREAST"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "type": "COMBO",
+     "widget": {
+      "name": "GENITALS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "OUTFIT",
+     "name": "OUTFIT",
+     "type": "COMBO",
+     "widget": {
+      "name": "OUTFIT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UNDERWEAR",
+     "name": "UNDERWEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "UNDERWEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HEADWEAR",
+     "name": "HEADWEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "HEADWEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "TOP",
+     "name": "TOP",
+     "type": "COMBO",
+     "widget": {
+      "name": "TOP"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BOTTOM",
+     "name": "BOTTOM",
+     "type": "COMBO",
+     "widget": {
+      "name": "BOTTOM"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "SHOES",
+     "name": "SHOES",
+     "type": "COMBO",
+     "widget": {
+      "name": "SHOES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UNSORTED_PROMPT",
+     "name": "UNSORTED_PROMPT",
+     "type": "COMBO",
+     "widget": {
+      "name": "UNSORTED_PROMPT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "additional_prompt",
+     "name": "additional_prompt",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "additional_prompt"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "character",
+     "name": "character",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "hime_composer_state": {
+     "source": "assembled",
+     "modes": {
+      "frame": "FULL BODY",
+      "clothing": "DRESSED"
+     }
+    },
+    "Node name for S&R": "HimeCHARACTERcomposerSUPERLIGHT",
+    "hime_widget_values": {
+     "SUBJECT": "assembled",
+     "HAIR": "assembled",
+     "EYES": "assembled",
+     "FACE": "assembled",
+     "MAKE-UP": "assembled",
+     "UPPER BODY": "assembled",
+     "LOWER BODY": "assembled",
+     "BREAST": "none",
+     "GENITALS": "none",
+     "OUTFIT": "assembled",
+     "UNDERWEAR": "none",
+     "HEADWEAR": "assembled",
+     "TOP": "assembled",
+     "BOTTOM": "assembled",
+     "SHOES": "assembled",
+     "UNSORTED_PROMPT": "none",
+     "additional_prompt": ""
+    }
+   },
+   "widgets_values": [
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "none",
+    "none",
+    "assembled",
+    "none",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "SUBJECT": "assembled",
+    "HAIR": "assembled",
+    "EYES": "assembled",
+    "FACE": "assembled",
+    "MAKE-UP": "assembled",
+    "UPPER BODY": "assembled",
+    "LOWER BODY": "assembled",
+    "BREAST": "none",
+    "GENITALS": "none",
+    "OUTFIT": "assembled",
+    "UNDERWEAR": "none",
+    "HEADWEAR": "assembled",
+    "TOP": "assembled",
+    "BOTTOM": "assembled",
+    "SHOES": "assembled",
+    "UNSORTED_PROMPT": "none",
+    "additional_prompt": ""
+   }
+  },
+  {
+   "id": 11,
+   "type": "Note",
+   "pos": [
+    2217.68515625,
+    90
+   ],
+   "size": [
+    380,
+    260
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "CHARACTER BUILDER\n1. Choose the tags and press RUN.\n2. SAVE NEW CHARACTER writes the recipe to CHARACTERS/.\n3. In the composer, SOURCE switches between the loaded and the assembled recipe. CLOTHING and FRAME choose which groups to use.\n4. Connect the \"character\" output to your positive prompt."
+   ],
+   "widgets_values_named": {
+    "text": "CHARACTER BUILDER\n1. Choose the tags and press RUN.\n2. SAVE NEW CHARACTER writes the recipe to CHARACTERS/.\n3. In the composer, SOURCE switches between the loaded and the assembled recipe. CLOTHING and FRAME choose which groups to use.\n4. Connect the \"character\" output to your positive prompt."
+   },
+   "color": "#432",
+   "bgcolor": "#653"
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   7,
+   0,
+   "STRING"
+  ],
+  [
+   2,
+   1,
+   1,
+   7,
+   1,
+   "STRING"
+  ],
+  [
+   3,
+   2,
+   0,
+   7,
+   2,
+   "STRING"
+  ],
+  [
+   4,
+   2,
+   1,
+   7,
+   3,
+   "STRING"
+  ],
+  [
+   5,
+   2,
+   2,
+   7,
+   4,
+   "STRING"
+  ],
+  [
+   6,
+   3,
+   0,
+   7,
+   5,
+   "STRING"
+  ],
+  [
+   7,
+   3,
+   1,
+   7,
+   6,
+   "STRING"
+  ],
+  [
+   8,
+   3,
+   2,
+   7,
+   7,
+   "STRING"
+  ],
+  [
+   9,
+   3,
+   3,
+   7,
+   8,
+   "STRING"
+  ],
+  [
+   10,
+   4,
+   0,
+   7,
+   9,
+   "STRING"
+  ],
+  [
+   11,
+   4,
+   1,
+   7,
+   10,
+   "STRING"
+  ],
+  [
+   12,
+   4,
+   2,
+   7,
+   11,
+   "STRING"
+  ],
+  [
+   13,
+   5,
+   0,
+   7,
+   12,
+   "STRING"
+  ],
+  [
+   14,
+   6,
+   0,
+   7,
+   13,
+   "STRING"
+  ],
+  [
+   15,
+   6,
+   1,
+   7,
+   14,
+   "STRING"
+  ],
+  [
+   16,
+   7,
+   0,
+   10,
+   1,
+   "STRING"
+  ],
+  [
+   17,
+   8,
+   0,
+   10,
+   0,
+   "STRING"
+  ],
+  [
+   18,
+   8,
+   1,
+   9,
+   0,
+   "IMAGE"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "CHARACTER SUPER-LIGHT: choose the tags",
+   "bounding": [
+    0,
+    0,
+    890,
+    1868
+   ],
+   "color": "#8a3b3b",
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "CHARACTER: save, load, compose",
+   "bounding": [
+    940,
+    0,
+    1207.68515625,
+    912
+   ],
+   "color": "#8a3b3b",
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "HOW TO USE",
+   "bounding": [
+    2197.68515625,
+    0,
+    430,
+    400
+   ],
+   "color": "#555",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.9,
+   "offset": [
+    416,
+    110
+   ]
+  }
+ },
+ "version": 0.4
+}

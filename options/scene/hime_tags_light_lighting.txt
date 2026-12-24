@@ -1,0 +1,103 @@
+# HimeNODES LIGHT grimoire, generated from the full grimoires.
+# Each group lists the full-version groups it replaces in "includes",
+# so the LIGHT composer can also read recipes made with the full nodes.
+file_priority = 8
+
+
+["LIGHTING"]
+type = "group"
+includes = ["LIGHTING", "IMAGE EFFECTS"]
+
+["light_direction"]
+"backlighting" = "backlighting"
+"overlighting" = "overlighting"
+"sidelighting" = "sidelighting"
+"underlighting" = "underlighting"
+
+["light_quality"]
+"sunlight" = "sunlight"
+"moonlight" = "moonlight"
+"spotlight" = "spotlight"
+"light_rays" = "light_rays"
+"sunbeam" = "sunbeam"
+"dappled_sunlight" = "dappled_sunlight"
+"dappled_moonlight" = "dappled_moonlight"
+"crack_of_light" = "crack_of_light"
+"dim_lighting" = "dim_lighting"
+"caustics" = "caustics"
+"refraction" = "refraction"
+"dispersion_optics" = "dispersion_(optics)"
+"subsurface_scattering" = "subsurface_scattering"
+
+["environmental_light"]
+"stage_lights" = "stage_lights"
+"city_lights" = "city_lights"
+"neon_lights" = "neon_lights"
+"window_light" = "window_light"
+"screen_light" = "screen_light"
+"candlelight" = "candlelight"
+"fire" = "fire"
+"embers" = "embers"
+
+["light_source"]
+"lamp" = "lamp"
+"desk_lamp" = "desk_lamp"
+"wall_lamp" = "wall_lamp"
+"lamppost" = "lamppost"
+"ceiling_light" = "ceiling_light"
+"chandelier" = "chandelier"
+"torch" = "torch"
+"flashlight" = "flashlight"
+"lantern" = "lantern"
+"oil_lamp" = "oil_lamp"
+"wooden_lantern" = "wooden_lantern"
+"floodlights" = "floodlights"
+"ultraviolet_light" = "ultraviolet_light"
+"muzzle_flash" = "muzzle_flash"
+"headlight_beam" = "headlight_beam"
+
+["shadow"]
+"shade" = "shade"
+"tree_shade" = "tree_shade"
+"shadow" = "shadow"
+"colored_shadow" = "colored_shadow"
+"window_shadow" = "window_shadow"
+"face_in_shadow" = "face_in_shadow"
+"eyes_in_shadow" = "eyes_in_shadow"
+"ominous_shadow" = "ominous_shadow"
+"long_shadow" = "long_shadow"
+"darkness" = "darkness"
+
+["focus_and_lens"]
+"depth_of_field" = "depth_of_field"
+"bokeh" = "bokeh"
+"motion_blur" = "motion_blur"
+"lens_flare" = "lens_flare"
+"heavy_lens_flare" = "heavy_lens_flare"
+"diffraction_spikes" = "diffraction_spikes"
+
+["action_effect"]
+"motion_lines" = "motion_lines"
+"speed_lines" = "speed_lines"
+"emphasis_lines" = "emphasis_lines"
+
+["postprocessing"]
+"film_grain" = "film_grain"
+"heavy_film_grain" = "heavy_film_grain"
+"chromatic_aberration" = "chromatic_aberration"
+"heavy_chromatic_aberration" = "heavy_chromatic_aberration"
+"bloom" = "bloom"
+"vignetting" = "vignetting"
+"overexposure" = "overexposure"
+"double_exposure" = "double_exposure"
+"scanlines" = "scanlines"
+"glitch" = "glitch"
+"distortion" = "distortion"
+"optical_illusion" = "optical_illusion"
+
+["silhouette_effect"]
+"silhouette" = "silhouette"
+"see_through_silhouette" = "see-through_silhouette"
+
+["lighting_notes"]
+type = "multiline"

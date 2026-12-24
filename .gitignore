@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.bak
+_backup_*/
+
+# Saved recipes are personal: they stay on your computer.
+CHARACTERS/*
+!CHARACTERS/.gitkeep
+!CHARACTERS/redHime_full.*
+!CHARACTERS/redHime_light.*
+!CHARACTERS/redHime_superlight.*
+SCENES/*
+!SCENES/.gitkeep

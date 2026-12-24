@@ -1,0 +1,3133 @@
+{
+ "id": "0a826406-7a03-4fea-b69f-e74af6850f8b",
+ "revision": 0,
+ "last_node_id": 13,
+ "last_link_id": 18,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "HimeSCENELIGHT_camera",
+   "pos": [
+    20,
+    90
+   ],
+   "size": [
+    400,
+    568
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "CAMERA",
+     "name": "CAMERA",
+     "type": "STRING",
+     "widget": {
+      "name": "CAMERA"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "camera_framing",
+     "name": "camera_framing",
+     "type": "COMBO",
+     "widget": {
+      "name": "camera_framing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "view_angle",
+     "name": "view_angle",
+     "type": "COMBO",
+     "widget": {
+      "name": "view_angle"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "perspective_depth",
+     "name": "perspective_depth",
+     "type": "COMBO",
+     "widget": {
+      "name": "perspective_depth"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "camera_crop",
+     "name": "camera_crop",
+     "type": "COMBO",
+     "widget": {
+      "name": "camera_crop"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pov_type",
+     "name": "pov_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "pov_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "viewer_interaction",
+     "name": "viewer_interaction",
+     "type": "COMBO",
+     "widget": {
+      "name": "viewer_interaction"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "composition_layout",
+     "name": "composition_layout",
+     "type": "COMBO",
+     "widget": {
+      "name": "composition_layout"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "composition_type",
+     "name": "composition_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "composition_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "composition_density",
+     "name": "composition_density",
+     "type": "COMBO",
+     "widget": {
+      "name": "composition_density"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "composition_frame",
+     "name": "composition_frame",
+     "type": "COMBO",
+     "widget": {
+      "name": "composition_frame"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "body_focus",
+     "name": "body_focus",
+     "type": "COMBO",
+     "widget": {
+      "name": "body_focus"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scene_focus",
+     "name": "scene_focus",
+     "type": "COMBO",
+     "widget": {
+      "name": "scene_focus"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "object_focus",
+     "name": "object_focus",
+     "type": "COMBO",
+     "widget": {
+      "name": "object_focus"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "censorship_state",
+     "name": "censorship_state",
+     "type": "COMBO",
+     "widget": {
+      "name": "censorship_state"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "censorship_overlay",
+     "name": "censorship_overlay",
+     "type": "COMBO",
+     "widget": {
+      "name": "censorship_overlay"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "diegetic_censorship",
+     "name": "diegetic_censorship",
+     "type": "COMBO",
+     "widget": {
+      "name": "diegetic_censorship"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "convenient_censorship",
+     "name": "convenient_censorship",
+     "type": "COMBO",
+     "widget": {
+      "name": "convenient_censorship"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "camera_notes",
+     "name": "camera_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "camera_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "camera",
+     "name": "camera",
+     "type": "STRING",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_camera",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "CAMERA": "",
+     "camera_framing": "full_body (whole body)",
+     "view_angle": "none",
+     "perspective_depth": "none",
+     "camera_crop": "none",
+     "pov_type": "none",
+     "viewer_interaction": "none",
+     "composition_layout": "none",
+     "composition_type": "none",
+     "composition_density": "none",
+     "composition_frame": "none",
+     "body_focus": "none",
+     "scene_focus": "none",
+     "object_focus": "none",
+     "censorship_state": "none",
+     "censorship_overlay": "none",
+     "diegetic_censorship": "none",
+     "convenient_censorship": "none",
+     "camera_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "full_body (whole body)",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "CAMERA": "",
+    "camera_framing": "full_body (whole body)",
+    "view_angle": "none",
+    "perspective_depth": "none",
+    "camera_crop": "none",
+    "pov_type": "none",
+    "viewer_interaction": "none",
+    "composition_layout": "none",
+    "composition_type": "none",
+    "composition_density": "none",
+    "composition_frame": "none",
+    "body_focus": "none",
+    "scene_focus": "none",
+    "object_focus": "none",
+    "censorship_state": "none",
+    "censorship_overlay": "none",
+    "diegetic_censorship": "none",
+    "convenient_censorship": "none",
+    "camera_notes": ""
+   }
+  },
+  {
+   "id": 2,
+   "type": "HimeSCENELIGHT_subject",
+   "pos": [
+    20,
+    718
+   ],
+   "size": [
+    400,
+    568
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "SUBJECT",
+     "name": "SUBJECT",
+     "type": "STRING",
+     "widget": {
+      "name": "SUBJECT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "single_subject",
+     "name": "single_subject",
+     "type": "COMBO",
+     "widget": {
+      "name": "single_subject"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "subject_traits",
+     "name": "subject_traits",
+     "type": "COMBO",
+     "widget": {
+      "name": "subject_traits"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "futanari_subject",
+     "name": "futanari_subject",
+     "type": "COMBO",
+     "widget": {
+      "name": "futanari_subject"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "gender_variation",
+     "name": "gender_variation",
+     "type": "COMBO",
+     "widget": {
+      "name": "gender_variation"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nonhuman_subject",
+     "name": "nonhuman_subject",
+     "type": "COMBO",
+     "widget": {
+      "name": "nonhuman_subject"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "environment_subject",
+     "name": "environment_subject",
+     "type": "COMBO",
+     "widget": {
+      "name": "environment_subject"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "girls_in_group",
+     "name": "girls_in_group",
+     "type": "COMBO",
+     "widget": {
+      "name": "girls_in_group"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "boys_in_group",
+     "name": "boys_in_group",
+     "type": "COMBO",
+     "widget": {
+      "name": "boys_in_group"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "others_in_group",
+     "name": "others_in_group",
+     "type": "COMBO",
+     "widget": {
+      "name": "others_in_group"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "group_scale",
+     "name": "group_scale",
+     "type": "COMBO",
+     "widget": {
+      "name": "group_scale"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "group_relationship",
+     "name": "group_relationship",
+     "type": "COMBO",
+     "widget": {
+      "name": "group_relationship"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "group_gender",
+     "name": "group_gender",
+     "type": "COMBO",
+     "widget": {
+      "name": "group_gender"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "futanari_group",
+     "name": "futanari_group",
+     "type": "COMBO",
+     "widget": {
+      "name": "futanari_group"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sexual_group",
+     "name": "sexual_group",
+     "type": "COMBO",
+     "widget": {
+      "name": "sexual_group"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "solo_or_solo_focus",
+     "name": "solo_or_solo_focus",
+     "type": "COMBO",
+     "widget": {
+      "name": "solo_or_solo_focus"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "character_focus",
+     "name": "character_focus",
+     "type": "COMBO",
+     "widget": {
+      "name": "character_focus"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nonhuman_focus",
+     "name": "nonhuman_focus",
+     "type": "COMBO",
+     "widget": {
+      "name": "nonhuman_focus"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "subject_notes",
+     "name": "subject_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "subject_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "subject",
+     "name": "subject",
+     "type": "STRING",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_subject",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "SUBJECT": "",
+     "single_subject": "none",
+     "subject_traits": "none",
+     "futanari_subject": "none",
+     "gender_variation": "none",
+     "nonhuman_subject": "none",
+     "environment_subject": "none",
+     "girls_in_group": "none",
+     "boys_in_group": "none",
+     "others_in_group": "none",
+     "group_scale": "none",
+     "group_relationship": "none",
+     "group_gender": "none",
+     "futanari_group": "none",
+     "sexual_group": "none",
+     "solo_or_solo_focus": "none",
+     "character_focus": "none",
+     "nonhuman_focus": "none",
+     "subject_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "SUBJECT": "",
+    "single_subject": "none",
+    "subject_traits": "none",
+    "futanari_subject": "none",
+    "gender_variation": "none",
+    "nonhuman_subject": "none",
+    "environment_subject": "none",
+    "girls_in_group": "none",
+    "boys_in_group": "none",
+    "others_in_group": "none",
+    "group_scale": "none",
+    "group_relationship": "none",
+    "group_gender": "none",
+    "futanari_group": "none",
+    "sexual_group": "none",
+    "solo_or_solo_focus": "none",
+    "character_focus": "none",
+    "nonhuman_focus": "none",
+    "subject_notes": ""
+   }
+  },
+  {
+   "id": 3,
+   "type": "HimeSCENELIGHT_style",
+   "pos": [
+    460,
+    90
+   ],
+   "size": [
+    400,
+    448
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "STYLE",
+     "name": "STYLE",
+     "type": "STRING",
+     "widget": {
+      "name": "STYLE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "art_style",
+     "name": "art_style",
+     "type": "COMBO",
+     "widget": {
+      "name": "art_style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "visual_aesthetic",
+     "name": "visual_aesthetic",
+     "type": "COMBO",
+     "widget": {
+      "name": "visual_aesthetic"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "era_style",
+     "name": "era_style",
+     "type": "COMBO",
+     "widget": {
+      "name": "era_style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "production_format",
+     "name": "production_format",
+     "type": "COMBO",
+     "widget": {
+      "name": "production_format"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "rendering_style",
+     "name": "rendering_style",
+     "type": "COMBO",
+     "widget": {
+      "name": "rendering_style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "medium",
+     "name": "medium",
+     "type": "COMBO",
+     "widget": {
+      "name": "medium"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "linework",
+     "name": "linework",
+     "type": "COMBO",
+     "widget": {
+      "name": "linework"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "tone_and_texture",
+     "name": "tone_and_texture",
+     "type": "COMBO",
+     "widget": {
+      "name": "tone_and_texture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "color_theme",
+     "name": "color_theme",
+     "type": "COMBO",
+     "widget": {
+      "name": "color_theme"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "color_mode",
+     "name": "color_mode",
+     "type": "COMBO",
+     "widget": {
+      "name": "color_mode"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "palette_character",
+     "name": "palette_character",
+     "type": "COMBO",
+     "widget": {
+      "name": "palette_character"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "color_theory",
+     "name": "color_theory",
+     "type": "COMBO",
+     "widget": {
+      "name": "color_theory"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "style_notes",
+     "name": "style_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "style_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "STRING",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_style",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "STYLE": "",
+     "art_style": "none",
+     "visual_aesthetic": "none",
+     "era_style": "none",
+     "production_format": "none",
+     "rendering_style": "flat_color",
+     "medium": "none",
+     "linework": "none",
+     "tone_and_texture": "none",
+     "color_theme": "none",
+     "color_mode": "none",
+     "palette_character": "none",
+     "color_theory": "none",
+     "style_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "flat_color",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "STYLE": "",
+    "art_style": "none",
+    "visual_aesthetic": "none",
+    "era_style": "none",
+    "production_format": "none",
+    "rendering_style": "flat_color",
+    "medium": "none",
+    "linework": "none",
+    "tone_and_texture": "none",
+    "color_theme": "none",
+    "color_mode": "none",
+    "palette_character": "none",
+    "color_theory": "none",
+    "style_notes": ""
+   }
+  },
+  {
+   "id": 4,
+   "type": "HimeSCENELIGHT_pose",
+   "pos": [
+    460,
+    598
+   ],
+   "size": [
+    400,
+    736
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "POSE",
+     "name": "POSE",
+     "type": "STRING",
+     "widget": {
+      "name": "POSE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "gaze_target",
+     "name": "gaze_target",
+     "type": "COMBO",
+     "widget": {
+      "name": "gaze_target"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "gaze_direction",
+     "name": "gaze_direction",
+     "type": "COMBO",
+     "widget": {
+      "name": "gaze_direction"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "body_orientation",
+     "name": "body_orientation",
+     "type": "COMBO",
+     "widget": {
+      "name": "body_orientation"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "basic_position",
+     "name": "basic_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "basic_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "body_movement",
+     "name": "body_movement",
+     "type": "COMBO",
+     "widget": {
+      "name": "body_movement"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "whole_body_posture",
+     "name": "whole_body_posture",
+     "type": "COMBO",
+     "widget": {
+      "name": "whole_body_posture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "rest_point",
+     "name": "rest_point",
+     "type": "COMBO",
+     "widget": {
+      "name": "rest_point"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "head_posture",
+     "name": "head_posture",
+     "type": "COMBO",
+     "widget": {
+      "name": "head_posture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "torso_posture",
+     "name": "torso_posture",
+     "type": "COMBO",
+     "widget": {
+      "name": "torso_posture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "arm_position",
+     "name": "arm_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "arm_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hand_position",
+     "name": "hand_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "hand_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "leg_position",
+     "name": "leg_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "leg_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "knee_position",
+     "name": "knee_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "knee_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "foot_position",
+     "name": "foot_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "foot_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "named_pose",
+     "name": "named_pose",
+     "type": "COMBO",
+     "widget": {
+      "name": "named_pose"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "signature_pose",
+     "name": "signature_pose",
+     "type": "COMBO",
+     "widget": {
+      "name": "signature_pose"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "two_hand_gesture",
+     "name": "two_hand_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "two_hand_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "one_hand_gesture",
+     "name": "one_hand_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "one_hand_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "finger_gesture",
+     "name": "finger_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "finger_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_touch_gesture",
+     "name": "face_touch_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "face_touch_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "open_hand_gesture",
+     "name": "open_hand_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "open_hand_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "closed_hand_gesture",
+     "name": "closed_hand_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "closed_hand_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "adult_gesture",
+     "name": "adult_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "adult_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "other_gesture",
+     "name": "other_gesture",
+     "type": "COMBO",
+     "widget": {
+      "name": "other_gesture"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pose_notes",
+     "name": "pose_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "pose_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "pose",
+     "name": "pose",
+     "type": "STRING",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_pose",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "POSE": "",
+     "gaze_target": "looking_at_viewer",
+     "gaze_direction": "none",
+     "body_orientation": "none",
+     "basic_position": "standing",
+     "body_movement": "none",
+     "whole_body_posture": "none",
+     "rest_point": "none",
+     "head_posture": "none",
+     "torso_posture": "none",
+     "arm_position": "none",
+     "hand_position": "none",
+     "leg_position": "none",
+     "knee_position": "none",
+     "foot_position": "none",
+     "named_pose": "none",
+     "signature_pose": "none",
+     "two_hand_gesture": "none",
+     "one_hand_gesture": "none",
+     "finger_gesture": "none",
+     "face_touch_gesture": "none",
+     "open_hand_gesture": "none",
+     "closed_hand_gesture": "none",
+     "adult_gesture": "none",
+     "other_gesture": "none",
+     "pose_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "looking_at_viewer",
+    "none",
+    "none",
+    "standing",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "POSE": "",
+    "gaze_target": "looking_at_viewer",
+    "gaze_direction": "none",
+    "body_orientation": "none",
+    "basic_position": "standing",
+    "body_movement": "none",
+    "whole_body_posture": "none",
+    "rest_point": "none",
+    "head_posture": "none",
+    "torso_posture": "none",
+    "arm_position": "none",
+    "hand_position": "none",
+    "leg_position": "none",
+    "knee_position": "none",
+    "foot_position": "none",
+    "named_pose": "none",
+    "signature_pose": "none",
+    "two_hand_gesture": "none",
+    "one_hand_gesture": "none",
+    "finger_gesture": "none",
+    "face_touch_gesture": "none",
+    "open_hand_gesture": "none",
+    "closed_hand_gesture": "none",
+    "adult_gesture": "none",
+    "other_gesture": "none",
+    "pose_notes": ""
+   }
+  },
+  {
+   "id": 5,
+   "type": "HimeSCENELIGHT_positioning",
+   "pos": [
+    900,
+    90
+   ],
+   "size": [
+    400,
+    424
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "POSITIONING",
+     "name": "POSITIONING",
+     "type": "STRING",
+     "widget": {
+      "name": "POSITIONING"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "on_surface",
+     "name": "on_surface",
+     "type": "COMBO",
+     "widget": {
+      "name": "on_surface"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "against_surface",
+     "name": "against_surface",
+     "type": "COMBO",
+     "widget": {
+      "name": "against_surface"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "standing_on",
+     "name": "standing_on",
+     "type": "COMBO",
+     "widget": {
+      "name": "standing_on"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "under_or_covered",
+     "name": "under_or_covered",
+     "type": "COMBO",
+     "widget": {
+      "name": "under_or_covered"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "on_vehicle",
+     "name": "on_vehicle",
+     "type": "COMBO",
+     "widget": {
+      "name": "on_vehicle"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "group_arrangement",
+     "name": "group_arrangement",
+     "type": "COMBO",
+     "widget": {
+      "name": "group_arrangement"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "depth_spacing",
+     "name": "depth_spacing",
+     "type": "COMBO",
+     "widget": {
+      "name": "depth_spacing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "relative_position",
+     "name": "relative_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "relative_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "on_another",
+     "name": "on_another",
+     "type": "COMBO",
+     "widget": {
+      "name": "on_another"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hugging",
+     "name": "hugging",
+     "type": "COMBO",
+     "widget": {
+      "name": "hugging"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "carrying",
+     "name": "carrying",
+     "type": "COMBO",
+     "widget": {
+      "name": "carrying"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "positioning_notes",
+     "name": "positioning_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "positioning_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "positioning",
+     "name": "positioning",
+     "type": "STRING",
+     "links": [
+      5
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_positioning",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "POSITIONING": "",
+     "on_surface": "none",
+     "against_surface": "none",
+     "standing_on": "none",
+     "under_or_covered": "none",
+     "on_vehicle": "none",
+     "group_arrangement": "none",
+     "depth_spacing": "none",
+     "relative_position": "none",
+     "on_another": "none",
+     "hugging": "none",
+     "carrying": "none",
+     "positioning_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "POSITIONING": "",
+    "on_surface": "none",
+    "against_surface": "none",
+    "standing_on": "none",
+    "under_or_covered": "none",
+    "on_vehicle": "none",
+    "group_arrangement": "none",
+    "depth_spacing": "none",
+    "relative_position": "none",
+    "on_another": "none",
+    "hugging": "none",
+    "carrying": "none",
+    "positioning_notes": ""
+   }
+  },
+  {
+   "id": 6,
+   "type": "HimeSCENELIGHT_nsfw",
+   "pos": [
+    900,
+    574
+   ],
+   "size": [
+    400,
+    808
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "NSFW",
+     "name": "NSFW",
+     "type": "STRING",
+     "widget": {
+      "name": "NSFW"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "before_sex",
+     "name": "before_sex",
+     "type": "COMBO",
+     "widget": {
+      "name": "before_sex"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "stimulation",
+     "name": "stimulation",
+     "type": "COMBO",
+     "widget": {
+      "name": "stimulation"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "groping_and_grabs",
+     "name": "groping_and_grabs",
+     "type": "COMBO",
+     "widget": {
+      "name": "groping_and_grabs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "handjobs",
+     "name": "handjobs",
+     "type": "COMBO",
+     "widget": {
+      "name": "handjobs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "masturbation",
+     "name": "masturbation",
+     "type": "COMBO",
+     "widget": {
+      "name": "masturbation"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "oral",
+     "name": "oral",
+     "type": "COMBO",
+     "widget": {
+      "name": "oral"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "group_sex",
+     "name": "group_sex",
+     "type": "COMBO",
+     "widget": {
+      "name": "group_sex"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "penetration_and_insertion",
+     "name": "penetration_and_insertion",
+     "type": "COMBO",
+     "widget": {
+      "name": "penetration_and_insertion"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "same_sex_acts",
+     "name": "same_sex_acts",
+     "type": "COMBO",
+     "widget": {
+      "name": "same_sex_acts"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sexual_position",
+     "name": "sexual_position",
+     "type": "COMBO",
+     "widget": {
+      "name": "sexual_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bondage_specific",
+     "name": "bondage_specific",
+     "type": "COMBO",
+     "widget": {
+      "name": "bondage_specific"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "adult_ageplay",
+     "name": "adult_ageplay",
+     "type": "COMBO",
+     "widget": {
+      "name": "adult_ageplay"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "animal_play",
+     "name": "animal_play",
+     "type": "COMBO",
+     "widget": {
+      "name": "animal_play"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "body_types",
+     "name": "body_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "body_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "breasts",
+     "name": "breasts",
+     "type": "COMBO",
+     "widget": {
+      "name": "breasts"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bondage_and_discipline",
+     "name": "bondage_and_discipline",
+     "type": "COMBO",
+     "widget": {
+      "name": "bondage_and_discipline"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cum_play",
+     "name": "cum_play",
+     "type": "COMBO",
+     "widget": {
+      "name": "cum_play"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "exhibitionism",
+     "name": "exhibitionism",
+     "type": "COMBO",
+     "widget": {
+      "name": "exhibitionism"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "facial_expressions",
+     "name": "facial_expressions",
+     "type": "COMBO",
+     "widget": {
+      "name": "facial_expressions"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "gender_play",
+     "name": "gender_play",
+     "type": "COMBO",
+     "widget": {
+      "name": "gender_play"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "incest",
+     "name": "incest",
+     "type": "COMBO",
+     "widget": {
+      "name": "incest"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "rape",
+     "name": "rape",
+     "type": "COMBO",
+     "widget": {
+      "name": "rape"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "smother",
+     "name": "smother",
+     "type": "COMBO",
+     "widget": {
+      "name": "smother"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "views",
+     "name": "views",
+     "type": "COMBO",
+     "widget": {
+      "name": "views"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "roles",
+     "name": "roles",
+     "type": "COMBO",
+     "widget": {
+      "name": "roles"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "misc",
+     "name": "misc",
+     "type": "COMBO",
+     "widget": {
+      "name": "misc"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "extreme",
+     "name": "extreme",
+     "type": "COMBO",
+     "widget": {
+      "name": "extreme"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nsfw_notes",
+     "name": "nsfw_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "nsfw_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "nsfw",
+     "name": "nsfw",
+     "type": "STRING",
+     "links": [
+      6
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_nsfw",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "NSFW": "",
+     "before_sex": "none",
+     "stimulation": "none",
+     "groping_and_grabs": "none",
+     "handjobs": "none",
+     "masturbation": "none",
+     "oral": "none",
+     "group_sex": "none",
+     "penetration_and_insertion": "none",
+     "same_sex_acts": "none",
+     "sexual_position": "none",
+     "bondage_specific": "none",
+     "adult_ageplay": "none",
+     "animal_play": "none",
+     "body_types": "none",
+     "breasts": "none",
+     "bondage_and_discipline": "none",
+     "cum_play": "none",
+     "exhibitionism": "none",
+     "facial_expressions": "none",
+     "gender_play": "none",
+     "incest": "none",
+     "rape": "none",
+     "smother": "none",
+     "views": "none",
+     "roles": "none",
+     "misc": "none",
+     "extreme": "none",
+     "nsfw_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "NSFW": "",
+    "before_sex": "none",
+    "stimulation": "none",
+    "groping_and_grabs": "none",
+    "handjobs": "none",
+    "masturbation": "none",
+    "oral": "none",
+    "group_sex": "none",
+    "penetration_and_insertion": "none",
+    "same_sex_acts": "none",
+    "sexual_position": "none",
+    "bondage_specific": "none",
+    "adult_ageplay": "none",
+    "animal_play": "none",
+    "body_types": "none",
+    "breasts": "none",
+    "bondage_and_discipline": "none",
+    "cum_play": "none",
+    "exhibitionism": "none",
+    "facial_expressions": "none",
+    "gender_play": "none",
+    "incest": "none",
+    "rape": "none",
+    "smother": "none",
+    "views": "none",
+    "roles": "none",
+    "misc": "none",
+    "extreme": "none",
+    "nsfw_notes": ""
+   }
+  },
+  {
+   "id": 7,
+   "type": "HimeSCENELIGHT_background",
+   "pos": [
+    1340,
+    90
+   ],
+   "size": [
+    400,
+    400
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BACKGROUND",
+     "name": "BACKGROUND",
+     "type": "STRING",
+     "widget": {
+      "name": "BACKGROUND"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background_type",
+     "name": "background_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "background_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background_color",
+     "name": "background_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "background_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background_multiple_colors",
+     "name": "background_multiple_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "background_multiple_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background_pattern",
+     "name": "background_pattern",
+     "type": "COMBO",
+     "widget": {
+      "name": "background_pattern"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "themed_background",
+     "name": "themed_background",
+     "type": "COMBO",
+     "widget": {
+      "name": "themed_background"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background_medium",
+     "name": "background_medium",
+     "type": "COMBO",
+     "widget": {
+      "name": "background_medium"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "setting",
+     "name": "setting",
+     "type": "COMBO",
+     "widget": {
+      "name": "setting"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sky",
+     "name": "sky",
+     "type": "COMBO",
+     "widget": {
+      "name": "sky"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "weather",
+     "name": "weather",
+     "type": "COMBO",
+     "widget": {
+      "name": "weather"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "time_of_day",
+     "name": "time_of_day",
+     "type": "COMBO",
+     "widget": {
+      "name": "time_of_day"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background_notes",
+     "name": "background_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "background_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "background",
+     "name": "background",
+     "type": "STRING",
+     "links": [
+      7
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_background",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "BACKGROUND": "",
+     "background_type": "simple_background",
+     "background_color": "white_background",
+     "background_multiple_colors": "none",
+     "background_pattern": "none",
+     "themed_background": "none",
+     "background_medium": "none",
+     "setting": "none",
+     "sky": "none",
+     "weather": "none",
+     "time_of_day": "none",
+     "background_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "simple_background",
+    "white_background",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "BACKGROUND": "",
+    "background_type": "simple_background",
+    "background_color": "white_background",
+    "background_multiple_colors": "none",
+    "background_pattern": "none",
+    "themed_background": "none",
+    "background_medium": "none",
+    "setting": "none",
+    "sky": "none",
+    "weather": "none",
+    "time_of_day": "none",
+    "background_notes": ""
+   }
+  },
+  {
+   "id": 8,
+   "type": "HimeSCENELIGHT_lighting",
+   "pos": [
+    1340,
+    550
+   ],
+   "size": [
+    400,
+    376
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LIGHTING",
+     "name": "LIGHTING",
+     "type": "STRING",
+     "widget": {
+      "name": "LIGHTING"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "light_direction",
+     "name": "light_direction",
+     "type": "COMBO",
+     "widget": {
+      "name": "light_direction"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "light_quality",
+     "name": "light_quality",
+     "type": "COMBO",
+     "widget": {
+      "name": "light_quality"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "environmental_light",
+     "name": "environmental_light",
+     "type": "COMBO",
+     "widget": {
+      "name": "environmental_light"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "light_source",
+     "name": "light_source",
+     "type": "COMBO",
+     "widget": {
+      "name": "light_source"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shadow",
+     "name": "shadow",
+     "type": "COMBO",
+     "widget": {
+      "name": "shadow"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "focus_and_lens",
+     "name": "focus_and_lens",
+     "type": "COMBO",
+     "widget": {
+      "name": "focus_and_lens"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "action_effect",
+     "name": "action_effect",
+     "type": "COMBO",
+     "widget": {
+      "name": "action_effect"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "postprocessing",
+     "name": "postprocessing",
+     "type": "COMBO",
+     "widget": {
+      "name": "postprocessing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "silhouette_effect",
+     "name": "silhouette_effect",
+     "type": "COMBO",
+     "widget": {
+      "name": "silhouette_effect"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lighting_notes",
+     "name": "lighting_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "lighting_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "lighting",
+     "name": "lighting",
+     "type": "STRING",
+     "links": [
+      8
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENELIGHT_lighting",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "LIGHTING": "",
+     "light_direction": "none",
+     "light_quality": "none",
+     "environmental_light": "none",
+     "light_source": "none",
+     "shadow": "none",
+     "focus_and_lens": "none",
+     "action_effect": "none",
+     "postprocessing": "none",
+     "silhouette_effect": "none",
+     "lighting_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "LIGHTING": "",
+    "light_direction": "none",
+    "light_quality": "none",
+    "environmental_light": "none",
+    "light_source": "none",
+    "shadow": "none",
+    "focus_and_lens": "none",
+    "action_effect": "none",
+    "postprocessing": "none",
+    "silhouette_effect": "none",
+    "lighting_notes": ""
+   }
+  },
+  {
+   "id": 9,
+   "type": "HimeSCENEassembleLIGHT",
+   "pos": [
+    1840,
+    90
+   ],
+   "size": [
+    293.3365234375,
+    276
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "camera",
+     "name": "camera",
+     "shape": 7,
+     "type": "STRING",
+     "link": 1
+    },
+    {
+     "localized_name": "subject",
+     "name": "subject",
+     "shape": 7,
+     "type": "STRING",
+     "link": 2
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "shape": 7,
+     "type": "STRING",
+     "link": 3
+    },
+    {
+     "localized_name": "pose",
+     "name": "pose",
+     "shape": 7,
+     "type": "STRING",
+     "link": 4
+    },
+    {
+     "localized_name": "positioning",
+     "name": "positioning",
+     "shape": 7,
+     "type": "STRING",
+     "link": 5
+    },
+    {
+     "localized_name": "nsfw",
+     "name": "nsfw",
+     "shape": 7,
+     "type": "STRING",
+     "link": 6
+    },
+    {
+     "localized_name": "background",
+     "name": "background",
+     "shape": 7,
+     "type": "STRING",
+     "link": 7
+    },
+    {
+     "localized_name": "lighting",
+     "name": "lighting",
+     "shape": 7,
+     "type": "STRING",
+     "link": 8
+    },
+    {
+     "localized_name": "scene_name",
+     "name": "scene_name",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "scene_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "assembled_scene",
+     "name": "assembled_scene",
+     "type": "STRING",
+     "links": [
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENEassembleLIGHT",
+    "hime_widget_values": {
+     "scene_name": "My_Scene"
+    }
+   },
+   "widgets_values": [
+    "My_Scene"
+   ],
+   "widgets_values_named": {
+    "scene_name": "My_Scene"
+   }
+  },
+  {
+   "id": 10,
+   "type": "HimeSCENEloader",
+   "pos": [
+    2173.3365234375,
+    90
+   ],
+   "size": [
+    270,
+    58
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "file_name",
+     "name": "file_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "file_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "loaded_scene",
+     "name": "loaded_scene",
+     "type": "STRING",
+     "links": [
+      10
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENEloader"
+   },
+   "widgets_values": [
+    "None"
+   ],
+   "widgets_values_named": {
+    "file_name": "None"
+   }
+  },
+  {
+   "id": 11,
+   "type": "HimeSCENEcomposerLIGHT",
+   "pos": [
+    2173.3365234375,
+    208
+   ],
+   "size": [
+    296.5904296875,
+    414
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "assembled_scene",
+     "name": "assembled_scene",
+     "shape": 7,
+     "type": "STRING",
+     "link": 9
+    },
+    {
+     "localized_name": "loaded_scene",
+     "name": "loaded_scene",
+     "shape": 7,
+     "type": "STRING",
+     "link": 10
+    },
+    {
+     "localized_name": "camera",
+     "name": "camera",
+     "type": "COMBO",
+     "widget": {
+      "name": "camera"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "subject",
+     "name": "subject",
+     "type": "COMBO",
+     "widget": {
+      "name": "subject"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "COMBO",
+     "widget": {
+      "name": "style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pose",
+     "name": "pose",
+     "type": "COMBO",
+     "widget": {
+      "name": "pose"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "positioning",
+     "name": "positioning",
+     "type": "COMBO",
+     "widget": {
+      "name": "positioning"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nsfw",
+     "name": "nsfw",
+     "type": "COMBO",
+     "widget": {
+      "name": "nsfw"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background",
+     "name": "background",
+     "type": "COMBO",
+     "widget": {
+      "name": "background"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lighting",
+     "name": "lighting",
+     "type": "COMBO",
+     "widget": {
+      "name": "lighting"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "camera",
+     "name": "camera",
+     "type": "STRING",
+     "links": [
+      11
+     ]
+    },
+    {
+     "localized_name": "subject",
+     "name": "subject",
+     "type": "STRING",
+     "links": [
+      12
+     ]
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "STRING",
+     "links": [
+      13
+     ]
+    },
+    {
+     "localized_name": "pose",
+     "name": "pose",
+     "type": "STRING",
+     "links": [
+      14
+     ]
+    },
+    {
+     "localized_name": "positioning",
+     "name": "positioning",
+     "type": "STRING",
+     "links": [
+      15
+     ]
+    },
+    {
+     "localized_name": "nsfw",
+     "name": "nsfw",
+     "type": "STRING",
+     "links": [
+      16
+     ]
+    },
+    {
+     "localized_name": "background",
+     "name": "background",
+     "type": "STRING",
+     "links": [
+      17
+     ]
+    },
+    {
+     "localized_name": "lighting",
+     "name": "lighting",
+     "type": "STRING",
+     "links": [
+      18
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeSCENEcomposerLIGHT",
+    "hime_scene_composer_state": {
+     "source": "assembled"
+    },
+    "hime_widget_values": {
+     "camera": "assembled",
+     "subject": "assembled",
+     "style": "assembled",
+     "pose": "assembled",
+     "positioning": "assembled",
+     "nsfw": "assembled",
+     "background": "assembled",
+     "lighting": "assembled"
+    }
+   },
+   "widgets_values": [
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled"
+   ],
+   "widgets_values_named": {
+    "camera": "assembled",
+    "subject": "assembled",
+    "style": "assembled",
+    "pose": "assembled",
+    "positioning": "assembled",
+    "nsfw": "assembled",
+    "background": "assembled",
+    "lighting": "assembled"
+   }
+  },
+  {
+   "id": 12,
+   "type": "Note",
+   "pos": [
+    2569.926953125,
+    90
+   ],
+   "size": [
+    380,
+    240
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "SCENE BUILDER\n1. Choose the tags and press RUN.\n2. SAVE NEW SCENE writes the recipe to SCENES/.\n3. In the composer, choose loaded or assembled for each section.\n4. Connect the outputs to your positive prompt."
+   ],
+   "widgets_values_named": {
+    "text": "SCENE BUILDER\n1. Choose the tags and press RUN.\n2. SAVE NEW SCENE writes the recipe to SCENES/.\n3. In the composer, choose loaded or assembled for each section.\n4. Connect the outputs to your positive prompt."
+   },
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 13,
+   "type": "HimeSTRENGTH",
+   "pos": [
+    2989.926953125,
+    90
+   ],
+   "size": [
+    400,
+    1102
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "combine_same_strength",
+     "name": "combine_same_strength",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "combine_same_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_1",
+     "name": "text_1",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_1"
+     },
+     "link": 11
+    },
+    {
+     "localized_name": "enable_1",
+     "name": "enable_1",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_1"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_1",
+     "name": "strength_1",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_1"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_2",
+     "name": "text_2",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_2"
+     },
+     "link": 12
+    },
+    {
+     "localized_name": "enable_2",
+     "name": "enable_2",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_2"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_2",
+     "name": "strength_2",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_2"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_3",
+     "name": "text_3",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_3"
+     },
+     "link": 13
+    },
+    {
+     "localized_name": "enable_3",
+     "name": "enable_3",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_3"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_3",
+     "name": "strength_3",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_3"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_4",
+     "name": "text_4",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_4"
+     },
+     "link": 14
+    },
+    {
+     "localized_name": "enable_4",
+     "name": "enable_4",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_4"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_4",
+     "name": "strength_4",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_4"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_5",
+     "name": "text_5",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_5"
+     },
+     "link": 15
+    },
+    {
+     "localized_name": "enable_5",
+     "name": "enable_5",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_5"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_5",
+     "name": "strength_5",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_5"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_6",
+     "name": "text_6",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_6"
+     },
+     "link": 16
+    },
+    {
+     "localized_name": "enable_6",
+     "name": "enable_6",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_6"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_6",
+     "name": "strength_6",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_6"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_7",
+     "name": "text_7",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_7"
+     },
+     "link": 17
+    },
+    {
+     "localized_name": "enable_7",
+     "name": "enable_7",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_7"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_7",
+     "name": "strength_7",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_7"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_8",
+     "name": "text_8",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_8"
+     },
+     "link": 18
+    },
+    {
+     "localized_name": "enable_8",
+     "name": "enable_8",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_8"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_8",
+     "name": "strength_8",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_8"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_9",
+     "name": "text_9",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_9"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "enable_9",
+     "name": "enable_9",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_9"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_9",
+     "name": "strength_9",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_9"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "text_10",
+     "name": "text_10",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "text_10"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "enable_10",
+     "name": "enable_10",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enable_10"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_10",
+     "name": "strength_10",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_10"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "full_prompt",
+     "name": "full_prompt",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "HimeSTRENGTH (preview of the scene)",
+   "properties": {
+    "Node name for S&R": "HimeSTRENGTH",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "combine_same_strength": false,
+     "text_1": "",
+     "enable_1": true,
+     "strength_1": 1,
+     "text_2": "",
+     "enable_2": true,
+     "strength_2": 1,
+     "text_3": "",
+     "enable_3": true,
+     "strength_3": 1,
+     "text_4": "",
+     "enable_4": true,
+     "strength_4": 1,
+     "text_5": "",
+     "enable_5": true,
+     "strength_5": 1,
+     "text_6": "",
+     "enable_6": true,
+     "strength_6": 1,
+     "text_7": "",
+     "enable_7": true,
+     "strength_7": 1,
+     "text_8": "",
+     "enable_8": true,
+     "strength_8": 1,
+     "text_9": "",
+     "enable_9": false,
+     "strength_9": 1,
+     "text_10": "",
+     "enable_10": false,
+     "strength_10": 1
+    }
+   },
+   "widgets_values": [
+    "yes",
+    false,
+    "",
+    true,
+    1,
+    "",
+    true,
+    1,
+    "",
+    true,
+    1,
+    "",
+    true,
+    1,
+    "",
+    true,
+    1,
+    "",
+    true,
+    1,
+    "",
+    true,
+    1,
+    "",
+    true,
+    1,
+    "",
+    false,
+    1,
+    "",
+    false,
+    1
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "combine_same_strength": false,
+    "text_1": "",
+    "enable_1": true,
+    "strength_1": 1,
+    "text_2": "",
+    "enable_2": true,
+    "strength_2": 1,
+    "text_3": "",
+    "enable_3": true,
+    "strength_3": 1,
+    "text_4": "",
+    "enable_4": true,
+    "strength_4": 1,
+    "text_5": "",
+    "enable_5": true,
+    "strength_5": 1,
+    "text_6": "",
+    "enable_6": true,
+    "strength_6": 1,
+    "text_7": "",
+    "enable_7": true,
+    "strength_7": 1,
+    "text_8": "",
+    "enable_8": true,
+    "strength_8": 1,
+    "text_9": "",
+    "enable_9": false,
+    "strength_9": 1,
+    "text_10": "",
+    "enable_10": false,
+    "strength_10": 1
+   }
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   9,
+   0,
+   "STRING"
+  ],
+  [
+   2,
+   2,
+   0,
+   9,
+   1,
+   "STRING"
+  ],
+  [
+   3,
+   3,
+   0,
+   9,
+   2,
+   "STRING"
+  ],
+  [
+   4,
+   4,
+   0,
+   9,
+   3,
+   "STRING"
+  ],
+  [
+   5,
+   5,
+   0,
+   9,
+   4,
+   "STRING"
+  ],
+  [
+   6,
+   6,
+   0,
+   9,
+   5,
+   "STRING"
+  ],
+  [
+   7,
+   7,
+   0,
+   9,
+   6,
+   "STRING"
+  ],
+  [
+   8,
+   8,
+   0,
+   9,
+   7,
+   "STRING"
+  ],
+  [
+   9,
+   9,
+   0,
+   11,
+   0,
+   "STRING"
+  ],
+  [
+   10,
+   10,
+   0,
+   11,
+   1,
+   "STRING"
+  ],
+  [
+   11,
+   11,
+   0,
+   13,
+   2,
+   "STRING"
+  ],
+  [
+   12,
+   11,
+   1,
+   13,
+   5,
+   "STRING"
+  ],
+  [
+   13,
+   11,
+   2,
+   13,
+   8,
+   "STRING"
+  ],
+  [
+   14,
+   11,
+   3,
+   13,
+   11,
+   "STRING"
+  ],
+  [
+   15,
+   11,
+   4,
+   13,
+   14,
+   "STRING"
+  ],
+  [
+   16,
+   11,
+   5,
+   13,
+   17,
+   "STRING"
+  ],
+  [
+   17,
+   11,
+   6,
+   13,
+   20,
+   "STRING"
+  ],
+  [
+   18,
+   11,
+   7,
+   13,
+   23,
+   "STRING"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "SCENE LIGHT: choose the tags",
+   "bounding": [
+    0,
+    0,
+    1770,
+    1432
+   ],
+   "color": "#3f5a8a",
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "SCENE: save, load, compose",
+   "bounding": [
+    1820,
+    0,
+    679.9269531250002,
+    672
+   ],
+   "color": "#3f5a8a",
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "HOW TO USE",
+   "bounding": [
+    2549.926953125,
+    0,
+    870,
+    1242
+   ],
+   "color": "#555",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.9,
+   "offset": [
+    416,
+    110
+   ]
+  }
+ },
+ "version": 0.4
+}

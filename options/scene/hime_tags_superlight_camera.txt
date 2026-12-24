@@ -1,0 +1,24 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 1
+
+
+["CAMERA"]
+type = "group"
+includes = ["CAMERA", "COMPOSITION", "FOCUS", "CENSORSHIP"]
+
+["camera"]
+type = "multiline"
+label = "camera"
+
+["composition"]
+type = "multiline"
+label = "composition"
+
+["focus"]
+type = "multiline"
+label = "focus"
+
+["censorship"]
+type = "multiline"
+label = "censorship"

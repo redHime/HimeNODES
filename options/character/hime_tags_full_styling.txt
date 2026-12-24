@@ -1,0 +1,147 @@
+file_priority = 4
+["MAKE_UP"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[eyes_makeup]
+eyeliner = "eyeliner"
+mascara = "mascara"
+
+[eyeshadow_color]
+aqua_eyeshadow = "aqua_eyeshadow"
+black_eyeshadow = "black_eyeshadow"
+blue_eyeshadow = "blue_eyeshadow"
+brown_eyeshadow = "brown_eyeshadow"
+gold_eyeshadow = "gold_eyeshadow"
+green_eyeshadow = "green_eyeshadow"
+grey_eyeshadow = "grey_eyeshadow"
+purple_eyeshadow = "purple_eyeshadow"
+multicolored_eyeshadow = "multicolored_eyeshadow"
+orange_eyeshadow = "orange_eyeshadow"
+pink_eyeshadow = "pink_eyeshadow"
+red_eyeshadow = "red_eyeshadow"
+silver_eyeshadow = "silver_eyeshadow"
+white_eyeshadow = "white_eyeshadow"
+yellow_eyeshadow = "yellow_eyeshadow"
+
+[lips_makeup]
+lip_balm = "lip_balm"
+lip_gloss = "lip_gloss"
+lipstick = "lipstick"
+
+[lips_color]
+aqua_lips = "aqua_lips"
+black_lips = "black_lips"
+blue_lips = "blue_lips"
+brown_lips = "brown_lips"
+gold_lips = "gold_lips"
+green_lips = "green_lips"
+grey_lips = "grey_lips"
+purple_lips = "purple_lips"
+multicolored_lips = "multicolored_lips"
+orange_lips = "orange_lips"
+pink_lips = "pink_lips"
+red_lips = "red_lips"
+silver_lips = "silver_lips"
+white_lips = "white_lips"
+yellow_lips = "yellow_lips"
+
+[make_up_notes]
+type = "multiline"
+
+["FACE_JEWELRY"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[earring_type]
+floating_earring = "floating_earring"
+hoop_earrings = "hoop_earrings"
+stud_earrings = "stud_earrings"
+ear_piercing = "ear_piercing"
+industrial_piercing = "industrial_piercing"
+ear_chain = "ear_chain"
+plug_piercing = "plug_piercing"
+animal_ear_piercing = "animal_ear_piercing"
+earclip = "earclip"
+
+[earring_design]
+ball_earrings = "ball_earrings"
+bell_earrings = "bell_earrings"
+cherry_earrings = "cherry_earrings"
+crescent_earrings = "crescent_earrings"
+cross_earrings = "cross_earrings"
+crystal_earrings = "crystal_earrings"
+flower_earrings = "flower_earrings"
+food_themed_earrings = "food_themed_earrings"
+heart_earrings = "heart_earrings"
+hoop_earrings = "hoop_earrings"
+jack_o_lantern_earrings = "jack_o_lantern_earrings"
+magatama_earrings = "magatama_earrings"
+orange_shaped_earrings = "orange_shaped_earrings"
+pearl_earrings = "pearl_earrings"
+pill_earrings = "pill_earrings"
+pineapple_earrings = "pineapple_earrings"
+planet_earrings = "planet_earrings"
+pom_pom_earrings = "pom_pom_earrings"
+potara_earrings = "potara_earrings"
+shell_earrings = "shell_earrings"
+skull_earrings = "skull_earrings"
+snowflake_earrings = "snowflake_earrings"
+spade_earrings = "spade_earrings"
+star_earrings = "star_earrings"
+strawberry_earrings = "strawberry_earrings"
+stud_earrings = "stud_earrings"
+tassel_earrings = "tassel_earrings"
+tooth_earrings = "tooth_earrings"
+yin_yang_earrings = "yin_yang_earrings"
+
+[head_accesory]
+eyebrow_piercing = "eyebrow_piercing"
+anti_eyebrow_piercing = "anti_eyebrow_piercing"
+eyelid_piercing = "eyelid_piercing"
+lip_piercing = "lip_piercing"
+labret_piercing = "labret_piercing"
+neck_piercing = "neck_piercing"
+nose_piercing = "nose_piercing"
+bridge_piercing = "bridge_piercing"
+tongue_piercing = "tongue_piercing"
+face_chain = "face_chain"
+head_chain = "head_chain"
+headpiece = "headpiece"
+
+[face_jewelry_notes]
+type = "multiline"
+
+["NAILS"]
+type = "group"
+frame = ["UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[fingernails]
+fingernails = "fingernails"
+long_fingernails = "long_fingernails"
+very_long_fingernails = "very_long_fingernails"
+fake_nails = "fake_nails"
+sharp_fingernails = "sharp_fingernails"
+claws = "claws"
+
+[nails_colors]
+aqua_nails = "aqua_nails"
+black_nails = "black_nails"
+blue_nails = "blue_nails"
+brown_nails = "brown_nails"
+green_nails = "green_nails"
+grey_nails = "grey_nails"
+orange_nails = "orange_nails"
+pink_nails = "pink_nails"
+purple_nails = "purple_nails"
+red_nails = "red_nails"
+white_nails = "white_nails"
+yellow_nails = "yellow_nails"
+nail_art = "nail_art"
+gem-studded_nails = "gem-studded_nails"
+
+[nails_notes]
+type = "multiline"

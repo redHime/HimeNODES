@@ -1,0 +1,171 @@
+# HimeNODES LIGHT grimoire, generated from the full grimoires.
+# Each group lists the full-version groups it replaces in "includes",
+# so the LIGHT composer can also read recipes made with the full nodes.
+#
+# NOTE: items marked type = "combine" join a palette word and an item
+# (red + shirt = red_shirt, plaid + shirt = plaid_shirt). Not every
+# combination is an official Danbooru tag.
+file_priority = 3
+
+
+["UPPER BODY"]
+type = "group"
+frame = ["UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["TORSO", "CORE"]
+
+["upperbody_shape"]
+"thick_arms" = "thick_arms"
+"muscular upperbody" = "broad_shoulders, thick_neck, biceps, triceps, deltoids"
+
+["breast_size"]
+"flat_chest" = "flat_chest"
+"small_breasts" = "small_breasts"
+"medium_breasts" = "medium_breasts"
+"large_breasts" = "large_breasts"
+"huge_breasts" = "huge_breasts"
+"gigantic_breasts" = "gigantic_breasts"
+"pectorals" = "pectorals"
+"large_pectorals" = "large_pectorals"
+"manboobs" = "manboobs"
+
+["breast_shapes"]
+"asymmetrical_breasts" = "asymmetrical_breasts"
+"perky_breasts" = "perky_breasts"
+"pointy_breasts" = "pointy_breasts"
+"sagging_breasts" = "sagging_breasts"
+"uniboob" = "uniboob"
+"breasts_apart" = "breasts_apart"
+
+["belly"]
+"linea_alba" = "linea_alba"
+"linea_semilunaris" = "linea_semilunaris"
+"obliques" = "obliques"
+"abs" = "abs"
+"belly" = "belly"
+"fat_rolls" = "fat_rolls"
+"big_belly" = "big_belly"
+"pregnant" = "pregnant"
+"inflation" = "inflation"
+
+["waist"]
+"narrow_waist" = "narrow_waist"
+"strongman_waist" = "strongman_waist"
+"muffin_top" = "muffin_top"
+
+["hips"]
+"hip_dips" = "hip_dips"
+"love_handles" = "love_handles"
+"wide_hips" = "wide_hips"
+
+["upper_body_notes"]
+type = "multiline"
+
+["LOWER BODY"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["ASS", "LEGS"]
+
+["ass"]
+"flat_ass" = "flat_ass"
+"huge_ass" = "huge_ass"
+"gigantic_ass" = "gigantic_ass"
+
+["thighs"]
+"groin_tendon" = "groin_tendon"
+"thick_thighs" = "thick_thighs"
+
+["legs"]
+"long_legs" = "long_legs"
+"slim_legs" = "slim_legs"
+
+["lower_body_notes"]
+type = "multiline"
+
+["BREAST"]
+type = "group"
+frame = ["UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["NAKED"]
+includes = ["BREAST"]
+
+["nipples"]
+"dark_nipples" = "dark_nipples"
+"covered_nipples" = "covered_nipples"
+"gaping_nipples" = "gaping_nipples"
+"huge_nipples" = "huge_nipples"
+"nipple_indents" = "nipple_indents"
+"inverted_nipples" = "inverted_nipples"
+"long_nipples" = "long_nipples"
+"no_nipples" = "no_nipples"
+"puffy_nipples" = "puffy_nipples"
+"small_nipples" = "small_nipples"
+
+["areolae"]
+"areola_slip" = "areola_slip"
+"dark_areolae" = "dark_areolae"
+"glands_of_montgomery" = "glands_of_montgomery"
+"large_areolae" = "large_areolae"
+"light_areolae" = "light_areolae"
+
+["breast_notes"]
+type = "multiline"
+
+["GENITALS"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["NAKED"]
+includes = ["GENITALS", "ANUS"]
+
+["navel"]
+"navel" = "navel"
+"covered_navel" = "covered_navel"
+"navel_cutout" = "navel_cutout"
+"navel_hair" = "navel_hair"
+"navel_piercing" = "navel_piercing"
+"no_navel" = "no_navel"
+"outie_navel" = "outie_navel"
+"x_navel" = "x_navel"
+
+["pubic_hair"]
+"colored_pubic_hair" = "colored_pubic_hair"
+"excessive_pubic_hair" = "excessive_pubic_hair"
+"sparse_pubic_hair" = "sparse_pubic_hair"
+"shaped_pubic_hair" = "shaped_pubic_hair"
+"female_pubic_hair" = "female_pubic_hair"
+"male_pubic_hair" = "male_pubic_hair"
+"mismatched_pubic_hair" = "mismatched_pubic_hair"
+"pubic_hair_peek" = "pubic_hair_peek"
+"pubic_stubble" = "pubic_stubble"
+"stray_pubic_hair" = "stray_pubic_hair"
+
+["clitoris_penis"]
+"clitoris" = "clitoris"
+"erect_clitoris" = "erect_clitoris"
+"small_penis" = "small_penis"
+"large_penis" = "large_penis"
+"huge_penis" = "huge_penis"
+"gigantic_penis" = "gigantic_penis"
+
+["pussy_testicles"]
+"no_pussy" = "no_pussy"
+"pussy" = "pussy"
+"cleft_of_venus" = "cleft_of_venus"
+"labia" = "labia"
+"dark_labia" = "dark_labia"
+"long_labia" = "long_labia"
+"mons_pubis" = "mons_pubis"
+"fat_mons" = "fat_mons"
+"small_testicles" = "small_testicles"
+"large_testicles" = "large_testicles"
+"huge_testicles" = "huge_testicles"
+"gigantic_testicles" = "gigantic_testicles"
+
+["anus"]
+"no_anus" = "no_anus"
+"puckered_anus" = "puckered_anus"
+"spread_anus" = "spread_anus"
+"tiny_anus" = "tiny_anus"
+
+["genitals_notes"]
+type = "multiline"

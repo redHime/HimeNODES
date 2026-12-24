@@ -1,0 +1,20 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 3
+
+
+["STYLE"]
+type = "group"
+includes = ["STYLE", "MEDIUM / LINEWORK", "COLOR"]
+
+["style"]
+type = "multiline"
+label = "style"
+
+["medium_linework"]
+type = "multiline"
+label = "medium / linework"
+
+["color"]
+type = "multiline"
+label = "color"

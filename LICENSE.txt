@@ -1,0 +1,115 @@
+HimeNODES LICENSE | MIT License + Commons Clause + ADDITIONAL CONDITIONS v1.0
+This license applies to the original HimeNODES code and assets created by redHime.
+
+---
+
+MIT License
+
+Copyright (c) 2026 redHime
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+and associated documentation files (the “Software”), to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+Commons Clause License Condition v1.0
+
+The Software is provided to you by the Licensor under the
+License, as defined below, subject to the following
+condition.
+
+Without limiting other conditions in the License, the grant
+of rights under the License will not include, and the
+License does not grant to you, the right to Sell the
+Software.
+
+For purposes of the foregoing, “Sell” means practicing any
+or all of the rights granted to you under the License to
+provide to third parties, for a fee or other consideration
+(including without limitation fees for hosting or
+consulting/ support services related to the Software), a
+product or service whose value derives, entirely or
+substantially, from the functionality of the Software. Any
+license notice or attribution required by the License must
+also include this Commons Clause License Condition
+notice.
+
+Software: HimeNODES (utility, scene, character, ...)
+License: MIT License
+Licensor: redHime
+
+---
+
+ADDITIONAL CONDITIONS v1.0
+
+These Additional Conditions apply to HimeNODES and to every Modified Version
+containing or derived from any substantial portion of the Software.
+
+1. PRECEDENCE
+
+To the extent that these Additional Conditions conflict with the MIT License
+or the Commons Clause, these Additional Conditions shall control.
+All permissions not expressly restricted below remain available.
+
+2. MODIFIED VERSIONS
+
+The prohibition on paid distribution applies regardless of the number,
+nature or extent of the modifications made to the Software.
+Adding substantial functionality, rewriting portions of the Software,
+changing its name or interface, or combining it with other software does
+not grant permission to sell the Software or a Modified Version.
+
+3. PAID PRODUCTS AND BUNDLES
+
+The Software or a Modified Version may not be distributed as part of any
+paid bundle, software pack, product, subscription, membership, course,
+marketplace listing or other offering requiring payment or other
+consideration.
+This restriction applies even when:
+a. the Software is described as a free bonus, gift or complimentary
+   component;
+b. the paid offering contains additional software or other materials; or
+c. the value of the complete offering does not derive substantially from
+   HimeNODES.
+4. PERMITTED COMMERCIAL OUTPUTS
+
+These restrictions do not prohibit commercial use of HimeNODES as a tool.
+Images, videos, animations, renders, prompts, workflow files and other
+creative outputs produced using HimeNODES may be used, licensed and sold,
+provided that they do not contain or distribute the Software, a Modified
+Version or a substantial portion of its source code.
+Paid creative services, workflow design, rendering, image generation,
+consulting and production work are also permitted, provided that payment
+is not required to obtain the Software or a Modified Version.
+
+5. FREE REDISTRIBUTION
+
+The Software and Modified Versions may be redistributed free of charge,
+provided that all copyright notices, licence texts, third-party notices
+and these Additional Conditions are preserved.
+Modified Versions must clearly state that they are unofficial and must
+identify significant changes.
+
+6. THIRD-PARTY MATERIAL
+
+These Additional Conditions apply only to material for which the
+HimeNODES copyright holder owns the necessary rights.
+Third-party material remains subject to its original licence. In
+particular, portions adapted from ComfyUI-Custom-Scripts by
+pythongosssss remain available under their original MIT License.
+
+---

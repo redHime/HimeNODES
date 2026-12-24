@@ -1,0 +1,513 @@
+file_priority = 9
+
+["LOWERBODY_WEAR"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED"]
+
+[belt_colors]
+belt = "belt"
+black_belt = "black_belt"
+blue_belt = "blue_belt"
+brown_belt = "brown_belt"
+green_belt = "green_belt"
+grey_belt = "grey_belt"
+orange_belt = "orange_belt"
+pink_belt = "pink_belt"
+purple_belt = "purple_belt"
+red_belt = "red_belt"
+white_belt = "white_belt"
+yellow_belt = "yellow_belt"
+
+[belt_types]
+gem_belt = "gem_belt"
+championship_belt = "championship_belt"
+chain_belt = "chain_belt"
+crossed_belts = "crossed_belts"
+gunbelt = "gunbelt"
+loose_belt = "loose_belt"
+long_belt = "long_belt"
+martial_arts_belt = "martial_arts_belt"
+o_ring_belt = "o-ring_belt"
+rope_belt = "rope_belt"
+string_belt = "string_belt"
+studded_belt = "studded_belt"
+torn_belt = "torn_belt"
+
+[belt_patterns]
+camouflage_belt = "camouflage_belt"
+plaid_belt = "plaid_belt"
+striped_belt = "striped_belt"
+
+[belt_wearing]
+multiple_belts = "multiple_belts"
+naked_belt = "naked_belt"
+open_belt = "open_belt"
+
+[belt_addons]
+bandolier = "bandolier"
+belt_bag = "belt_bag"
+belt_pouch = "belt_pouch"
+belt_buckle = "belt_buckle"
+belt_chain = "belt_chain"
+book_holster = "book_holster"
+condom_belt = "condom_belt"
+utility_belt = "utility_belt"
+
+[pants_colors]
+pants = "pants"
+aqua_pants = "aqua_pants"
+black_pants = "black_pants"
+blue_pants = "blue_pants"
+brown_pants = "brown_pants"
+burgundy_pants = "burgundy_pants"
+green_pants = "green_pants"
+grey_pants = "grey_pants"
+orange_pants = "orange_pants"
+pink_pants = "pink_pants"
+purple_pants = "purple_pants"
+red_pants = "red_pants"
+white_pants = "white_pants"
+yellow_pants = "yellow_pants"
+gradient_pants = "gradient_pants"
+multicolored_pants = "multicolored_pants"
+two_tone_pants = "two-tone_pants"
+
+[pants_types]
+bell_bottoms = "bell-bottoms"
+capri_pants = "capri_pants"
+cargo_pants = "cargo_pants"
+carnival_pants = "carnival_pants"
+crye_cut_pants = "crye_cut_pants"
+dress_pants = "dress_pants"
+harem_pants = "harem_pants"
+hakama_pants = "hakama_pants"
+jeans = "jeans"
+jodhpurs = "jodhpurs"
+khaki_pants = "khaki_pants"
+parachute_pants = "parachute_pants"
+sweatpants = "sweatpants"
+tear_away_pants = "tear-away_pants"
+track_pants = "track_pants"
+yoga_pants = "yoga_pants"
+
+[pants_patterns]
+argyle_pants = "argyle_pants"
+camouflage_pants = "camouflage_pants"
+checkered_pants = "checkered_pants"
+gingham_pants = "gingham_pants"
+pinstripe_pants = "pinstripe_pants"
+plaid_pants = "plaid_pants"
+print_pants = "print_pants"
+striped_pants = "striped_pants"
+vertical_striped_pants = "vertical-striped_pants"
+
+[pants_fit]
+baggy_pants = "baggy_pants"
+sagging_pants = "sagging_pants"
+tight_pants = "tight_pants"
+
+[pants_waistlines]
+lowleg_pants = "lowleg_pants"
+high_waist_pants = "high-waist_pants"
+
+[pants_materials]
+fur_pants = "fur_pants"
+latex_pants = "latex_pants"
+leather_pants = "leather_pants"
+
+[pants_designs]
+asymmetrical_pants = "asymmetrical_pants"
+backless_pants = "backless_pants"
+crotchless_pants = "crotchless_pants"
+cross_laced_pants = "cross-laced_pants"
+detached_pants = "detached_pants"
+high_visibility_pants = "high-visibility_pants"
+mismatched_pants = "mismatched_pants"
+puffy_pants = "puffy_pants"
+pumpkin_shaped_pants = "pumpkin-shaped_pants"
+ribbed_pants = "ribbed_pants"
+single_pantsleg = "single_pantsleg"
+suspender_pants = "suspender_pants"
+
+[pants_trims]
+frilled_pants = "frilled_pants"
+fringe_trimmed_pants = "fringe-trimmed_pants"
+fur_trimmed_pants = "fur-trimmed_pants"
+ribbon_trimmed_pants = "ribbon-trimmed_pants"
+spiked_pants = "spiked_pants"
+stitched_pants = "stitched_pants"
+studded_pants = "studded_pants"
+
+[pants_wearing]
+pants_rolled_up = "pants_rolled_up"
+torn_pants = "torn_pants"
+
+[pants_sets]
+pant_suit = "pant_suit"
+
+[shorts_colors]
+shorts = "shorts"
+aqua_shorts = "aqua_shorts"
+black_shorts = "black_shorts"
+blue_shorts = "blue_shorts"
+brown_shorts = "brown_shorts"
+green_shorts = "green_shorts"
+grey_shorts = "grey_shorts"
+orange_shorts = "orange_shorts"
+pink_shorts = "pink_shorts"
+purple_shorts = "purple_shorts"
+red_shorts = "red_shorts"
+white_shorts = "white_shorts"
+yellow_shorts = "yellow_shorts"
+gradient_shorts = "gradient_shorts"
+multicolored_shorts = "multicolored_shorts"
+two_tone_shorts = "two-tone_shorts"
+
+[shorts_types]
+bike_shorts = "bike_shorts"
+bikini_shorts = "bikini_shorts"
+boxers = "boxers"
+boxing_shorts = "boxing_shorts"
+cargo_shorts = "cargo_shorts"
+cutoffs = "cutoffs"
+denim_shorts = "denim_shorts"
+dolphin_shorts = "dolphin_shorts"
+gym_shorts = "gym_shorts"
+hakama_shorts = "hakama_shorts"
+
+[shorts_patterns]
+camouflage_shorts = "camouflage_shorts"
+checkered_shorts = "checkered_shorts"
+pinstripe_shorts = "pinstripe_shorts"
+plaid_shorts = "plaid_shorts"
+polka_dot_shorts = "polka_dot_shorts"
+print_shorts = "print_shorts"
+striped_shorts = "striped_shorts"
+vertical_striped_shorts = "vertical-striped_shorts"
+
+[shorts_lengths]
+short_shorts = "short_shorts"
+micro_shorts = "micro_shorts"
+
+[shorts_waistlines]
+lowleg_shorts = "lowleg_shorts"
+high_waist_shorts = "high-waist_shorts"
+
+[shorts_fit]
+baggy_shorts = "baggy_shorts"
+taut_shorts = "taut_shorts"
+
+[shorts_materials]
+see_through_shorts = "see-through_shorts"
+
+[shorts_designs]
+highleg_shorts = "highleg_shorts"
+puffy_shorts = "puffy_shorts"
+ribbed_shorts = "ribbed_shorts"
+side_slit_shorts = "side_slit_shorts"
+suspender_shorts = "suspender_shorts"
+
+[shorts_trims]
+frilled_shorts = "frilled_shorts"
+fur_trimmed_shorts = "fur-trimmed_shorts"
+lace_trimmed_shorts = "lace-trimmed_shorts"
+ribbon_trimmed_shorts = "ribbon-trimmed_shorts"
+
+[skirt_colors]
+skirt = "skirt"
+aqua_skirt = "aqua_skirt"
+black_skirt = "black_skirt"
+blue_skirt = "blue_skirt"
+brown_skirt = "brown_skirt"
+green_skirt = "green_skirt"
+grey_skirt = "grey_skirt"
+orange_skirt = "orange_skirt"
+pink_skirt = "pink_skirt"
+purple_skirt = "purple_skirt"
+red_skirt = "red_skirt"
+white_skirt = "white_skirt"
+yellow_skirt = "yellow_skirt"
+gradient_skirt = "gradient_skirt"
+multicolored_skirt = "multicolored_skirt"
+
+[skirt_types]
+armored_skirt = "armored_skirt"
+bikini_skirt = "bikini_skirt"
+bubble_skirt = "bubble_skirt"
+chima = "chima"
+dhoti = "dhoti"
+fustanella = "fustanella"
+hakama_skirt = "hakama_skirt"
+hakama_short_skirt = "hakama_short_skirt"
+half_skirt = "half-skirt"
+high_low_skirt = "high-low_skirt"
+hobble_skirt = "hobble_skirt"
+hoop_skirt = "hoop_skirt"
+kilt = "kilt"
+kimono_skirt = "kimono_skirt"
+pencil_skirt = "pencil_skirt"
+pleated_skirt = "pleated_skirt"
+shendyt = "shendyt"
+showgirl_skirt = "showgirl_skirt"
+skort = "skort"
+spank_skirt = "spank_skirt"
+tutu = "tutu"
+ufo_skirt = "ufo_skirt"
+
+[skirt_patterns]
+camouflage_skirt = "camouflage_skirt"
+checkered_skirt = "checkered_skirt"
+horizontal_striped_skirt = "horizontal-striped_skirt"
+plaid_skirt = "plaid_skirt"
+polka_dot_skirt = "polka_dot_skirt"
+print_skirt = "print_skirt"
+striped_skirt = "striped_skirt"
+vertical_striped_skirt = "vertical-striped_skirt"
+
+[skirt_lengths]
+microskirt = "microskirt"
+miniskirt = "miniskirt"
+medium_skirt = "medium_skirt"
+long_skirt = "long_skirt"
+
+[skirt_waistlines]
+lowleg_skirt = "lowleg_skirt"
+high_waist_skirt = "high-waist_skirt"
+
+[skirt_materials]
+denim_skirt = "denim_skirt"
+fur_skirt = "fur_skirt"
+grass_skirt = "grass_skirt"
+latex_skirt = "latex_skirt"
+leather_skirt = "leather_skirt"
+see_through_skirt = "see-through_skirt"
+
+[skirt_fit]
+taut_skirt = "taut_skirt"
+
+[skirt_designs]
+asymmetrical_skirt = "asymmetrical_skirt"
+bow_skirt = "bow_skirt"
+cross_laced_skirt = "cross-laced_skirt"
+frilled_skirt = "frilled_skirt"
+open_skirt = "open_skirt"
+pumpkin_skirt = "pumpkin_skirt"
+side_tie_skirt = "side-tie_skirt"
+suspender_skirt = "suspender_skirt"
+
+[skirt_layers]
+flower_underskirt = "flower_underskirt"
+fruit_underskirt = "fruit_underskirt"
+layered_skirt = "layered_skirt"
+overskirt = "overskirt"
+petticoat = "petticoat"
+
+[skirt_trims]
+fur_trimmed_skirt = "fur-trimmed_skirt"
+lace_trimmed_skirt = "lace-trimmed_skirt"
+ribbon_trimmed_skirt = "ribbon-trimmed_skirt"
+spiked_skirt = "spiked_skirt"
+studded_skirt = "studded_skirt"
+torn_skirt = "torn_skirt"
+
+[skirt_sets]
+skirt_set = "skirt_set"
+skirt_suit = "skirt_suit"
+
+[traditional_lowerwear]
+aoqun = "aoqun"
+duijin_ruqun = "duijin_ruqun"
+jiaoling_ruqun = "jiaoling_ruqun"
+qixiong_ruqun = "qixiong_ruqun"
+qungua = "qungua"
+tanling_ruqun = "tanling_ruqun"
+
+[lowerbody_wear_notes]
+type = "multiline"
+
+["FEET_WEAR"]
+type = "group"
+frame = ["LOWER BODY", "FULL BODY"]
+clothing = ["DRESSED"]
+
+[toenails]
+toenails = "toenails"
+long_toenails = "long_toenails"
+
+[nails_colors]
+aqua_nails = "aqua_nails"
+black_nails = "black_nails"
+blue_nails = "blue_nails"
+brown_nails = "brown_nails"
+green_nails = "green_nails"
+grey_nails = "grey_nails"
+orange_nails = "orange_nails"
+pink_nails = "pink_nails"
+purple_nails = "purple_nails"
+red_nails = "red_nails"
+white_nails = "white_nails"
+yellow_nails = "yellow_nails"
+nail_art = "nail_art"
+
+[footwear_colors]
+aqua_footwear = "aqua_footwear"
+black_footwear = "black_footwear"
+blue_footwear = "blue_footwear"
+brown_footwear = "brown_footwear"
+green_footwear = "green_footwear"
+grey_footwear = "grey_footwear"
+orange_footwear = "orange_footwear"
+pink_footwear = "pink_footwear"
+purple_footwear = "purple_footwear"
+red_footwear = "red_footwear"
+white_footwear = "white_footwear"
+yellow_footwear = "yellow_footwear"
+
+[footwear_types]
+"====BAREFOOT / NO SHOES====" = ""
+barefoot = "barefoot"
+no_shoes = "no_shoes"
+
+"====BOOTS====" = ""
+boots = "boots"
+ballet_boots = "ballet_boots"
+combat_boots = "combat_boots"
+cowboy_boots = "cowboy_boots"
+high_heel_boots = "high_heel_boots"
+riding_boots = "riding_boots"
+santa_boots = "santa_boots"
+snow_boots = "snow_boots"
+ugg_boots = "ugg_boots"
+
+"====CASUAL SHOES====" = ""
+shoes = "shoes"
+clogs = "clogs"
+crocs = "crocs"
+flats = "flats"
+gomusin = "gomusin"
+moccasins = "moccasins"
+yuntouxie = "yuntouxie"
+
+"====FORMAL SHOES====" = ""
+loafers = "loafers"
+kiltie_loafers = "kiltie_loafers"
+penny_loafers = "penny_loafers"
+tassel_loafers = "tassel_loafers"
+mary_janes = "mary_janes"
+monk_shoes = "monk_shoes"
+oxfords = "oxfords"
+saddle_shoes = "saddle_shoes"
+
+"====HIGH HEELS====" = ""
+high_heels = "high_heels"
+dorsay_heels = "d'orsay_heels"
+high_heel_sandals = "high_heel_sandals"
+high_heel_slides = "high_heel_slides"
+pumps = "pumps"
+
+"====SANDALS====" = ""
+flip_flops = "flip_flops"
+geta = "geta"
+gladiator_sandals = "gladiator_sandals"
+okobo = "okobo"
+sandals = "sandals"
+slides = "slides"
+sports_sandals = "sports_sandals"
+t_bar_sandals = "t_bar_sandals"
+waraji = "waraji"
+zouri = "zouri"
+
+"====SLIPPERS====" = ""
+animal_slippers = "animal_slippers"
+ballet_slippers = "ballet_slippers"
+slippers = "slippers"
+uwabaki = "uwabaki"
+
+"====SNEAKERS====" = ""
+sneakers = "sneakers"
+high_heel_sneakers = "high_heel_sneakers"
+high_tops = "high_tops"
+
+"====SPECIAL / UNUSUAL====" = ""
+hull_shoes = "hull_shoes"
+mizugumo = "mizugumo"
+paw_shoes = "paw_shoes"
+roller_shoes = "roller_shoes"
+rudder_footwear = "rudder_footwear"
+
+[footwear_patterns]
+camouflage_footwear = "camouflage_footwear"
+checkered_footwear = "checkered_footwear"
+plaid_footwear = "plaid_footwear"
+polka_dot_footwear = "polka_dot_footwear"
+print_footwear = "print_footwear"
+striped_footwear = "striped_footwear"
+
+[boot_lengths]
+ankle_boots = "ankle_boots"
+knee_boots = "knee_boots"
+thigh_boots = "thigh_boots"
+
+[boot_materials]
+armored_boots = "armored_boots"
+fur_boots = "fur_boots"
+latex_boots = "latex_boots"
+leather_boots = "leather_boots"
+rubber_boots = "rubber_boots"
+
+[boot_designs]
+belt_boots = "belt_boots"
+frilled_boots = "frilled_boots"
+fur_trimmed_boots = "fur-trimmed_boots"
+lace_up_boots = "lace-up_boots"
+platform_boots = "platform_boots"
+spiked_boots = "spiked_boots"
+
+[heel_designs]
+block_heels = "block_heels"
+kitten_heels = "kitten_heels"
+low_block_heels = "low_block_heels"
+platform_heels = "platform_heels"
+stiletto_heels = "stiletto_heels"
+strappy_heels = "strappy_heels"
+trapeze_heels = "trapeze_heels"
+wedge_heels = "wedge_heels"
+
+[footwear_shapes]
+large_shoes = "large_shoes"
+platform_footwear = "platform_footwear"
+pointy_footwear = "pointy_footwear"
+toeless_footwear = "toeless_footwear"
+
+[footwear_decorations]
+footwear_bow = "footwear_bow"
+footwear_ribbon = "footwear_ribbon"
+spiked_shoes = "spiked_shoes"
+winged_footwear = "winged_footwear"
+
+[footwear_wearing]
+asymmetrical_footwear = "asymmetrical_footwear"
+mismatched_footwear = "mismatched_footwear"
+single_shoe = "single_shoe"
+uneven_footwear = "uneven_footwear"
+
+[footwear_color_details]
+colored_shoe_interior = "colored_shoe_interior"
+colored_shoe_soles = "colored_shoe_soles"
+
+[footwear_brands]
+adidas = "adidas"
+air_jordan = "air_jordan"
+asics = "asics"
+christian_louboutin = "christian_louboutin"
+converse = "converse"
+new_balance = "new_balance"
+nike = "nike"
+puma = "puma"
+reebok = "reebok"
+reebok_pumps = "reebok_pumps"
+yeezy = "yeezy"
+
+[feet_wear_notes]
+type = "multiline"

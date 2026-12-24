@@ -1,0 +1,20 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 5
+
+
+["POSITIONING"]
+type = "group"
+includes = ["PLACEMENT", "SPACING", "INTERACTION"]
+
+["placement"]
+type = "multiline"
+label = "placement"
+
+["spacing"]
+type = "multiline"
+label = "spacing"
+
+["interaction"]
+type = "multiline"
+label = "interaction"

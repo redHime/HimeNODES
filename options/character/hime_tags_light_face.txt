@@ -1,0 +1,328 @@
+# HimeNODES LIGHT grimoire, generated from the full grimoires.
+# Each group lists the full-version groups it replaces in "includes",
+# so the LIGHT composer can also read recipes made with the full nodes.
+#
+# NOTE: items marked type = "combine" join a palette word and an item
+# (red + shirt = red_shirt, plaid + shirt = plaid_shirt). Not every
+# combination is an official Danbooru tag.
+file_priority = 2
+
+
+["EYES"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["EYES_AREA", "EYES"]
+
+["eyebrows"]
+"no_eyebrows" = "no_eyebrows"
+"short_eyebrows" = "short_eyebrows"
+"thick_eyebrows" = "thick_eyebrows"
+"huge_eyebrows" = "huge_eyebrows"
+"long_eyebrows" = "long_eyebrows"
+"unibrow" = "unibrow"
+"forked_eyebrows" = "forked_eyebrows"
+"curly_eyebrows" = "curly_eyebrows"
+"hikimayu" = "hikimayu"
+"eyebrow_cut" = "eyebrow_cut"
+"scar_across_eyebrow" = "scar_across_eyebrow"
+
+["eyeslashes"]
+"eyelashes" = "eyelashes"
+"long_eyelashes" = "long_eyelashes"
+"thick_eyelashes" = "thick_eyelashes"
+
+["eyeslashes_color"]
+"colored_eyelashes" = "colored_eyelashes"
+"white_eyelashes" = "white_eyelashes"
+
+["around_eyes"]
+"bags_under_eyes" = "bags_under_eyes"
+"aegyo_sal" = "aegyo_sal"
+"bruised_eye" = "bruised_eye"
+"scar_across_eye" = "scar_across_eye"
+"mole_above_eye" = "mole_above_eye"
+"mole_under_eye" = "mole_under_eye"
+"mole_under_each_eye" = "mole_under_each_eye"
+"multiple_moles_under_one_eye" = "multiple_moles_under_one_eye"
+
+["eyes_shape"]
+"big_eyes" = "big_eyes"
+"jitome" = "jitome"
+"tareme" = "tareme"
+"tsurime" = "tsurime"
+"sanpaku" = "sanpaku"
+
+["sclera"]
+"blue_sclera" = "blue_sclera"
+"black_sclera" = "black_sclera"
+"blank_eyes" = "blank_eyes"
+"bloodshot_eyes" = "bloodshot_eyes"
+"green_sclera" = "green_sclera"
+"orange_sclera" = "orange_sclera"
+"red_sclera" = "red_sclera"
+"yellow_sclera" = "yellow_sclera"
+
+["eyes_color"]
+"aqua_eyes" = "aqua_eyes"
+"black_eyes" = "black_eyes"
+"blue_eyes" = "blue_eyes"
+"brown_eyes" = "brown_eyes"
+"green_eyes" = "green_eyes"
+"grey_eyes" = "grey_eyes"
+"orange_eyes" = "orange_eyes"
+"purple_eyes" = "purple_eyes"
+"pink_eyes" = "pink_eyes"
+"red_eyes" = "red_eyes"
+"white_eyes" = "white_eyes"
+"yellow_eyes" = "yellow_eyes"
+
+["eyes_effects"]
+"heterochromia" = "heterochromia"
+"multicolored_eyes" = "multicolored_eyes"
+"gradient_eyes" = "gradient_eyes"
+"two_tone_eyes" = "two_tone_eyes"
+"rainbow_eyes" = "rainbow_eyes"
+
+["eyes_notes"]
+type = "multiline"
+
+["FACE"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["FACE", "FACIAL HAIR"]
+
+["nose_shape"]
+"aquiline_nose" = "aquiline_nose"
+"dot_nose" = "dot_nose"
+"large_nose" = "large_nose"
+"long_nose" = "long_nose"
+"pointy_nose" = "pointy_nose"
+"animal_nose" = "animal_nose"
+"fake_nose" = "fake_nose"
+"clown_nose" = "clown_nose"
+"nose_shade" = "nose_shade"
+
+["nose_color"]
+"blue_nose" = "blue_nose"
+"red_nose" = "red_nose"
+"pink_nose" = "pink_nose"
+
+["lips"]
+"thick_lips" = "thick_lips"
+"huge lips (parody risk)" = "huge lips"
+
+["chin"]
+"cleft_chin" = "cleft_chin"
+"double_chin" = "double_chin"
+"pointy_chin" = "pointy_chin"
+"comically_sharp_chin" = "comically_sharp_chin"
+
+["face_scar"]
+"scar_on_face" = "scar_on_face"
+"scar_on_forehead" = "scar_on_forehead"
+"scar_on_nose" = "scar_on_nose"
+"scar_on_cheek" = "scar_on_cheek"
+"scar_on_mouth" = "scar_on_mouth"
+"scar_on_chin" = "scar_on_chin"
+"glasgow_smile" = "glasgow_smile"
+
+["face_mole"]
+"mole_above_mouth" = "mole_above_mouth"
+"mole_beside_mouth" = "mole_beside_mouth"
+"mole_under_mouth" = "mole_under_mouth"
+"mole_under_nose" = "mole_under_nose"
+"mole_on_forehead" = "mole_on_forehead"
+"mole_on_cheek" = "mole_on_cheek"
+"mole_on_nose" = "mole_on_nose"
+"mole_on_ear" = "mole_on_ear"
+
+["beard"]
+"beard" = "beard"
+"goatee" = "goatee"
+"soul_patch" = "soul_patch"
+"stubble" = "stubble"
+"====BEARD_SHAPE====" = ""
+"chinstrap_beard" = "chinstrap_beard"
+"connected_beard" = "connected_beard"
+"full_beard" = "full_beard"
+"neckbeard" = "neckbeard"
+"====BEARD_LENGTH_AND_VOLUME====" = ""
+"beard_stubble" = "beard_stubble"
+"goatee_stubble" = "goatee_stubble"
+"sparse_stubble" = "sparse_stubble"
+"thick_beard" = "thick_beard"
+"beard_over_mouth" = "beard_over_mouth"
+"long_beard" = "long_beard"
+"very_long_beard" = "very_long_beard"
+"====BEARD_STYLE====" = ""
+"braided_beard" = "braided_beard"
+"tied_beard" = "tied_beard"
+"tentacle_beard" = "tentacle_beard"
+"====BEARD_COLOR====" = ""
+"white_beard" = "white_beard"
+"two-tone_beard" = "two-tone_beard"
+"streaked_beard" = "streaked_beard"
+"====RARE_BEARD_DETAILS====" = ""
+"mismatched_beard" = "mismatched_beard"
+"gradient_beard" = "gradient_beard"
+
+["mustache"]
+"mustache" = "mustache"
+"====MUSTACHE_LENGTH_AND_VOLUME====" = ""
+"mustache_stubble" = "mustache_stubble"
+"pencil_mustache" = "pencil_mustache"
+"thick_mustache" = "thick_mustache"
+"long_mustache" = "long_mustache"
+"very_long_mustache" = "very_long_mustache"
+"====MUSTACHE_STYLE====" = ""
+"handlebar_mustache" = "handlebar_mustache"
+"horseshoe_mustache" = "horseshoe_mustache"
+"toothbrush_mustache" = "toothbrush_mustache"
+"fu_manchu" = "fu_manchu_(mustache)"
+"braided_mustache" = "braided_mustache"
+
+["sideburns"]
+"sideburns" = "sideburns"
+"mutton_chops" = "mutton_chops"
+"====SIDEBURNS_LENGTH====" = ""
+"short_sideburns" = "short_sideburns"
+"medium_sideburns" = "medium_sideburns"
+"long_sideburns" = "long_sideburns"
+"sideburns_stubble" = "sideburns_stubble"
+
+["face_notes"]
+type = "multiline"
+
+["MAKE-UP"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["MAKE_UP", "FACE_JEWELRY", "NAILS"]
+
+["eyes_makeup"]
+"eyeliner" = "eyeliner"
+"mascara" = "mascara"
+
+["eyeshadow_color"]
+"aqua_eyeshadow" = "aqua_eyeshadow"
+"black_eyeshadow" = "black_eyeshadow"
+"blue_eyeshadow" = "blue_eyeshadow"
+"brown_eyeshadow" = "brown_eyeshadow"
+"gold_eyeshadow" = "gold_eyeshadow"
+"green_eyeshadow" = "green_eyeshadow"
+"grey_eyeshadow" = "grey_eyeshadow"
+"purple_eyeshadow" = "purple_eyeshadow"
+"multicolored_eyeshadow" = "multicolored_eyeshadow"
+"orange_eyeshadow" = "orange_eyeshadow"
+"pink_eyeshadow" = "pink_eyeshadow"
+"red_eyeshadow" = "red_eyeshadow"
+"silver_eyeshadow" = "silver_eyeshadow"
+"white_eyeshadow" = "white_eyeshadow"
+"yellow_eyeshadow" = "yellow_eyeshadow"
+
+["lips_makeup"]
+"lip_balm" = "lip_balm"
+"lip_gloss" = "lip_gloss"
+"lipstick" = "lipstick"
+
+["lips_color"]
+"aqua_lips" = "aqua_lips"
+"black_lips" = "black_lips"
+"blue_lips" = "blue_lips"
+"brown_lips" = "brown_lips"
+"gold_lips" = "gold_lips"
+"green_lips" = "green_lips"
+"grey_lips" = "grey_lips"
+"purple_lips" = "purple_lips"
+"multicolored_lips" = "multicolored_lips"
+"orange_lips" = "orange_lips"
+"pink_lips" = "pink_lips"
+"red_lips" = "red_lips"
+"silver_lips" = "silver_lips"
+"white_lips" = "white_lips"
+"yellow_lips" = "yellow_lips"
+
+["earring_type"]
+"floating_earring" = "floating_earring"
+"hoop_earrings" = "hoop_earrings"
+"stud_earrings" = "stud_earrings"
+"ear_piercing" = "ear_piercing"
+"industrial_piercing" = "industrial_piercing"
+"ear_chain" = "ear_chain"
+"plug_piercing" = "plug_piercing"
+"animal_ear_piercing" = "animal_ear_piercing"
+"earclip" = "earclip"
+
+["earring_design"]
+"ball_earrings" = "ball_earrings"
+"bell_earrings" = "bell_earrings"
+"cherry_earrings" = "cherry_earrings"
+"crescent_earrings" = "crescent_earrings"
+"cross_earrings" = "cross_earrings"
+"crystal_earrings" = "crystal_earrings"
+"flower_earrings" = "flower_earrings"
+"food_themed_earrings" = "food_themed_earrings"
+"heart_earrings" = "heart_earrings"
+"hoop_earrings" = "hoop_earrings"
+"jack_o_lantern_earrings" = "jack_o_lantern_earrings"
+"magatama_earrings" = "magatama_earrings"
+"orange_shaped_earrings" = "orange_shaped_earrings"
+"pearl_earrings" = "pearl_earrings"
+"pill_earrings" = "pill_earrings"
+"pineapple_earrings" = "pineapple_earrings"
+"planet_earrings" = "planet_earrings"
+"pom_pom_earrings" = "pom_pom_earrings"
+"potara_earrings" = "potara_earrings"
+"shell_earrings" = "shell_earrings"
+"skull_earrings" = "skull_earrings"
+"snowflake_earrings" = "snowflake_earrings"
+"spade_earrings" = "spade_earrings"
+"star_earrings" = "star_earrings"
+"strawberry_earrings" = "strawberry_earrings"
+"stud_earrings" = "stud_earrings"
+"tassel_earrings" = "tassel_earrings"
+"tooth_earrings" = "tooth_earrings"
+"yin_yang_earrings" = "yin_yang_earrings"
+
+["head_accesory"]
+"eyebrow_piercing" = "eyebrow_piercing"
+"anti_eyebrow_piercing" = "anti_eyebrow_piercing"
+"eyelid_piercing" = "eyelid_piercing"
+"lip_piercing" = "lip_piercing"
+"labret_piercing" = "labret_piercing"
+"neck_piercing" = "neck_piercing"
+"nose_piercing" = "nose_piercing"
+"bridge_piercing" = "bridge_piercing"
+"tongue_piercing" = "tongue_piercing"
+"face_chain" = "face_chain"
+"head_chain" = "head_chain"
+"headpiece" = "headpiece"
+
+["fingernails"]
+"fingernails" = "fingernails"
+"long_fingernails" = "long_fingernails"
+"very_long_fingernails" = "very_long_fingernails"
+"fake_nails" = "fake_nails"
+"sharp_fingernails" = "sharp_fingernails"
+"claws" = "claws"
+
+["nails_colors"]
+"aqua_nails" = "aqua_nails"
+"black_nails" = "black_nails"
+"blue_nails" = "blue_nails"
+"brown_nails" = "brown_nails"
+"green_nails" = "green_nails"
+"grey_nails" = "grey_nails"
+"orange_nails" = "orange_nails"
+"pink_nails" = "pink_nails"
+"purple_nails" = "purple_nails"
+"red_nails" = "red_nails"
+"white_nails" = "white_nails"
+"yellow_nails" = "yellow_nails"
+"nail_art" = "nail_art"
+"gem-studded_nails" = "gem-studded_nails"
+
+["make_up_notes"]
+type = "multiline"

@@ -1,0 +1,138 @@
+# HimeNODES LIGHT grimoire, generated from the full grimoires.
+# Each group lists the full-version groups it replaces in "includes",
+# so the LIGHT composer can also read recipes made with the full nodes.
+file_priority = 7
+
+
+["BACKGROUND"]
+type = "group"
+includes = ["BACKGROUND", "ENVIRONMENT", "AMBIENT"]
+
+["background_type"]
+"simple_background" = "simple_background"
+"blurry_background" = "blurry_background"
+"scenery (rich or detailed environment)" = "scenery"
+"abstract_background" = "abstract_background"
+"bright_background" = "bright_background"
+"dark_background" = "dark_background"
+"patterned_background" = "patterned_background"
+"transparent_background" = "transparent_background"
+
+["background_color"]
+"aqua_background" = "aqua_background"
+"black_background" = "black_background"
+"blue_background" = "blue_background"
+"brown_background" = "brown_background"
+"green_background" = "green_background"
+"grey_background" = "grey_background"
+"orange_background" = "orange_background"
+"pink_background" = "pink_background"
+"purple_background" = "purple_background"
+"red_background" = "red_background"
+"white_background" = "white_background"
+"yellow_background" = "yellow_background"
+
+["background_multiple_colors"]
+"colorful_background" = "colorful_background"
+"gradient_background" = "gradient_background"
+"radial_gradient_background" = "radial_gradient_background"
+"greyscale_with_colored_background" = "greyscale_with_colored_background"
+"halftone_background" = "halftone_background"
+"monochrome_background" = "monochrome_background"
+"rainbow_background" = "rainbow_background"
+"two_tone_background" = "two-tone_background"
+"three_toned_background" = "three-toned_background"
+
+["background_pattern"]
+"argyle_background" = "argyle_background"
+"checkered_background" = "checkered_background"
+"dithered_background" = "dithered_background"
+"dotted_background" = "dotted_background"
+"gingham_background" = "gingham_background"
+"grid_background" = "grid_background"
+"honeycomb_background" = "honeycomb_background"
+"lace_background" = "lace_background"
+"mosaic_background" = "mosaic_background"
+"plaid_background" = "plaid_background"
+"polka_dot_background" = "polka_dot_background"
+"spiral_background" = "spiral_background"
+"splatter_background" = "splatter_background"
+"striped_background" = "striped_background"
+"diagonal_striped_background" = "diagonal-striped_background"
+"vertical_striped_background" = "vertical-striped_background"
+"sunburst_background" = "sunburst_background"
+"triangle_background" = "triangle_background"
+
+["themed_background"]
+"bubble_background" = "bubble_background"
+"cloud_background" = "cloud_background"
+"fiery_background" = "fiery_background"
+"floral_background" = "floral_background"
+"heart_background" = "heart_background"
+"leaf_background" = "leaf_background"
+"lightning_background" = "lightning_background"
+"snowflake_background" = "snowflake_background"
+"sparkle_background" = "sparkle_background"
+"star_symbol_background" = "star_symbol_background"
+"starry_sky_background" = "starry_sky_background"
+"text_background" = "text_background"
+"weapon_background" = "weapon_background"
+
+["background_medium"]
+"three_dimensional_background" = "3d_background"
+"ai_generated_background" = "ai-generated_background"
+"collage_background" = "collage_background"
+"paneled_background" = "paneled_background"
+"photo_background" = "photo_background"
+"game_screenshot_background" = "game_screenshot_background"
+"paper_background" = "paper_background"
+"screenshot_background" = "screenshot_background"
+"sketch_background" = "sketch_background"
+"watercolor_background" = "watercolor_background"
+
+["setting"]
+"indoors" = "indoors"
+"outdoors" = "outdoors"
+"underwater" = "underwater"
+"underground" = "underground"
+"above_clouds" = "above_clouds"
+"space" = "space"
+
+["sky"]
+"clear_sky" = "clear_sky"
+"blue_sky" = "blue_sky"
+"cloudy_sky" = "cloudy_sky"
+"starry_sky" = "starry_sky"
+"red_sky" = "red_sky"
+
+["weather"]
+"rain" = "rain"
+"snow" = "snow"
+"snowing" = "snowing"
+"fog" = "fog"
+"haze" = "haze"
+"smog" = "smog"
+"storm" = "storm"
+"thunderstorm" = "thunderstorm"
+"thunder" = "thunder"
+"lightning" = "lightning"
+"hail" = "hail"
+"blizzard" = "blizzard"
+"wind" = "wind"
+"sandstorm" = "sandstorm"
+"rainbow" = "rainbow"
+"aurora" = "aurora"
+
+["time_of_day"]
+"dawn" = "dawn"
+"sunrise" = "sunrise"
+"morning" = "morning"
+"day" = "day"
+"evening" = "evening"
+"sunset" = "sunset"
+"dusk" = "dusk"
+"twilight" = "twilight"
+"night" = "night"
+
+["background_notes"]
+type = "multiline"

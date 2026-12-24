@@ -1,0 +1,50 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 2
+
+
+["EYES"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["EYES_AREA", "EYES"]
+
+["eyes_area"]
+type = "multiline"
+label = "eyes_area"
+
+["eyes"]
+type = "multiline"
+label = "eyes"
+
+["FACE"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["FACE", "FACIAL HAIR"]
+
+["face"]
+type = "multiline"
+label = "face"
+
+["facial_hair"]
+type = "multiline"
+label = "facial hair"
+
+["MAKE-UP"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["MAKE_UP", "FACE_JEWELRY", "NAILS"]
+
+["make_up"]
+type = "multiline"
+label = "make_up"
+
+["face_jewelry"]
+type = "multiline"
+label = "face_jewelry"
+
+["nails"]
+type = "multiline"
+label = "nails"

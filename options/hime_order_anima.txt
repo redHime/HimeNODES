@@ -1,0 +1,5 @@
+# Example order file -> generates the node "HimePOSITIVEanima"
+# (rename this file to change the node's name, e.g. hime_order_myname.toml)
+
+label = "ANIMA"
+order = ["meta", "year", "safety_tags", "keywords", "trigger", "subject", "character", "series", "style", "composition", "pose", "positioning", "nsfw", "ambient", "extra"]

@@ -1,0 +1,158 @@
+file_priority = 1
+
+["COUNT"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[subject]
+1girl = "1girl"
+1boy = "1boy"
+1other = "1other"
+femboy = "trap"
+"generic futanari" = "futanari"
+"futanari with balls" = "full-package_futanari"
+futa_without_pussy = "futa_without_pussy"
+futa_without_balls = "futa_without_balls"
+intravaginal_futanari = "intravaginal_futanari"
+male_futanari = "male_futanari"
+cuntboy = "cuntboy"
+
+[count_notes]
+type = "multiline"
+label = "manually add the secondary color, use less strength for gradient_eyes"
+
+["IDENTITY"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[age]
+mature_female = "mature_female"
+mature_male = "mature_male"
+aged_up = "aged_up"
+
+[species]
+
+"====CELESTIAL====" = ""
+angel = "angel"
+archangel = "archangel"
+cherub = "cherub"
+seraph = "seraph"
+
+"====DEMONIC====" = ""
+demon = "demon"
+succubus = "succubus"
+incubus = "incubus"
+
+"====FANTASY_RACES====" = ""
+dwarf = "dwarf"
+elf = "elf"
+dark_elf = "dark_elf"
+blood_elf = "blood_elf"
+fairy = "fairy"
+gnome = "gnome"
+goblin = "goblin"
+halfling = "halfling"
+orc = "orc"
+ogre = "ogre"
+oni = "oni"
+troll = "troll"
+giant = "giant"
+
+"====HUMANOID_HYBRIDS====" = ""
+centaur = "centaur"
+cyclops = "cyclops"
+faun = "faun"
+satyr = "satyr"
+lamia = "lamia"
+harpy = "harpy"
+mermaid = "mermaid"
+merman = "merman"
+minotaur = "minotaur"
+
+"====SUPERNATURAL_HUMANOIDS====" = ""
+dullahan = "dullahan"
+ghost = "ghost"
+banshee = "banshee"
+vampire = "vampire"
+jiangshi = "jiangshi"
+werewolf = "werewolf"
+genie = "genie"
+nymph = "nymph"
+sylph = "sylph"
+undine = "undine"
+
+"====SHAPESHIFTERS_AND_YOUKAI====" = ""
+bakeneko = "bakeneko"
+nekomata = "nekomata"
+kitsune = "kitsune"
+tanuki = "tanuki"
+kappa = "kappa"
+tengu = "tengu"
+rokurokubi = "rokurokubi"
+yuki_onna = "yuki_onna"
+
+"====MYTHOLOGICAL_HUMANOIDS====" = ""
+rusalka = "rusalka_(mythology)"
+selkie = "selkie_(mythology)"
+nixie = "nixie_(mythology)"
+
+[skin_tone]
+dark_skin = "dark_skin"
+very_dark_skin = "very_dark_skin"
+pale_skin = "pale_skin"
+black_skin = "black_skin"
+blue_skin = "blue_skin"
+green_skin = "green_skin"
+grey_skin = "grey_skin"
+orange_skin = "orange_skin"
+pink_skin = "pink_skin"
+purple_skin = "purple_skin"
+red_skin = "red_skin"
+silver_skin = "silver_skin"
+white_skin = "white_skin"
+yellow_skin = "yellow_skin"
+
+[tan]
+tan = "tan"
+tanline = "tanline"
+tan_tattoo = "tan_tattoo"
+
+[identity_notes]
+type = "multiline"
+
+["BODY SHAPE"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[body_weight]
+emaciated = "emaciated"
+skinny = "skinny"
+curvy = "curvy"
+plump = "plump"
+fat = "fat"
+obese = "obese"
+toned = "toned"
+shredded_muscles = "shredded_muscles"
+v-taper = "v-taper"
+bodybuilder = "bodybuilder"
+muscular_female = "muscular_female"
+muscular_male = "muscular_male"
+
+[body_height]
+mini_person = "mini_person"
+minigirl = "minigirl"
+miniboy = "miniboy"
+petite = "petite"
+short_male = "short_male"
+tall = "tall"
+tall_female = "tall_female"
+tall_male = "tall_male"
+giant = "giant"
+giantess = "giantess"
+giant_male = "giant_male"
+
+[bodyshape_notes]
+type = "multiline"

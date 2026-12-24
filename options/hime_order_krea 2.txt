@@ -1,0 +1,5 @@
+# Example order file -> generates the node "HimePOSITIVEkrea_2"
+# (rename this file to change the node's name, e.g. hime_order_myname.toml)
+
+label = "KREA 2"
+order = ["keywords", "subject+action", "ambient", "camera", "light", "medium", "palette", "trigger", "style", "extra"]

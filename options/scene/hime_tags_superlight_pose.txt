@@ -1,0 +1,20 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 4
+
+
+["POSE"]
+type = "group"
+includes = ["GAZE / ORIENTATION", "POSTURE", "GESTURE"]
+
+["gaze_orientation"]
+type = "multiline"
+label = "gaze / orientation"
+
+["posture"]
+type = "multiline"
+label = "posture"
+
+["gesture"]
+type = "multiline"
+label = "gesture"

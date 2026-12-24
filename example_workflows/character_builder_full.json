@@ -1,0 +1,5289 @@
+{
+ "id": "44ffc57c-bdf9-47be-879a-ec3bd195d93c",
+ "revision": 0,
+ "last_node_id": 15,
+ "last_link_id": 35,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "HimeCHARACTERgeneral",
+   "pos": [
+    20,
+    90
+   ],
+   "size": [
+    400,
+    524
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "COUNT",
+     "name": "COUNT",
+     "type": "STRING",
+     "widget": {
+      "name": "COUNT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "subject",
+     "name": "subject",
+     "type": "COMBO",
+     "widget": {
+      "name": "subject"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "count_notes",
+     "name": "count_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "count_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "IDENTITY",
+     "name": "IDENTITY",
+     "type": "STRING",
+     "widget": {
+      "name": "IDENTITY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "age",
+     "name": "age",
+     "type": "COMBO",
+     "widget": {
+      "name": "age"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "species",
+     "name": "species",
+     "type": "COMBO",
+     "widget": {
+      "name": "species"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skin_tone",
+     "name": "skin_tone",
+     "type": "COMBO",
+     "widget": {
+      "name": "skin_tone"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "tan",
+     "name": "tan",
+     "type": "COMBO",
+     "widget": {
+      "name": "tan"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "identity_notes",
+     "name": "identity_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "identity_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BODY SHAPE",
+     "name": "BODY SHAPE",
+     "type": "STRING",
+     "widget": {
+      "name": "BODY SHAPE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "body_weight",
+     "name": "body_weight",
+     "type": "COMBO",
+     "widget": {
+      "name": "body_weight"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "body_height",
+     "name": "body_height",
+     "type": "COMBO",
+     "widget": {
+      "name": "body_height"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bodyshape_notes",
+     "name": "bodyshape_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "bodyshape_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "COUNT",
+     "name": "COUNT",
+     "type": "STRING",
+     "links": [
+      1
+     ]
+    },
+    {
+     "localized_name": "IDENTITY",
+     "name": "IDENTITY",
+     "type": "STRING",
+     "links": [
+      2
+     ]
+    },
+    {
+     "localized_name": "BODY SHAPE",
+     "name": "BODY SHAPE",
+     "type": "STRING",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERgeneral",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "COUNT": "",
+     "subject": "1girl",
+     "count_notes": "",
+     "IDENTITY": "",
+     "age": "none",
+     "species": "none",
+     "skin_tone": "none",
+     "tan": "none",
+     "identity_notes": "",
+     "BODY SHAPE": "",
+     "body_weight": "curvy",
+     "body_height": "none",
+     "bodyshape_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "1girl",
+    "",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "curvy",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "COUNT": "",
+    "subject": "1girl",
+    "count_notes": "",
+    "IDENTITY": "",
+    "age": "none",
+    "species": "none",
+    "skin_tone": "none",
+    "tan": "none",
+    "identity_notes": "",
+    "BODY SHAPE": "",
+    "body_weight": "curvy",
+    "body_height": "none",
+    "bodyshape_notes": ""
+   }
+  },
+  {
+   "id": 2,
+   "type": "HimeCHARACTERhair",
+   "pos": [
+    20,
+    674
+   ],
+   "size": [
+    400,
+    668
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAIR COLOR",
+     "name": "HAIR COLOR",
+     "type": "STRING",
+     "widget": {
+      "name": "HAIR COLOR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hair_color",
+     "name": "hair_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "hair_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hair_effects",
+     "name": "hair_effects",
+     "type": "COMBO",
+     "widget": {
+      "name": "hair_effects"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "secondary_hair_color_and_notes",
+     "name": "secondary_hair_color_and_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "secondary_hair_color_and_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAIR STYLE",
+     "name": "HAIR STYLE",
+     "type": "STRING",
+     "widget": {
+      "name": "HAIR STYLE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hair_lenght",
+     "name": "hair_lenght",
+     "type": "COMBO",
+     "widget": {
+      "name": "hair_lenght"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hair_textures",
+     "name": "hair_textures",
+     "type": "COMBO",
+     "widget": {
+      "name": "hair_textures"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hairstyles",
+     "name": "hairstyles",
+     "type": "COMBO",
+     "widget": {
+      "name": "hairstyles"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "front_of_the_head",
+     "name": "front_of_the_head",
+     "type": "COMBO",
+     "widget": {
+      "name": "front_of_the_head"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "top_of_the_head",
+     "name": "top_of_the_head",
+     "type": "COMBO",
+     "widget": {
+      "name": "top_of_the_head"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "back_of_the_head",
+     "name": "back_of_the_head",
+     "type": "COMBO",
+     "widget": {
+      "name": "back_of_the_head"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "misc_hair",
+     "name": "misc_hair",
+     "type": "COMBO",
+     "widget": {
+      "name": "misc_hair"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fantasy",
+     "name": "fantasy",
+     "type": "COMBO",
+     "widget": {
+      "name": "fantasy"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hairstyle_notes",
+     "name": "hairstyle_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "hairstyle_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACIAL HAIR",
+     "name": "FACIAL HAIR",
+     "type": "STRING",
+     "widget": {
+      "name": "FACIAL HAIR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "beard",
+     "name": "beard",
+     "type": "COMBO",
+     "widget": {
+      "name": "beard"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "mustache",
+     "name": "mustache",
+     "type": "COMBO",
+     "widget": {
+      "name": "mustache"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sideburns",
+     "name": "sideburns",
+     "type": "COMBO",
+     "widget": {
+      "name": "sideburns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "facial_hair_notes",
+     "name": "facial_hair_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "facial_hair_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "HAIR COLOR",
+     "name": "HAIR COLOR",
+     "type": "STRING",
+     "links": [
+      4
+     ]
+    },
+    {
+     "localized_name": "HAIR STYLE",
+     "name": "HAIR STYLE",
+     "type": "STRING",
+     "links": [
+      5
+     ]
+    },
+    {
+     "localized_name": "FACIAL HAIR",
+     "name": "FACIAL HAIR",
+     "type": "STRING",
+     "links": [
+      6
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERhair",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "HAIR COLOR": "",
+     "hair_color": "orange_hair",
+     "hair_effects": "none",
+     "secondary_hair_color_and_notes": "",
+     "HAIR STYLE": "",
+     "hair_lenght": "long_hair",
+     "hair_textures": "none",
+     "hairstyles": "hime_cut",
+     "front_of_the_head": "none",
+     "top_of_the_head": "none",
+     "back_of_the_head": "none",
+     "misc_hair": "none",
+     "fantasy": "none",
+     "hairstyle_notes": "",
+     "FACIAL HAIR": "",
+     "beard": "none",
+     "mustache": "none",
+     "sideburns": "none",
+     "facial_hair_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "orange_hair",
+    "none",
+    "",
+    "",
+    "long_hair",
+    "none",
+    "hime_cut",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "HAIR COLOR": "",
+    "hair_color": "orange_hair",
+    "hair_effects": "none",
+    "secondary_hair_color_and_notes": "",
+    "HAIR STYLE": "",
+    "hair_lenght": "long_hair",
+    "hair_textures": "none",
+    "hairstyles": "hime_cut",
+    "front_of_the_head": "none",
+    "top_of_the_head": "none",
+    "back_of_the_head": "none",
+    "misc_hair": "none",
+    "fantasy": "none",
+    "hairstyle_notes": "",
+    "FACIAL HAIR": "",
+    "beard": "none",
+    "mustache": "none",
+    "sideburns": "none",
+    "facial_hair_notes": ""
+   }
+  },
+  {
+   "id": 3,
+   "type": "HimeCHARACTERface",
+   "pos": [
+    460,
+    90
+   ],
+   "size": [
+    400,
+    692
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "EYES_AREA",
+     "name": "EYES_AREA",
+     "type": "STRING",
+     "widget": {
+      "name": "EYES_AREA"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyebrows",
+     "name": "eyebrows",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyebrows"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyeslashes",
+     "name": "eyeslashes",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyeslashes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyeslashes_color",
+     "name": "eyeslashes_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyeslashes_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "around_eyes",
+     "name": "around_eyes",
+     "type": "COMBO",
+     "widget": {
+      "name": "around_eyes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes_area__notes",
+     "name": "eyes_area__notes",
+     "type": "STRING",
+     "widget": {
+      "name": "eyes_area__notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "type": "STRING",
+     "widget": {
+      "name": "EYES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes_shape",
+     "name": "eyes_shape",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyes_shape"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sclera",
+     "name": "sclera",
+     "type": "COMBO",
+     "widget": {
+      "name": "sclera"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes_color",
+     "name": "eyes_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyes_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes_effects",
+     "name": "eyes_effects",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyes_effects"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes_notes",
+     "name": "eyes_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "eyes_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "type": "STRING",
+     "widget": {
+      "name": "FACE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nose_shape",
+     "name": "nose_shape",
+     "type": "COMBO",
+     "widget": {
+      "name": "nose_shape"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nose_color",
+     "name": "nose_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "nose_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lips",
+     "name": "lips",
+     "type": "COMBO",
+     "widget": {
+      "name": "lips"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "chin",
+     "name": "chin",
+     "type": "COMBO",
+     "widget": {
+      "name": "chin"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_scar",
+     "name": "face_scar",
+     "type": "COMBO",
+     "widget": {
+      "name": "face_scar"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_mole",
+     "name": "face_mole",
+     "type": "COMBO",
+     "widget": {
+      "name": "face_mole"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_notes",
+     "name": "face_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "face_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "EYES_AREA",
+     "name": "EYES_AREA",
+     "type": "STRING",
+     "links": [
+      7
+     ]
+    },
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "type": "STRING",
+     "links": [
+      8
+     ]
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "type": "STRING",
+     "links": [
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERface",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "EYES_AREA": "",
+     "eyebrows": "none",
+     "eyeslashes": "thick_eyelashes",
+     "eyeslashes_color": "none",
+     "around_eyes": "none",
+     "eyes_area__notes": "",
+     "EYES": "",
+     "eyes_shape": "none",
+     "sclera": "none",
+     "eyes_color": "red_eyes",
+     "eyes_effects": "none",
+     "eyes_notes": "",
+     "FACE": "",
+     "nose_shape": "none",
+     "nose_color": "none",
+     "lips": "none",
+     "chin": "none",
+     "face_scar": "none",
+     "face_mole": "none",
+     "face_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "thick_eyelashes",
+    "none",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    "red_eyes",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "EYES_AREA": "",
+    "eyebrows": "none",
+    "eyeslashes": "thick_eyelashes",
+    "eyeslashes_color": "none",
+    "around_eyes": "none",
+    "eyes_area__notes": "",
+    "EYES": "",
+    "eyes_shape": "none",
+    "sclera": "none",
+    "eyes_color": "red_eyes",
+    "eyes_effects": "none",
+    "eyes_notes": "",
+    "FACE": "",
+    "nose_shape": "none",
+    "nose_color": "none",
+    "lips": "none",
+    "chin": "none",
+    "face_scar": "none",
+    "face_mole": "none",
+    "face_notes": ""
+   }
+  },
+  {
+   "id": 4,
+   "type": "HimeCHARACTERstyling",
+   "pos": [
+    460,
+    842
+   ],
+   "size": [
+    400,
+    572
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "MAKE_UP",
+     "name": "MAKE_UP",
+     "type": "STRING",
+     "widget": {
+      "name": "MAKE_UP"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyes_makeup",
+     "name": "eyes_makeup",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyes_makeup"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyeshadow_color",
+     "name": "eyeshadow_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyeshadow_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lips_makeup",
+     "name": "lips_makeup",
+     "type": "COMBO",
+     "widget": {
+      "name": "lips_makeup"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lips_color",
+     "name": "lips_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "lips_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "make_up_notes",
+     "name": "make_up_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "make_up_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE_JEWELRY",
+     "name": "FACE_JEWELRY",
+     "type": "STRING",
+     "widget": {
+      "name": "FACE_JEWELRY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "earring_type",
+     "name": "earring_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "earring_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "earring_design",
+     "name": "earring_design",
+     "type": "COMBO",
+     "widget": {
+      "name": "earring_design"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "head_accesory",
+     "name": "head_accesory",
+     "type": "COMBO",
+     "widget": {
+      "name": "head_accesory"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_jewelry_notes",
+     "name": "face_jewelry_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "face_jewelry_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "NAILS",
+     "name": "NAILS",
+     "type": "STRING",
+     "widget": {
+      "name": "NAILS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fingernails",
+     "name": "fingernails",
+     "type": "COMBO",
+     "widget": {
+      "name": "fingernails"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nails_colors",
+     "name": "nails_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "nails_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nails_notes",
+     "name": "nails_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "nails_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "MAKE_UP",
+     "name": "MAKE_UP",
+     "type": "STRING",
+     "links": [
+      10
+     ]
+    },
+    {
+     "localized_name": "FACE_JEWELRY",
+     "name": "FACE_JEWELRY",
+     "type": "STRING",
+     "links": [
+      11
+     ]
+    },
+    {
+     "localized_name": "NAILS",
+     "name": "NAILS",
+     "type": "STRING",
+     "links": [
+      12
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERstyling",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "MAKE_UP": "",
+     "eyes_makeup": "eyeliner",
+     "eyeshadow_color": "red_eyeshadow",
+     "lips_makeup": "none",
+     "lips_color": "red_lips",
+     "make_up_notes": "",
+     "FACE_JEWELRY": "",
+     "earring_type": "none",
+     "earring_design": "crescent_earrings",
+     "head_accesory": "none",
+     "face_jewelry_notes": "",
+     "NAILS": "",
+     "fingernails": "long_fingernails",
+     "nails_colors": "black_nails",
+     "nails_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "eyeliner",
+    "red_eyeshadow",
+    "none",
+    "red_lips",
+    "",
+    "",
+    "none",
+    "crescent_earrings",
+    "none",
+    "",
+    "",
+    "long_fingernails",
+    "black_nails",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "MAKE_UP": "",
+    "eyes_makeup": "eyeliner",
+    "eyeshadow_color": "red_eyeshadow",
+    "lips_makeup": "none",
+    "lips_color": "red_lips",
+    "make_up_notes": "",
+    "FACE_JEWELRY": "",
+    "earring_type": "none",
+    "earring_design": "crescent_earrings",
+    "head_accesory": "none",
+    "face_jewelry_notes": "",
+    "NAILS": "",
+    "fingernails": "long_fingernails",
+    "nails_colors": "black_nails",
+    "nails_notes": ""
+   }
+  },
+  {
+   "id": 5,
+   "type": "HimeCHARACTERbody",
+   "pos": [
+    900,
+    90
+   ],
+   "size": [
+    400,
+    670
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "TORSO",
+     "name": "TORSO",
+     "type": "STRING",
+     "widget": {
+      "name": "TORSO"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "upperbody_shape",
+     "name": "upperbody_shape",
+     "type": "COMBO",
+     "widget": {
+      "name": "upperbody_shape"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "breast_size",
+     "name": "breast_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "breast_size"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "breast_shapes",
+     "name": "breast_shapes",
+     "type": "COMBO",
+     "widget": {
+      "name": "breast_shapes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "torso_notes",
+     "name": "torso_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "torso_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "CORE",
+     "name": "CORE",
+     "type": "STRING",
+     "widget": {
+      "name": "CORE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "belly",
+     "name": "belly",
+     "type": "COMBO",
+     "widget": {
+      "name": "belly"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "waist",
+     "name": "waist",
+     "type": "COMBO",
+     "widget": {
+      "name": "waist"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hips",
+     "name": "hips",
+     "type": "COMBO",
+     "widget": {
+      "name": "hips"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "core_notes",
+     "name": "core_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "core_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ASS",
+     "name": "ASS",
+     "type": "STRING",
+     "widget": {
+      "name": "ASS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ass",
+     "name": "ass",
+     "type": "COMBO",
+     "widget": {
+      "name": "ass"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ass_notes",
+     "name": "ass_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "ass_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LEGS",
+     "name": "LEGS",
+     "type": "STRING",
+     "widget": {
+      "name": "LEGS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "thighs",
+     "name": "thighs",
+     "type": "COMBO",
+     "widget": {
+      "name": "thighs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legs",
+     "name": "legs",
+     "type": "COMBO",
+     "widget": {
+      "name": "legs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legs_notes",
+     "name": "legs_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "legs_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "TORSO",
+     "name": "TORSO",
+     "type": "STRING",
+     "links": [
+      13
+     ]
+    },
+    {
+     "localized_name": "CORE",
+     "name": "CORE",
+     "type": "STRING",
+     "links": [
+      14
+     ]
+    },
+    {
+     "localized_name": "ASS",
+     "name": "ASS",
+     "type": "STRING",
+     "links": [
+      15
+     ]
+    },
+    {
+     "localized_name": "LEGS",
+     "name": "LEGS",
+     "type": "STRING",
+     "links": [
+      16
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERbody",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "TORSO": "",
+     "upperbody_shape": "none",
+     "breast_size": "large_breasts",
+     "breast_shapes": "none",
+     "torso_notes": "",
+     "CORE": "",
+     "belly": "none",
+     "waist": "muffin_top",
+     "hips": "none",
+     "core_notes": "",
+     "ASS": "",
+     "ass": "none",
+     "ass_notes": "",
+     "LEGS": "",
+     "thighs": "none",
+     "legs": "none",
+     "legs_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "large_breasts",
+    "none",
+    "",
+    "",
+    "none",
+    "muffin_top",
+    "none",
+    "",
+    "",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "TORSO": "",
+    "upperbody_shape": "none",
+    "breast_size": "large_breasts",
+    "breast_shapes": "none",
+    "torso_notes": "",
+    "CORE": "",
+    "belly": "none",
+    "waist": "muffin_top",
+    "hips": "none",
+    "core_notes": "",
+    "ASS": "",
+    "ass": "none",
+    "ass_notes": "",
+    "LEGS": "",
+    "thighs": "none",
+    "legs": "none",
+    "legs_notes": ""
+   }
+  },
+  {
+   "id": 6,
+   "type": "HimeCHARACTERdress",
+   "pos": [
+    900,
+    820
+   ],
+   "size": [
+    400,
+    812
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "AESTHETIC",
+     "name": "AESTHETIC",
+     "type": "STRING",
+     "widget": {
+      "name": "AESTHETIC"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fashion_style",
+     "name": "fashion_style",
+     "type": "COMBO",
+     "widget": {
+      "name": "fashion_style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "aesthetic_notes",
+     "name": "aesthetic_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "aesthetic_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "DRESS",
+     "name": "DRESS",
+     "type": "STRING",
+     "widget": {
+      "name": "DRESS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "dress_colors",
+     "name": "dress_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "dress_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "dress_patterns",
+     "name": "dress_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "dress_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "dress_lengths",
+     "name": "dress_lengths",
+     "type": "COMBO",
+     "widget": {
+      "name": "dress_lengths"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "dress_details",
+     "name": "dress_details",
+     "type": "COMBO",
+     "widget": {
+      "name": "dress_details"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "dress_models",
+     "name": "dress_models",
+     "type": "COMBO",
+     "widget": {
+      "name": "dress_models"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "uniforms_and_costumes",
+     "name": "uniforms_and_costumes",
+     "type": "COMBO",
+     "widget": {
+      "name": "uniforms_and_costumes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "swimsuits_and_bodysuits",
+     "name": "swimsuits_and_bodysuits",
+     "type": "COMBO",
+     "widget": {
+      "name": "swimsuits_and_bodysuits"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "traditional_clothing",
+     "name": "traditional_clothing",
+     "type": "COMBO",
+     "widget": {
+      "name": "traditional_clothing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nightwear_colors",
+     "name": "nightwear_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "nightwear_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "dress_notes",
+     "name": "dress_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "dress_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "OVERCOAT",
+     "name": "OVERCOAT",
+     "type": "STRING",
+     "widget": {
+      "name": "OVERCOAT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "overgarments",
+     "name": "overgarments",
+     "type": "COMBO",
+     "widget": {
+      "name": "overgarments"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cloak_colors",
+     "name": "cloak_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "cloak_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cloak_types",
+     "name": "cloak_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "cloak_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cloak_patterns",
+     "name": "cloak_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "cloak_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "coat_colors",
+     "name": "coat_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "coat_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "coat_types",
+     "name": "coat_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "coat_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "coat_patterns",
+     "name": "coat_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "coat_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "coat_trims",
+     "name": "coat_trims",
+     "type": "COMBO",
+     "widget": {
+      "name": "coat_trims"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "raincoat_variations",
+     "name": "raincoat_variations",
+     "type": "COMBO",
+     "widget": {
+      "name": "raincoat_variations"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "overcoat_notes",
+     "name": "overcoat_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "overcoat_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "AESTHETIC",
+     "name": "AESTHETIC",
+     "type": "STRING",
+     "links": [
+      17
+     ]
+    },
+    {
+     "localized_name": "DRESS",
+     "name": "DRESS",
+     "type": "STRING",
+     "links": [
+      18
+     ]
+    },
+    {
+     "localized_name": "OVERCOAT",
+     "name": "OVERCOAT",
+     "type": "STRING",
+     "links": [
+      19
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERdress",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "AESTHETIC": "",
+     "fashion_style": "none",
+     "aesthetic_notes": "",
+     "DRESS": "",
+     "dress_colors": "none",
+     "dress_patterns": "none",
+     "dress_lengths": "none",
+     "dress_details": "none",
+     "dress_models": "none",
+     "uniforms_and_costumes": "none",
+     "swimsuits_and_bodysuits": "none",
+     "traditional_clothing": "none",
+     "nightwear_colors": "none",
+     "dress_notes": "",
+     "OVERCOAT": "",
+     "overgarments": "none",
+     "cloak_colors": "none",
+     "cloak_types": "none",
+     "cloak_patterns": "none",
+     "coat_colors": "none",
+     "coat_types": "none",
+     "coat_patterns": "none",
+     "coat_trims": "none",
+     "raincoat_variations": "none",
+     "overcoat_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "AESTHETIC": "",
+    "fashion_style": "none",
+    "aesthetic_notes": "",
+    "DRESS": "",
+    "dress_colors": "none",
+    "dress_patterns": "none",
+    "dress_lengths": "none",
+    "dress_details": "none",
+    "dress_models": "none",
+    "uniforms_and_costumes": "none",
+    "swimsuits_and_bodysuits": "none",
+    "traditional_clothing": "none",
+    "nightwear_colors": "none",
+    "dress_notes": "",
+    "OVERCOAT": "",
+    "overgarments": "none",
+    "cloak_colors": "none",
+    "cloak_types": "none",
+    "cloak_patterns": "none",
+    "coat_colors": "none",
+    "coat_types": "none",
+    "coat_patterns": "none",
+    "coat_trims": "none",
+    "raincoat_variations": "none",
+    "overcoat_notes": ""
+   }
+  },
+  {
+   "id": 7,
+   "type": "HimeCHARACTERheadwear",
+   "pos": [
+    1340,
+    90
+   ],
+   "size": [
+    400,
+    1028
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HEAD_WEAR",
+     "name": "HEAD_WEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "HEAD_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hat_colors",
+     "name": "hat_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "hat_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hat",
+     "name": "hat",
+     "type": "COMBO",
+     "widget": {
+      "name": "hat"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "helmet",
+     "name": "helmet",
+     "type": "COMBO",
+     "widget": {
+      "name": "helmet"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "crown",
+     "name": "crown",
+     "type": "COMBO",
+     "widget": {
+      "name": "crown"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "textile",
+     "name": "textile",
+     "type": "COMBO",
+     "widget": {
+      "name": "textile"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "accessory",
+     "name": "accessory",
+     "type": "COMBO",
+     "widget": {
+      "name": "accessory"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "head_wear_notes",
+     "name": "head_wear_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "head_wear_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE_WEAR",
+     "name": "FACE_WEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "FACE_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyewear",
+     "name": "eyewear",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyewear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyewear_frame_colors",
+     "name": "eyewear_frame_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyewear_frame_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyewear_lens_colors",
+     "name": "eyewear_lens_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyewear_lens_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "eyewear_types",
+     "name": "eyewear_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "eyewear_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "masks",
+     "name": "masks",
+     "type": "COMBO",
+     "widget": {
+      "name": "masks"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_wear_notes",
+     "name": "face_wear_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "face_wear_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "NECK_WEAR",
+     "name": "NECK_WEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "NECK_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "detached_neckwear",
+     "name": "detached_neckwear",
+     "type": "COMBO",
+     "widget": {
+      "name": "detached_neckwear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ascot_type",
+     "name": "ascot_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "ascot_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ascot_color",
+     "name": "ascot_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "ascot_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bowtie_type",
+     "name": "bowtie_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "bowtie_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bowtie_pattern",
+     "name": "bowtie_pattern",
+     "type": "COMBO",
+     "widget": {
+      "name": "bowtie_pattern"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bowtie_color",
+     "name": "bowtie_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "bowtie_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choker_type",
+     "name": "choker_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "choker_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choker_pattern",
+     "name": "choker_pattern",
+     "type": "COMBO",
+     "widget": {
+      "name": "choker_pattern"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choker_color",
+     "name": "choker_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "choker_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "neckerchief_pattern",
+     "name": "neckerchief_pattern",
+     "type": "COMBO",
+     "widget": {
+      "name": "neckerchief_pattern"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "neckerchief_color",
+     "name": "neckerchief_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "neckerchief_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "necklace_type",
+     "name": "necklace_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "necklace_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "necktie_color",
+     "name": "necktie_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "necktie_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scarf_type",
+     "name": "scarf_type",
+     "type": "COMBO",
+     "widget": {
+      "name": "scarf_type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scarf_pattern",
+     "name": "scarf_pattern",
+     "type": "COMBO",
+     "widget": {
+      "name": "scarf_pattern"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scarf_color",
+     "name": "scarf_color",
+     "type": "COMBO",
+     "widget": {
+      "name": "scarf_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "necklaces",
+     "name": "necklaces",
+     "type": "COMBO",
+     "widget": {
+      "name": "necklaces"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "neck_wear_notes",
+     "name": "neck_wear_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "neck_wear_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "HEAD_WEAR",
+     "name": "HEAD_WEAR",
+     "type": "STRING",
+     "links": [
+      20
+     ]
+    },
+    {
+     "localized_name": "FACE_WEAR",
+     "name": "FACE_WEAR",
+     "type": "STRING",
+     "links": [
+      21
+     ]
+    },
+    {
+     "localized_name": "NECK_WEAR",
+     "name": "NECK_WEAR",
+     "type": "STRING",
+     "links": [
+      22
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERheadwear",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "HEAD_WEAR": "",
+     "hat_colors": "none",
+     "hat": "none",
+     "helmet": "none",
+     "crown": "none",
+     "textile": "none",
+     "accessory": "none",
+     "head_wear_notes": "",
+     "FACE_WEAR": "",
+     "eyewear": "sunglasses",
+     "eyewear_frame_colors": "none",
+     "eyewear_lens_colors": "none",
+     "eyewear_types": "round_eyewear",
+     "masks": "none",
+     "face_wear_notes": "",
+     "NECK_WEAR": "",
+     "detached_neckwear": "none",
+     "ascot_type": "none",
+     "ascot_color": "none",
+     "bowtie_type": "none",
+     "bowtie_pattern": "none",
+     "bowtie_color": "none",
+     "choker_type": "ribbon_choker",
+     "choker_pattern": "none",
+     "choker_color": "black_choker",
+     "neckerchief_pattern": "none",
+     "neckerchief_color": "none",
+     "necklace_type": "none",
+     "necktie_color": "none",
+     "scarf_type": "none",
+     "scarf_pattern": "none",
+     "scarf_color": "none",
+     "necklaces": "none",
+     "neck_wear_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "sunglasses",
+    "none",
+    "none",
+    "round_eyewear",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "ribbon_choker",
+    "none",
+    "black_choker",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "HEAD_WEAR": "",
+    "hat_colors": "none",
+    "hat": "none",
+    "helmet": "none",
+    "crown": "none",
+    "textile": "none",
+    "accessory": "none",
+    "head_wear_notes": "",
+    "FACE_WEAR": "",
+    "eyewear": "sunglasses",
+    "eyewear_frame_colors": "none",
+    "eyewear_lens_colors": "none",
+    "eyewear_types": "round_eyewear",
+    "masks": "none",
+    "face_wear_notes": "",
+    "NECK_WEAR": "",
+    "detached_neckwear": "none",
+    "ascot_type": "none",
+    "ascot_color": "none",
+    "bowtie_type": "none",
+    "bowtie_pattern": "none",
+    "bowtie_color": "none",
+    "choker_type": "ribbon_choker",
+    "choker_pattern": "none",
+    "choker_color": "black_choker",
+    "neckerchief_pattern": "none",
+    "neckerchief_color": "none",
+    "necklace_type": "none",
+    "necktie_color": "none",
+    "scarf_type": "none",
+    "scarf_pattern": "none",
+    "scarf_color": "none",
+    "necklaces": "none",
+    "neck_wear_notes": ""
+   }
+  },
+  {
+   "id": 8,
+   "type": "HimeCHARACTERupperwear",
+   "pos": [
+    1340,
+    1178
+   ],
+   "size": [
+    400,
+    1458
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAND_WEAR",
+     "name": "HAND_WEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "HAND_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hand_wear",
+     "name": "hand_wear",
+     "type": "COMBO",
+     "widget": {
+      "name": "hand_wear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "glove_accessories",
+     "name": "glove_accessories",
+     "type": "COMBO",
+     "widget": {
+      "name": "glove_accessories"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "asymmetrical_gloves",
+     "name": "asymmetrical_gloves",
+     "type": "COMBO",
+     "widget": {
+      "name": "asymmetrical_gloves"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "glove_colors_and_materials",
+     "name": "glove_colors_and_materials",
+     "type": "COMBO",
+     "widget": {
+      "name": "glove_colors_and_materials"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "rings",
+     "name": "rings",
+     "type": "COMBO",
+     "widget": {
+      "name": "rings"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hand_arm_jewelry",
+     "name": "hand_arm_jewelry",
+     "type": "COMBO",
+     "widget": {
+      "name": "hand_arm_jewelry"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hands_notes",
+     "name": "hands_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "hands_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UPPERBODY_WEAR",
+     "name": "UPPERBODY_WEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "UPPERBODY_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shirt_colors",
+     "name": "shirt_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "shirt_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shirt_types",
+     "name": "shirt_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "shirt_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shirt_patterns",
+     "name": "shirt_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "shirt_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shirt_variations",
+     "name": "shirt_variations",
+     "type": "COMBO",
+     "widget": {
+      "name": "shirt_variations"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "tank_top_colors",
+     "name": "tank_top_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "tank_top_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "tank_top_types",
+     "name": "tank_top_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "tank_top_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "tank_top_patterns",
+     "name": "tank_top_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "tank_top_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "camisole_colors",
+     "name": "camisole_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "camisole_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "camisole_patterns",
+     "name": "camisole_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "camisole_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "tube_top_colors",
+     "name": "tube_top_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "tube_top_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "tube_top_patterns",
+     "name": "tube_top_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "tube_top_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bandeau_colors",
+     "name": "bandeau_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "bandeau_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bandeau_patterns",
+     "name": "bandeau_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "bandeau_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bustier_colors",
+     "name": "bustier_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "bustier_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "corset_colors",
+     "name": "corset_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "corset_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "corset_patterns",
+     "name": "corset_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "corset_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sweater_colors",
+     "name": "sweater_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "sweater_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sweater_types",
+     "name": "sweater_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "sweater_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sweater_patterns",
+     "name": "sweater_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "sweater_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cardigan_colors",
+     "name": "cardigan_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "cardigan_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cardigan_types",
+     "name": "cardigan_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "cardigan_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cardigan_patterns",
+     "name": "cardigan_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "cardigan_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "vest_colors",
+     "name": "vest_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "vest_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "vest_types",
+     "name": "vest_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "vest_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "vest_patterns",
+     "name": "vest_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "vest_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sweater_vest_colors",
+     "name": "sweater_vest_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "sweater_vest_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sweater_vest_patterns",
+     "name": "sweater_vest_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "sweater_vest_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "jacket_colors",
+     "name": "jacket_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "jacket_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "jacket_types",
+     "name": "jacket_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "jacket_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "jacket_patterns",
+     "name": "jacket_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "jacket_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hoodie_colors",
+     "name": "hoodie_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "hoodie_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "hoodie_patterns",
+     "name": "hoodie_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "hoodie_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shrug_colors",
+     "name": "shrug_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "shrug_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shrug_patterns",
+     "name": "shrug_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "shrug_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "generic_clothes_prints",
+     "name": "generic_clothes_prints",
+     "type": "COMBO",
+     "widget": {
+      "name": "generic_clothes_prints"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "top_lengths",
+     "name": "top_lengths",
+     "type": "COMBO",
+     "widget": {
+      "name": "top_lengths"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "top_necklines",
+     "name": "top_necklines",
+     "type": "COMBO",
+     "widget": {
+      "name": "top_necklines"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "top_cuts",
+     "name": "top_cuts",
+     "type": "COMBO",
+     "widget": {
+      "name": "top_cuts"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sleeves_colors",
+     "name": "sleeves_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "sleeves_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sleeves_types",
+     "name": "sleeves_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "sleeves_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sleeves_patterns",
+     "name": "sleeves_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "sleeves_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sleeves_length",
+     "name": "sleeves_length",
+     "type": "COMBO",
+     "widget": {
+      "name": "sleeves_length"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sleeves_style",
+     "name": "sleeves_style",
+     "type": "COMBO",
+     "widget": {
+      "name": "sleeves_style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "sleeves_trim",
+     "name": "sleeves_trim",
+     "type": "COMBO",
+     "widget": {
+      "name": "sleeves_trim"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "upperbody_wear_notes",
+     "name": "upperbody_wear_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "upperbody_wear_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "HAND_WEAR",
+     "name": "HAND_WEAR",
+     "type": "STRING",
+     "links": [
+      23
+     ]
+    },
+    {
+     "localized_name": "UPPERBODY_WEAR",
+     "name": "UPPERBODY_WEAR",
+     "type": "STRING",
+     "links": [
+      24
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERupperwear",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "HAND_WEAR": "",
+     "hand_wear": "none",
+     "glove_accessories": "none",
+     "asymmetrical_gloves": "none",
+     "glove_colors_and_materials": "none",
+     "rings": "none",
+     "hand_arm_jewelry": "none",
+     "hands_notes": "",
+     "UPPERBODY_WEAR": "",
+     "shirt_colors": "red_shirt",
+     "shirt_types": "none",
+     "shirt_patterns": "none",
+     "shirt_variations": "none",
+     "tank_top_colors": "none",
+     "tank_top_types": "none",
+     "tank_top_patterns": "none",
+     "camisole_colors": "none",
+     "camisole_patterns": "none",
+     "tube_top_colors": "none",
+     "tube_top_patterns": "none",
+     "bandeau_colors": "none",
+     "bandeau_patterns": "none",
+     "bustier_colors": "none",
+     "corset_colors": "none",
+     "corset_patterns": "none",
+     "sweater_colors": "none",
+     "sweater_types": "none",
+     "sweater_patterns": "none",
+     "cardigan_colors": "none",
+     "cardigan_types": "none",
+     "cardigan_patterns": "none",
+     "vest_colors": "none",
+     "vest_types": "none",
+     "vest_patterns": "none",
+     "sweater_vest_colors": "none",
+     "sweater_vest_patterns": "none",
+     "jacket_colors": "black_jacket",
+     "jacket_types": "none",
+     "jacket_patterns": "none",
+     "hoodie_colors": "none",
+     "hoodie_patterns": "none",
+     "shrug_colors": "none",
+     "shrug_patterns": "none",
+     "generic_clothes_prints": "none",
+     "top_lengths": "none",
+     "top_necklines": "none",
+     "top_cuts": "none",
+     "sleeves_colors": "none",
+     "sleeves_types": "none",
+     "sleeves_patterns": "none",
+     "sleeves_length": "none",
+     "sleeves_style": "none",
+     "sleeves_trim": "none",
+     "upperbody_wear_notes": "tied_shirt, leather_jacket, cleavage, midriff"
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "red_shirt",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "black_jacket",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "tied_shirt, leather_jacket, cleavage, midriff"
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "HAND_WEAR": "",
+    "hand_wear": "none",
+    "glove_accessories": "none",
+    "asymmetrical_gloves": "none",
+    "glove_colors_and_materials": "none",
+    "rings": "none",
+    "hand_arm_jewelry": "none",
+    "hands_notes": "",
+    "UPPERBODY_WEAR": "",
+    "shirt_colors": "red_shirt",
+    "shirt_types": "none",
+    "shirt_patterns": "none",
+    "shirt_variations": "none",
+    "tank_top_colors": "none",
+    "tank_top_types": "none",
+    "tank_top_patterns": "none",
+    "camisole_colors": "none",
+    "camisole_patterns": "none",
+    "tube_top_colors": "none",
+    "tube_top_patterns": "none",
+    "bandeau_colors": "none",
+    "bandeau_patterns": "none",
+    "bustier_colors": "none",
+    "corset_colors": "none",
+    "corset_patterns": "none",
+    "sweater_colors": "none",
+    "sweater_types": "none",
+    "sweater_patterns": "none",
+    "cardigan_colors": "none",
+    "cardigan_types": "none",
+    "cardigan_patterns": "none",
+    "vest_colors": "none",
+    "vest_types": "none",
+    "vest_patterns": "none",
+    "sweater_vest_colors": "none",
+    "sweater_vest_patterns": "none",
+    "jacket_colors": "black_jacket",
+    "jacket_types": "none",
+    "jacket_patterns": "none",
+    "hoodie_colors": "none",
+    "hoodie_patterns": "none",
+    "shrug_colors": "none",
+    "shrug_patterns": "none",
+    "generic_clothes_prints": "none",
+    "top_lengths": "none",
+    "top_necklines": "none",
+    "top_cuts": "none",
+    "sleeves_colors": "none",
+    "sleeves_types": "none",
+    "sleeves_patterns": "none",
+    "sleeves_length": "none",
+    "sleeves_style": "none",
+    "sleeves_trim": "none",
+    "upperbody_wear_notes": "tied_shirt, leather_jacket, cleavage, midriff"
+   }
+  },
+  {
+   "id": 9,
+   "type": "HimeCHARACTERlowerwear",
+   "pos": [
+    1780,
+    90
+   ],
+   "size": [
+    400,
+    1458
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LOWERBODY_WEAR",
+     "name": "LOWERBODY_WEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "LOWERBODY_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "belt_colors",
+     "name": "belt_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "belt_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "belt_types",
+     "name": "belt_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "belt_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "belt_patterns",
+     "name": "belt_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "belt_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "belt_wearing",
+     "name": "belt_wearing",
+     "type": "COMBO",
+     "widget": {
+      "name": "belt_wearing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "belt_addons",
+     "name": "belt_addons",
+     "type": "COMBO",
+     "widget": {
+      "name": "belt_addons"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_colors",
+     "name": "pants_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_types",
+     "name": "pants_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_patterns",
+     "name": "pants_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_fit",
+     "name": "pants_fit",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_fit"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_waistlines",
+     "name": "pants_waistlines",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_waistlines"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_materials",
+     "name": "pants_materials",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_materials"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_designs",
+     "name": "pants_designs",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_designs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_trims",
+     "name": "pants_trims",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_trims"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_wearing",
+     "name": "pants_wearing",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_wearing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pants_sets",
+     "name": "pants_sets",
+     "type": "COMBO",
+     "widget": {
+      "name": "pants_sets"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_colors",
+     "name": "shorts_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_types",
+     "name": "shorts_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_patterns",
+     "name": "shorts_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_lengths",
+     "name": "shorts_lengths",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_lengths"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_waistlines",
+     "name": "shorts_waistlines",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_waistlines"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_fit",
+     "name": "shorts_fit",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_fit"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_materials",
+     "name": "shorts_materials",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_materials"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_designs",
+     "name": "shorts_designs",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_designs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "shorts_trims",
+     "name": "shorts_trims",
+     "type": "COMBO",
+     "widget": {
+      "name": "shorts_trims"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_colors",
+     "name": "skirt_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_types",
+     "name": "skirt_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_patterns",
+     "name": "skirt_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_lengths",
+     "name": "skirt_lengths",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_lengths"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_waistlines",
+     "name": "skirt_waistlines",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_waistlines"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_materials",
+     "name": "skirt_materials",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_materials"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_fit",
+     "name": "skirt_fit",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_fit"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_designs",
+     "name": "skirt_designs",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_designs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_layers",
+     "name": "skirt_layers",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_layers"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_trims",
+     "name": "skirt_trims",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_trims"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "skirt_sets",
+     "name": "skirt_sets",
+     "type": "COMBO",
+     "widget": {
+      "name": "skirt_sets"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "traditional_lowerwear",
+     "name": "traditional_lowerwear",
+     "type": "COMBO",
+     "widget": {
+      "name": "traditional_lowerwear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lowerbody_wear_notes",
+     "name": "lowerbody_wear_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "lowerbody_wear_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FEET_WEAR",
+     "name": "FEET_WEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "FEET_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "toenails",
+     "name": "toenails",
+     "type": "COMBO",
+     "widget": {
+      "name": "toenails"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nails_colors",
+     "name": "nails_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "nails_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_colors",
+     "name": "footwear_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_types",
+     "name": "footwear_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_patterns",
+     "name": "footwear_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "boot_lengths",
+     "name": "boot_lengths",
+     "type": "COMBO",
+     "widget": {
+      "name": "boot_lengths"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "boot_materials",
+     "name": "boot_materials",
+     "type": "COMBO",
+     "widget": {
+      "name": "boot_materials"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "boot_designs",
+     "name": "boot_designs",
+     "type": "COMBO",
+     "widget": {
+      "name": "boot_designs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "heel_designs",
+     "name": "heel_designs",
+     "type": "COMBO",
+     "widget": {
+      "name": "heel_designs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_shapes",
+     "name": "footwear_shapes",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_shapes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_decorations",
+     "name": "footwear_decorations",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_decorations"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_wearing",
+     "name": "footwear_wearing",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_wearing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_color_details",
+     "name": "footwear_color_details",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_color_details"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "footwear_brands",
+     "name": "footwear_brands",
+     "type": "COMBO",
+     "widget": {
+      "name": "footwear_brands"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "feet_wear_notes",
+     "name": "feet_wear_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "feet_wear_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "LOWERBODY_WEAR",
+     "name": "LOWERBODY_WEAR",
+     "type": "STRING",
+     "links": [
+      25
+     ]
+    },
+    {
+     "localized_name": "FEET_WEAR",
+     "name": "FEET_WEAR",
+     "type": "STRING",
+     "links": [
+      26
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERlowerwear",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "LOWERBODY_WEAR": "",
+     "belt_colors": "none",
+     "belt_types": "none",
+     "belt_patterns": "none",
+     "belt_wearing": "none",
+     "belt_addons": "none",
+     "pants_colors": "none",
+     "pants_types": "none",
+     "pants_patterns": "none",
+     "pants_fit": "none",
+     "pants_waistlines": "none",
+     "pants_materials": "none",
+     "pants_designs": "none",
+     "pants_trims": "none",
+     "pants_wearing": "none",
+     "pants_sets": "none",
+     "shorts_colors": "none",
+     "shorts_types": "none",
+     "shorts_patterns": "none",
+     "shorts_lengths": "none",
+     "shorts_waistlines": "none",
+     "shorts_fit": "none",
+     "shorts_materials": "none",
+     "shorts_designs": "none",
+     "shorts_trims": "none",
+     "skirt_colors": "none",
+     "skirt_types": "none",
+     "skirt_patterns": "none",
+     "skirt_lengths": "none",
+     "skirt_waistlines": "high_waist_skirt",
+     "skirt_materials": "denim_skirt",
+     "skirt_fit": "none",
+     "skirt_designs": "none",
+     "skirt_layers": "none",
+     "skirt_trims": "none",
+     "skirt_sets": "none",
+     "traditional_lowerwear": "none",
+     "lowerbody_wear_notes": "",
+     "FEET_WEAR": "",
+     "toenails": "none",
+     "nails_colors": "none",
+     "footwear_colors": "black_footwear",
+     "footwear_types": "none",
+     "footwear_patterns": "none",
+     "boot_lengths": "knee_boots",
+     "boot_materials": "leather_boots",
+     "boot_designs": "none",
+     "heel_designs": "none",
+     "footwear_shapes": "platform_footwear",
+     "footwear_decorations": "none",
+     "footwear_wearing": "none",
+     "footwear_color_details": "none",
+     "footwear_brands": "none",
+     "feet_wear_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "high_waist_skirt",
+    "denim_skirt",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "none",
+    "none",
+    "black_footwear",
+    "none",
+    "none",
+    "knee_boots",
+    "leather_boots",
+    "none",
+    "none",
+    "platform_footwear",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "LOWERBODY_WEAR": "",
+    "belt_colors": "none",
+    "belt_types": "none",
+    "belt_patterns": "none",
+    "belt_wearing": "none",
+    "belt_addons": "none",
+    "pants_colors": "none",
+    "pants_types": "none",
+    "pants_patterns": "none",
+    "pants_fit": "none",
+    "pants_waistlines": "none",
+    "pants_materials": "none",
+    "pants_designs": "none",
+    "pants_trims": "none",
+    "pants_wearing": "none",
+    "pants_sets": "none",
+    "shorts_colors": "none",
+    "shorts_types": "none",
+    "shorts_patterns": "none",
+    "shorts_lengths": "none",
+    "shorts_waistlines": "none",
+    "shorts_fit": "none",
+    "shorts_materials": "none",
+    "shorts_designs": "none",
+    "shorts_trims": "none",
+    "skirt_colors": "none",
+    "skirt_types": "none",
+    "skirt_patterns": "none",
+    "skirt_lengths": "none",
+    "skirt_waistlines": "high_waist_skirt",
+    "skirt_materials": "denim_skirt",
+    "skirt_fit": "none",
+    "skirt_designs": "none",
+    "skirt_layers": "none",
+    "skirt_trims": "none",
+    "skirt_sets": "none",
+    "traditional_lowerwear": "none",
+    "lowerbody_wear_notes": "",
+    "FEET_WEAR": "",
+    "toenails": "none",
+    "nails_colors": "none",
+    "footwear_colors": "black_footwear",
+    "footwear_types": "none",
+    "footwear_patterns": "none",
+    "boot_lengths": "knee_boots",
+    "boot_materials": "leather_boots",
+    "boot_designs": "none",
+    "heel_designs": "none",
+    "footwear_shapes": "platform_footwear",
+    "footwear_decorations": "none",
+    "footwear_wearing": "none",
+    "footwear_color_details": "none",
+    "footwear_brands": "none",
+    "feet_wear_notes": ""
+   }
+  },
+  {
+   "id": 10,
+   "type": "HimeCHARACTERsexy",
+   "pos": [
+    1780,
+    1608
+   ],
+   "size": [
+    400,
+    1226
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "tidy_tags",
+     "name": "tidy_tags",
+     "type": "COMBO",
+     "widget": {
+      "name": "tidy_tags"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BRA",
+     "name": "BRA",
+     "type": "STRING",
+     "widget": {
+      "name": "BRA"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "lingerie_types",
+     "name": "lingerie_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "lingerie_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bras_colors",
+     "name": "bras_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "bras_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bras_patterns",
+     "name": "bras_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "bras_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bras_models",
+     "name": "bras_models",
+     "type": "COMBO",
+     "widget": {
+      "name": "bras_models"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "bra_notes",
+     "name": "bra_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "bra_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "PANTIES",
+     "name": "PANTIES",
+     "type": "STRING",
+     "widget": {
+      "name": "PANTIES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "panties_types",
+     "name": "panties_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "panties_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "panties_colors",
+     "name": "panties_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "panties_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "panties_patterns",
+     "name": "panties_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "panties_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "panties_sizes",
+     "name": "panties_sizes",
+     "type": "COMBO",
+     "widget": {
+      "name": "panties_sizes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "panties_cuts",
+     "name": "panties_cuts",
+     "type": "COMBO",
+     "widget": {
+      "name": "panties_cuts"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "other_underwear",
+     "name": "other_underwear",
+     "type": "COMBO",
+     "widget": {
+      "name": "other_underwear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "male_underwear",
+     "name": "male_underwear",
+     "type": "COMBO",
+     "widget": {
+      "name": "male_underwear"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "male_underwear_colors",
+     "name": "male_underwear_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "male_underwear_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "panties_notes",
+     "name": "panties_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "panties_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LEGWEAR",
+     "name": "LEGWEAR",
+     "type": "STRING",
+     "widget": {
+      "name": "LEGWEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legwear_colors",
+     "name": "legwear_colors",
+     "type": "COMBO",
+     "widget": {
+      "name": "legwear_colors"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legwear_types",
+     "name": "legwear_types",
+     "type": "COMBO",
+     "widget": {
+      "name": "legwear_types"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legwear_patterns",
+     "name": "legwear_patterns",
+     "type": "COMBO",
+     "widget": {
+      "name": "legwear_patterns"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legwear_designs",
+     "name": "legwear_designs",
+     "type": "COMBO",
+     "widget": {
+      "name": "legwear_designs"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legwear_condition",
+     "name": "legwear_condition",
+     "type": "COMBO",
+     "widget": {
+      "name": "legwear_condition"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "legwear_notes",
+     "name": "legwear_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "legwear_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "type": "STRING",
+     "widget": {
+      "name": "BREAST"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "nipples",
+     "name": "nipples",
+     "type": "COMBO",
+     "widget": {
+      "name": "nipples"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "areolae",
+     "name": "areolae",
+     "type": "COMBO",
+     "widget": {
+      "name": "areolae"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "upperbody_nsfw_notes",
+     "name": "upperbody_nsfw_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "upperbody_nsfw_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "type": "STRING",
+     "widget": {
+      "name": "GENITALS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "navel",
+     "name": "navel",
+     "type": "COMBO",
+     "widget": {
+      "name": "navel"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pubic_hair",
+     "name": "pubic_hair",
+     "type": "COMBO",
+     "widget": {
+      "name": "pubic_hair"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "clitoris_penis",
+     "name": "clitoris_penis",
+     "type": "COMBO",
+     "widget": {
+      "name": "clitoris_penis"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pussy_testicles",
+     "name": "pussy_testicles",
+     "type": "COMBO",
+     "widget": {
+      "name": "pussy_testicles"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "core_nsfw_notes",
+     "name": "core_nsfw_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "core_nsfw_notes"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ANUS",
+     "name": "ANUS",
+     "type": "STRING",
+     "widget": {
+      "name": "ANUS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "anus",
+     "name": "anus",
+     "type": "COMBO",
+     "widget": {
+      "name": "anus"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ass_nsfw_notes",
+     "name": "ass_nsfw_notes",
+     "type": "STRING",
+     "widget": {
+      "name": "ass_nsfw_notes"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "BRA",
+     "name": "BRA",
+     "type": "STRING",
+     "links": [
+      27
+     ]
+    },
+    {
+     "localized_name": "PANTIES",
+     "name": "PANTIES",
+     "type": "STRING",
+     "links": [
+      28
+     ]
+    },
+    {
+     "localized_name": "LEGWEAR",
+     "name": "LEGWEAR",
+     "type": "STRING",
+     "links": [
+      29
+     ]
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "type": "STRING",
+     "links": [
+      30
+     ]
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "type": "STRING",
+     "links": [
+      31
+     ]
+    },
+    {
+     "localized_name": "ANUS",
+     "name": "ANUS",
+     "type": "STRING",
+     "links": [
+      32
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERsexy",
+    "hime_widget_values": {
+     "tidy_tags": "yes",
+     "BRA": "",
+     "lingerie_types": "none",
+     "bras_colors": "red_bra",
+     "bras_patterns": "none",
+     "bras_models": "frilled_bra",
+     "bra_notes": "",
+     "PANTIES": "",
+     "panties_types": "string_panties",
+     "panties_colors": "red_panties",
+     "panties_patterns": "none",
+     "panties_sizes": "none",
+     "panties_cuts": "none",
+     "other_underwear": "none",
+     "male_underwear": "none",
+     "male_underwear_colors": "none",
+     "panties_notes": "",
+     "LEGWEAR": "",
+     "legwear_colors": "black_thighhighs",
+     "legwear_types": "over_kneehighs",
+     "legwear_patterns": "none",
+     "legwear_designs": "none",
+     "legwear_condition": "none",
+     "legwear_notes": "",
+     "BREAST": "",
+     "nipples": "inverted_nipples",
+     "areolae": "none",
+     "upperbody_nsfw_notes": "puffy_nipples",
+     "GENITALS": "",
+     "navel": "navel",
+     "pubic_hair": "colored_pubic_hair",
+     "clitoris_penis": "none",
+     "pussy_testicles": "cleft_of_venus",
+     "core_nsfw_notes": "red_pubic_hair",
+     "ANUS": "",
+     "anus": "none",
+     "ass_nsfw_notes": ""
+    }
+   },
+   "widgets_values": [
+    "yes",
+    "",
+    "none",
+    "red_bra",
+    "none",
+    "frilled_bra",
+    "",
+    "",
+    "string_panties",
+    "red_panties",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "black_thighhighs",
+    "over_kneehighs",
+    "none",
+    "none",
+    "none",
+    "",
+    "",
+    "inverted_nipples",
+    "none",
+    "puffy_nipples",
+    "",
+    "navel",
+    "colored_pubic_hair",
+    "none",
+    "cleft_of_venus",
+    "red_pubic_hair",
+    "",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "tidy_tags": "yes",
+    "BRA": "",
+    "lingerie_types": "none",
+    "bras_colors": "red_bra",
+    "bras_patterns": "none",
+    "bras_models": "frilled_bra",
+    "bra_notes": "",
+    "PANTIES": "",
+    "panties_types": "string_panties",
+    "panties_colors": "red_panties",
+    "panties_patterns": "none",
+    "panties_sizes": "none",
+    "panties_cuts": "none",
+    "other_underwear": "none",
+    "male_underwear": "none",
+    "male_underwear_colors": "none",
+    "panties_notes": "",
+    "LEGWEAR": "",
+    "legwear_colors": "black_thighhighs",
+    "legwear_types": "over_kneehighs",
+    "legwear_patterns": "none",
+    "legwear_designs": "none",
+    "legwear_condition": "none",
+    "legwear_notes": "",
+    "BREAST": "",
+    "nipples": "inverted_nipples",
+    "areolae": "none",
+    "upperbody_nsfw_notes": "puffy_nipples",
+    "GENITALS": "",
+    "navel": "navel",
+    "pubic_hair": "colored_pubic_hair",
+    "clitoris_penis": "none",
+    "pussy_testicles": "cleft_of_venus",
+    "core_nsfw_notes": "red_pubic_hair",
+    "ANUS": "",
+    "anus": "none",
+    "ass_nsfw_notes": ""
+   }
+  },
+  {
+   "id": 11,
+   "type": "HimeCHARACTERassemble",
+   "pos": [
+    2280,
+    90
+   ],
+   "size": [
+    342.427734375,
+    756
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "COUNT",
+     "name": "COUNT",
+     "shape": 7,
+     "type": "STRING",
+     "link": 1
+    },
+    {
+     "localized_name": "IDENTITY",
+     "name": "IDENTITY",
+     "shape": 7,
+     "type": "STRING",
+     "link": 2
+    },
+    {
+     "localized_name": "BODY SHAPE",
+     "name": "BODY SHAPE",
+     "shape": 7,
+     "type": "STRING",
+     "link": 3
+    },
+    {
+     "localized_name": "HAIR COLOR",
+     "name": "HAIR COLOR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 4
+    },
+    {
+     "localized_name": "HAIR STYLE",
+     "name": "HAIR STYLE",
+     "shape": 7,
+     "type": "STRING",
+     "link": 5
+    },
+    {
+     "localized_name": "FACIAL HAIR",
+     "name": "FACIAL HAIR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 6
+    },
+    {
+     "localized_name": "EYES_AREA",
+     "name": "EYES_AREA",
+     "shape": 7,
+     "type": "STRING",
+     "link": 7
+    },
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "shape": 7,
+     "type": "STRING",
+     "link": 8
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "shape": 7,
+     "type": "STRING",
+     "link": 9
+    },
+    {
+     "localized_name": "MAKE_UP",
+     "name": "MAKE_UP",
+     "shape": 7,
+     "type": "STRING",
+     "link": 10
+    },
+    {
+     "localized_name": "FACE_JEWELRY",
+     "name": "FACE_JEWELRY",
+     "shape": 7,
+     "type": "STRING",
+     "link": 11
+    },
+    {
+     "localized_name": "NAILS",
+     "name": "NAILS",
+     "shape": 7,
+     "type": "STRING",
+     "link": 12
+    },
+    {
+     "localized_name": "TORSO",
+     "name": "TORSO",
+     "shape": 7,
+     "type": "STRING",
+     "link": 13
+    },
+    {
+     "localized_name": "CORE",
+     "name": "CORE",
+     "shape": 7,
+     "type": "STRING",
+     "link": 14
+    },
+    {
+     "localized_name": "ASS",
+     "name": "ASS",
+     "shape": 7,
+     "type": "STRING",
+     "link": 15
+    },
+    {
+     "localized_name": "LEGS",
+     "name": "LEGS",
+     "shape": 7,
+     "type": "STRING",
+     "link": 16
+    },
+    {
+     "localized_name": "AESTHETIC",
+     "name": "AESTHETIC",
+     "shape": 7,
+     "type": "STRING",
+     "link": 17
+    },
+    {
+     "localized_name": "DRESS",
+     "name": "DRESS",
+     "shape": 7,
+     "type": "STRING",
+     "link": 18
+    },
+    {
+     "localized_name": "OVERCOAT",
+     "name": "OVERCOAT",
+     "shape": 7,
+     "type": "STRING",
+     "link": 19
+    },
+    {
+     "localized_name": "HEAD_WEAR",
+     "name": "HEAD_WEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 20
+    },
+    {
+     "localized_name": "FACE_WEAR",
+     "name": "FACE_WEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 21
+    },
+    {
+     "localized_name": "NECK_WEAR",
+     "name": "NECK_WEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 22
+    },
+    {
+     "localized_name": "HAND_WEAR",
+     "name": "HAND_WEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 23
+    },
+    {
+     "localized_name": "UPPERBODY_WEAR",
+     "name": "UPPERBODY_WEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 24
+    },
+    {
+     "localized_name": "LOWERBODY_WEAR",
+     "name": "LOWERBODY_WEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 25
+    },
+    {
+     "localized_name": "FEET_WEAR",
+     "name": "FEET_WEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 26
+    },
+    {
+     "localized_name": "BRA",
+     "name": "BRA",
+     "shape": 7,
+     "type": "STRING",
+     "link": 27
+    },
+    {
+     "localized_name": "PANTIES",
+     "name": "PANTIES",
+     "shape": 7,
+     "type": "STRING",
+     "link": 28
+    },
+    {
+     "localized_name": "LEGWEAR",
+     "name": "LEGWEAR",
+     "shape": 7,
+     "type": "STRING",
+     "link": 29
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "shape": 7,
+     "type": "STRING",
+     "link": 30
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "shape": 7,
+     "type": "STRING",
+     "link": 31
+    },
+    {
+     "localized_name": "ANUS",
+     "name": "ANUS",
+     "shape": 7,
+     "type": "STRING",
+     "link": 32
+    },
+    {
+     "localized_name": "character_name",
+     "name": "character_name",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "character_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "assembled_character",
+     "name": "assembled_character",
+     "type": "STRING",
+     "links": [
+      33
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERassemble",
+    "hime_widget_values": {
+     "character_name": "My_Character"
+    }
+   },
+   "widgets_values": [
+    "My_Character"
+   ],
+   "widgets_values_named": {
+    "character_name": "My_Character"
+   }
+  },
+  {
+   "id": 12,
+   "type": "HimeCHARACTERloader",
+   "pos": [
+    2662.427734375,
+    90
+   ],
+   "size": [
+    270,
+    78
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "file_name",
+     "name": "file_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "file_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "loaded_character",
+     "name": "loaded_character",
+     "type": "STRING",
+     "links": [
+      34
+     ]
+    },
+    {
+     "localized_name": "character_preview",
+     "name": "character_preview",
+     "type": "IMAGE",
+     "links": [
+      35
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HimeCHARACTERloader"
+   },
+   "widgets_values": [
+    "/redHime_full.txt"
+   ],
+   "widgets_values_named": {
+    "file_name": "/redHime_full.txt"
+   }
+  },
+  {
+   "id": 13,
+   "type": "PreviewImage",
+   "pos": [
+    2662.427734375,
+    228
+   ],
+   "size": [
+    300,
+    380
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 35
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   }
+  },
+  {
+   "id": 14,
+   "type": "HimeCHARACTERcomposer",
+   "pos": [
+    3002.427734375,
+    90
+   ],
+   "size": [
+    400,
+    1180
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "loaded_character",
+     "name": "loaded_character",
+     "shape": 7,
+     "type": "STRING",
+     "link": 34
+    },
+    {
+     "localized_name": "assembled_character",
+     "name": "assembled_character",
+     "shape": 7,
+     "type": "STRING",
+     "link": 33
+    },
+    {
+     "localized_name": "COUNT",
+     "name": "COUNT",
+     "type": "COMBO",
+     "widget": {
+      "name": "COUNT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "IDENTITY",
+     "name": "IDENTITY",
+     "type": "COMBO",
+     "widget": {
+      "name": "IDENTITY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BODY SHAPE",
+     "name": "BODY SHAPE",
+     "type": "COMBO",
+     "widget": {
+      "name": "BODY SHAPE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAIR COLOR",
+     "name": "HAIR COLOR",
+     "type": "COMBO",
+     "widget": {
+      "name": "HAIR COLOR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAIR STYLE",
+     "name": "HAIR STYLE",
+     "type": "COMBO",
+     "widget": {
+      "name": "HAIR STYLE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACIAL HAIR",
+     "name": "FACIAL HAIR",
+     "type": "COMBO",
+     "widget": {
+      "name": "FACIAL HAIR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "EYES_AREA",
+     "name": "EYES_AREA",
+     "type": "COMBO",
+     "widget": {
+      "name": "EYES_AREA"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "EYES",
+     "name": "EYES",
+     "type": "COMBO",
+     "widget": {
+      "name": "EYES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE",
+     "name": "FACE",
+     "type": "COMBO",
+     "widget": {
+      "name": "FACE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "MAKE_UP",
+     "name": "MAKE_UP",
+     "type": "COMBO",
+     "widget": {
+      "name": "MAKE_UP"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE_JEWELRY",
+     "name": "FACE_JEWELRY",
+     "type": "COMBO",
+     "widget": {
+      "name": "FACE_JEWELRY"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "NAILS",
+     "name": "NAILS",
+     "type": "COMBO",
+     "widget": {
+      "name": "NAILS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "TORSO",
+     "name": "TORSO",
+     "type": "COMBO",
+     "widget": {
+      "name": "TORSO"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "CORE",
+     "name": "CORE",
+     "type": "COMBO",
+     "widget": {
+      "name": "CORE"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ASS",
+     "name": "ASS",
+     "type": "COMBO",
+     "widget": {
+      "name": "ASS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LEGS",
+     "name": "LEGS",
+     "type": "COMBO",
+     "widget": {
+      "name": "LEGS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "AESTHETIC",
+     "name": "AESTHETIC",
+     "type": "COMBO",
+     "widget": {
+      "name": "AESTHETIC"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "DRESS",
+     "name": "DRESS",
+     "type": "COMBO",
+     "widget": {
+      "name": "DRESS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "OVERCOAT",
+     "name": "OVERCOAT",
+     "type": "COMBO",
+     "widget": {
+      "name": "OVERCOAT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HEAD_WEAR",
+     "name": "HEAD_WEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "HEAD_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FACE_WEAR",
+     "name": "FACE_WEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "FACE_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "NECK_WEAR",
+     "name": "NECK_WEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "NECK_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "HAND_WEAR",
+     "name": "HAND_WEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "HAND_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UPPERBODY_WEAR",
+     "name": "UPPERBODY_WEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "UPPERBODY_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LOWERBODY_WEAR",
+     "name": "LOWERBODY_WEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "LOWERBODY_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "FEET_WEAR",
+     "name": "FEET_WEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "FEET_WEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BRA",
+     "name": "BRA",
+     "type": "COMBO",
+     "widget": {
+      "name": "BRA"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "PANTIES",
+     "name": "PANTIES",
+     "type": "COMBO",
+     "widget": {
+      "name": "PANTIES"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "LEGWEAR",
+     "name": "LEGWEAR",
+     "type": "COMBO",
+     "widget": {
+      "name": "LEGWEAR"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "BREAST",
+     "name": "BREAST",
+     "type": "COMBO",
+     "widget": {
+      "name": "BREAST"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "GENITALS",
+     "name": "GENITALS",
+     "type": "COMBO",
+     "widget": {
+      "name": "GENITALS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ANUS",
+     "name": "ANUS",
+     "type": "COMBO",
+     "widget": {
+      "name": "ANUS"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "UNSORTED_PROMPT",
+     "name": "UNSORTED_PROMPT",
+     "type": "COMBO",
+     "widget": {
+      "name": "UNSORTED_PROMPT"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "additional_prompt",
+     "name": "additional_prompt",
+     "shape": 7,
+     "type": "STRING",
+     "widget": {
+      "name": "additional_prompt"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "character",
+     "name": "character",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "hime_composer_state": {
+     "source": "assembled",
+     "modes": {
+      "frame": "FULL BODY",
+      "clothing": "DRESSED"
+     }
+    },
+    "Node name for S&R": "HimeCHARACTERcomposer",
+    "hime_widget_values": {
+     "COUNT": "assembled",
+     "IDENTITY": "assembled",
+     "BODY SHAPE": "assembled",
+     "HAIR COLOR": "assembled",
+     "HAIR STYLE": "assembled",
+     "FACIAL HAIR": "assembled",
+     "EYES_AREA": "assembled",
+     "EYES": "assembled",
+     "FACE": "assembled",
+     "MAKE_UP": "assembled",
+     "FACE_JEWELRY": "assembled",
+     "NAILS": "assembled",
+     "TORSO": "assembled",
+     "CORE": "assembled",
+     "ASS": "assembled",
+     "LEGS": "assembled",
+     "AESTHETIC": "assembled",
+     "DRESS": "assembled",
+     "OVERCOAT": "assembled",
+     "HEAD_WEAR": "assembled",
+     "FACE_WEAR": "assembled",
+     "NECK_WEAR": "assembled",
+     "HAND_WEAR": "assembled",
+     "UPPERBODY_WEAR": "assembled",
+     "LOWERBODY_WEAR": "assembled",
+     "FEET_WEAR": "assembled",
+     "BRA": "none",
+     "PANTIES": "none",
+     "LEGWEAR": "assembled",
+     "BREAST": "none",
+     "GENITALS": "none",
+     "ANUS": "none",
+     "UNSORTED_PROMPT": "none",
+     "additional_prompt": ""
+    }
+   },
+   "widgets_values": [
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "assembled",
+    "none",
+    "none",
+    "assembled",
+    "none",
+    "none",
+    "none",
+    "none",
+    ""
+   ],
+   "widgets_values_named": {
+    "COUNT": "assembled",
+    "IDENTITY": "assembled",
+    "BODY SHAPE": "assembled",
+    "HAIR COLOR": "assembled",
+    "HAIR STYLE": "assembled",
+    "FACIAL HAIR": "assembled",
+    "EYES_AREA": "assembled",
+    "EYES": "assembled",
+    "FACE": "assembled",
+    "MAKE_UP": "assembled",
+    "FACE_JEWELRY": "assembled",
+    "NAILS": "assembled",
+    "TORSO": "assembled",
+    "CORE": "assembled",
+    "ASS": "assembled",
+    "LEGS": "assembled",
+    "AESTHETIC": "assembled",
+    "DRESS": "assembled",
+    "OVERCOAT": "assembled",
+    "HEAD_WEAR": "assembled",
+    "FACE_WEAR": "assembled",
+    "NECK_WEAR": "assembled",
+    "HAND_WEAR": "assembled",
+    "UPPERBODY_WEAR": "assembled",
+    "LOWERBODY_WEAR": "assembled",
+    "FEET_WEAR": "assembled",
+    "BRA": "none",
+    "PANTIES": "none",
+    "LEGWEAR": "assembled",
+    "BREAST": "none",
+    "GENITALS": "none",
+    "ANUS": "none",
+    "UNSORTED_PROMPT": "none",
+    "additional_prompt": ""
+   }
+  },
+  {
+   "id": 15,
+   "type": "Note",
+   "pos": [
+    3502.427734375,
+    90
+   ],
+   "size": [
+    380,
+    260
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "CHARACTER BUILDER\n1. Choose the tags and press RUN.\n2. SAVE NEW CHARACTER writes the recipe to CHARACTERS/.\n3. In the composer, SOURCE switches between the loaded and the assembled recipe. CLOTHING and FRAME choose which groups to use.\n4. Connect the \"character\" output to your positive prompt."
+   ],
+   "widgets_values_named": {
+    "text": "CHARACTER BUILDER\n1. Choose the tags and press RUN.\n2. SAVE NEW CHARACTER writes the recipe to CHARACTERS/.\n3. In the composer, SOURCE switches between the loaded and the assembled recipe. CLOTHING and FRAME choose which groups to use.\n4. Connect the \"character\" output to your positive prompt."
+   },
+   "color": "#432",
+   "bgcolor": "#653"
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   11,
+   0,
+   "STRING"
+  ],
+  [
+   2,
+   1,
+   1,
+   11,
+   1,
+   "STRING"
+  ],
+  [
+   3,
+   1,
+   2,
+   11,
+   2,
+   "STRING"
+  ],
+  [
+   4,
+   2,
+   0,
+   11,
+   3,
+   "STRING"
+  ],
+  [
+   5,
+   2,
+   1,
+   11,
+   4,
+   "STRING"
+  ],
+  [
+   6,
+   2,
+   2,
+   11,
+   5,
+   "STRING"
+  ],
+  [
+   7,
+   3,
+   0,
+   11,
+   6,
+   "STRING"
+  ],
+  [
+   8,
+   3,
+   1,
+   11,
+   7,
+   "STRING"
+  ],
+  [
+   9,
+   3,
+   2,
+   11,
+   8,
+   "STRING"
+  ],
+  [
+   10,
+   4,
+   0,
+   11,
+   9,
+   "STRING"
+  ],
+  [
+   11,
+   4,
+   1,
+   11,
+   10,
+   "STRING"
+  ],
+  [
+   12,
+   4,
+   2,
+   11,
+   11,
+   "STRING"
+  ],
+  [
+   13,
+   5,
+   0,
+   11,
+   12,
+   "STRING"
+  ],
+  [
+   14,
+   5,
+   1,
+   11,
+   13,
+   "STRING"
+  ],
+  [
+   15,
+   5,
+   2,
+   11,
+   14,
+   "STRING"
+  ],
+  [
+   16,
+   5,
+   3,
+   11,
+   15,
+   "STRING"
+  ],
+  [
+   17,
+   6,
+   0,
+   11,
+   16,
+   "STRING"
+  ],
+  [
+   18,
+   6,
+   1,
+   11,
+   17,
+   "STRING"
+  ],
+  [
+   19,
+   6,
+   2,
+   11,
+   18,
+   "STRING"
+  ],
+  [
+   20,
+   7,
+   0,
+   11,
+   19,
+   "STRING"
+  ],
+  [
+   21,
+   7,
+   1,
+   11,
+   20,
+   "STRING"
+  ],
+  [
+   22,
+   7,
+   2,
+   11,
+   21,
+   "STRING"
+  ],
+  [
+   23,
+   8,
+   0,
+   11,
+   22,
+   "STRING"
+  ],
+  [
+   24,
+   8,
+   1,
+   11,
+   23,
+   "STRING"
+  ],
+  [
+   25,
+   9,
+   0,
+   11,
+   24,
+   "STRING"
+  ],
+  [
+   26,
+   9,
+   1,
+   11,
+   25,
+   "STRING"
+  ],
+  [
+   27,
+   10,
+   0,
+   11,
+   26,
+   "STRING"
+  ],
+  [
+   28,
+   10,
+   1,
+   11,
+   27,
+   "STRING"
+  ],
+  [
+   29,
+   10,
+   2,
+   11,
+   28,
+   "STRING"
+  ],
+  [
+   30,
+   10,
+   3,
+   11,
+   29,
+   "STRING"
+  ],
+  [
+   31,
+   10,
+   4,
+   11,
+   30,
+   "STRING"
+  ],
+  [
+   32,
+   10,
+   5,
+   11,
+   31,
+   "STRING"
+  ],
+  [
+   33,
+   11,
+   0,
+   14,
+   1,
+   "STRING"
+  ],
+  [
+   34,
+   12,
+   0,
+   14,
+   0,
+   "STRING"
+  ],
+  [
+   35,
+   12,
+   1,
+   13,
+   0,
+   "IMAGE"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "CHARACTER FULL: choose the tags",
+   "bounding": [
+    0,
+    0,
+    2210,
+    2884
+   ],
+   "color": "#8a3b3b",
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "CHARACTER: save, load, compose",
+   "bounding": [
+    2260,
+    0,
+    1172.427734375,
+    1320
+   ],
+   "color": "#8a3b3b",
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "HOW TO USE",
+   "bounding": [
+    3482.427734375,
+    0,
+    430,
+    400
+   ],
+   "color": "#555",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.9,
+   "offset": [
+    416,
+    110
+   ]
+  }
+ },
+ "version": 0.4
+}

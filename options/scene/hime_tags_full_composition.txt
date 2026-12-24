@@ -1,0 +1,234 @@
+file_priority = 1
+
+["CAMERA"]
+type = "group"
+
+[camera_framing]
+"portrait (face through shoulders)" = "portrait"
+"upper_body (face through torso)" = "upper_body"
+"lower_body (from torso down)" = "lower_body"
+"cowboy_shot (face through thighs)" = "cowboy_shot"
+"feet_out_of_frame (face to below knee)" = "feet_out_of_frame"
+"full_body (whole body)" = "full_body"
+"wide_shot (whole body from far away)" = "wide_shot"
+"very_wide_shot (whole body from very far away)" = "very_wide_shot"
+
+[view_angle]
+straight_on = "straight-on"
+from_side = "from_side"
+from_behind = "from_behind"
+from_above = "from_above"
+from_below = "from_below"
+dutch_angle = "dutch_angle"
+high_up = "high_up"
+birds_eye_view = "bird's_eye_view"
+worms_eye_view = "worm's_eye_view"
+sideways = "sideways"
+upside_down = "upside-down"
+
+[perspective_depth]
+atmospheric_perspective = "atmospheric_perspective"
+fisheye = "fisheye"
+foreshortening = "foreshortening"
+panorama = "panorama"
+perspective = "perspective"
+vanishing_point = "vanishing_point"
+variations = "variations"
+
+[camera_crop]
+close_up = "close-up"
+cropped_legs = "cropped_legs"
+cropped_torso = "cropped_torso"
+cropped_arms = "cropped_arms"
+cropped_shoulders = "cropped_shoulders"
+cropped_head = "cropped_head"
+head_out_of_frame = "head_out_of_frame"
+eyes_out_of_frame = "eyes_out_of_frame"
+arm_out_of_frame = "arm_out_of_frame"
+foot_out_of_frame = "foot_out_of_frame"
+knees_out_of_frame = "knees_out_of_frame"
+cut_in = "cut-in"
+profile = "profile"
+group_profile = "group_profile"
+
+[pov_type]
+pov = "pov"
+female_pov = "female_pov"
+futanari_pov = "futanari_pov"
+multiple_pov = "multiple_pov"
+taker_pov = "taker_pov"
+eye_pov = "eye_pov"
+eyewear_view = "eyewear_view"
+pov_hands = "pov_hands"
+pov_across_bed = "pov_across_bed"
+pov_across_table = "pov_across_table"
+pov_adoring = "pov_adoring"
+pov_bullying = "pov_bullying"
+pov_crotch = "pov_crotch"
+pov_dating = "pov_dating"
+view_between_legs = "view_between_legs"
+wet_lens = "wet_lens"
+
+[viewer_interaction]
+aiming_at_viewer = "aiming_at_viewer"
+incoming_attack = "incoming_attack"
+incoming_drink = "incoming_drink"
+incoming_food = "incoming_food"
+incoming_gift = "incoming_gift"
+incoming_hug = "incoming_hug"
+incoming_kiss = "incoming_kiss"
+incoming_punch = "incoming_punch"
+pointing_at_viewer = "pointing_at_viewer"
+reaching_towards_viewer = "reaching_towards_viewer"
+fed_by_viewer = "fed_by_viewer"
+presenting = "presenting"
+take_your_pick = "take_your_pick"
+viewer_on_leash = "viewer_on_leash"
+
+[camera_notes]
+type = "multiline"
+
+["COMPOSITION"]
+type = "group"
+
+[composition_layout]
+symmetry = "symmetry"
+rotational_symmetry = "rotational_symmetry"
+polar_opposites = "polar_opposites"
+negative_space = "negative_space"
+golden_spiral = "golden_spiral"
+collage = "collage"
+multiple_views = "multiple_views"
+split_crop = "split_crop"
+
+[composition_type]
+isometric = "isometric"
+diorama = "diorama"
+tachi_e = "tachi-e"
+from_outside = "from_outside"
+partially_underwater_shot = "partially_underwater_shot"
+social_media_composition = "social_media_composition"
+
+[composition_density]
+absurdly_detailed_composition = "absurdly_detailed_composition"
+loaded_interior = "loaded_interior"
+complex_exterior = "complex_exterior"
+
+[composition_frame]
+border = "border"
+fading_border = "fading_border"
+inset_border = "inset_border"
+ornate_border = "ornate_border"
+outside_border = "outside_border"
+rounded_corners = "rounded_corners"
+letterboxed = "letterboxed"
+pillarboxed = "pillarboxed"
+viewfinder = "viewfinder"
+out_of_frame = "out_of_frame"
+zoom_layer = "zoom_layer"
+projected_inset = "projected_inset"
+
+[composition_notes]
+type = "multiline"
+
+["FOCUS"]
+type = "group"
+
+[body_focus]
+armpit_focus = "armpit_focus"
+ass_focus = "ass_focus"
+back_focus = "back_focus"
+breast_focus = "breast_focus"
+crotch_focus = "crotch_focus"
+ear_focus = "ear_focus"
+eye_focus = "eye_focus"
+foot_focus = "foot_focus"
+hair_focus = "hair_focus"
+hand_focus = "hand_focus"
+hip_focus = "hip_focus"
+leg_focus = "leg_focus"
+mouth_focus = "mouth_focus"
+navel_focus = "navel_focus"
+neck_focus = "neck_focus"
+pectoral_focus = "pectoral_focus"
+penis_focus = "penis_focus"
+pussy_focus = "pussy_focus"
+stomach_focus = "stomach_focus"
+tail_focus = "tail_focus"
+thigh_focus = "thigh_focus"
+
+[scene_focus]
+cloud_focus = "cloud_focus"
+flower_focus = "flower_focus"
+mountain_focus = "mountain_focus"
+plant_focus = "plant_focus"
+reflection_focus = "reflection_focus"
+sky_focus = "sky_focus"
+
+[object_focus]
+book_focus = "book_focus"
+clothes_focus = "clothes_focus"
+food_focus = "food_focus"
+footwear_focus = "footwear_focus"
+object_focus = "object_focus"
+text_focus = "text_focus"
+vehicle_focus = "vehicle_focus"
+weapon_focus = "weapon_focus"
+wind_chime_focus = "wind_chime_focus"
+
+[focus_notes]
+type = "multiline"
+
+["CENSORSHIP"]
+type = "group"
+
+[censorship_state]
+censored = "censored"
+uncensored = "uncensored"
+decensored = "decensored"
+
+[censorship_overlay]
+mosaic_censoring = "mosaic_censoring"
+bar_censor = "bar_censor"
+blur_censor = "blur_censor"
+blank_censor = "blank_censor"
+heart_censor = "heart_censor"
+scribble_censor = "scribble_censor"
+censored_by_text = "censored_by_text"
+star_censor = "star_censor"
+emoji_censor = "emoji_censor"
+speech_bubble_censor = "speech_bubble_censor"
+tape_censor = "tape_censor"
+glitch_censor = "glitch_censor"
+circle_censor = "circle_censor"
+shadow_censor = "shadow_censor"
+sparkle_censor = "sparkle_censor"
+
+[diegetic_censorship]
+light_censor = "light_censor"
+steam_censor = "steam_censor"
+soap_censor = "soap_censor"
+censored_with_cum = "censored_with_cum"
+flower_censor = "flower_censor"
+slime_censor = "slime_censor"
+wing_censor = "wing_censor"
+blood_censor = "blood_censor"
+water_censor = "water_censor"
+ribbon_censor = "ribbon_censor"
+feather_censor = "feather_censor"
+smoke_censor = "smoke_censor"
+fire_censor = "fire_censor"
+
+[convenient_censorship]
+convenient_censoring = "convenient_censoring"
+out_of_frame_censoring = "out-of-frame_censoring"
+convenient_hair = "convenient_hair"
+convenient_leg = "convenient_leg"
+convenient_arm = "convenient_arm"
+convenient_tail = "convenient_tail"
+convenient_head = "convenient_head"
+convenient_tentacle = "convenient_tentacle"
+convenient_necklace = "convenient_necklace"
+
+[censorship_notes]
+type = "multiline"

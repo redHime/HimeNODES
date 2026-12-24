@@ -1,0 +1,16 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 8
+
+
+["LIGHTING"]
+type = "group"
+includes = ["LIGHTING", "IMAGE EFFECTS"]
+
+["lighting"]
+type = "multiline"
+label = "lighting"
+
+["image_effects"]
+type = "multiline"
+label = "image effects"

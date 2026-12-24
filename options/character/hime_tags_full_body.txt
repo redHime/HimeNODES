@@ -1,0 +1,90 @@
+file_priority = 5
+
+["TORSO"]
+type = "group"
+frame = ["UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[upperbody_shape]
+thick_arms = "thick_arms"
+"muscular upperbody" = "broad_shoulders, thick_neck, biceps, triceps, deltoids"
+
+[breast_size]
+flat_chest = "flat_chest"
+small_breasts = "small_breasts"
+medium_breasts = "medium_breasts"
+large_breasts = "large_breasts"
+huge_breasts = "huge_breasts"
+gigantic_breasts = "gigantic_breasts"
+pectorals = "pectorals"
+large_pectorals = "large_pectorals"
+manboobs = "manboobs"
+
+[breast_shapes]
+asymmetrical_breasts = "asymmetrical_breasts"
+perky_breasts = "perky_breasts"
+pointy_breasts = "pointy_breasts"
+sagging_breasts = "sagging_breasts"
+uniboob = "uniboob"
+breasts_apart = "breasts_apart"
+
+[torso_notes]
+type = "multiline"
+
+["CORE"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[belly]
+linea_alba = "linea_alba"
+linea_semilunaris = "linea_semilunaris"
+obliques = "obliques"
+abs = "abs"
+belly = "belly"
+fat_rolls = "fat_rolls"
+big_belly = "big_belly"
+pregnant = "pregnant"
+inflation = "inflation"
+
+[waist]
+narrow_waist = "narrow_waist"
+strongman_waist = "strongman_waist"
+muffin_top = "muffin_top"
+
+[hips]
+hip_dips = "hip_dips"
+love_handles = "love_handles"
+wide_hips = "wide_hips"
+
+[core_notes]
+type = "multiline"
+
+["ASS"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[ass]
+flat_ass = "flat_ass"
+huge_ass = "huge_ass"
+gigantic_ass = "gigantic_ass"
+
+[ass_notes]
+type = "multiline"
+
+["LEGS"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[thighs]
+groin_tendon = "groin_tendon"
+thick_thighs = "thick_thighs"
+
+[legs]
+long_legs = "long_legs"
+slim_legs = "slim_legs"
+
+[legs_notes]
+type = "multiline"

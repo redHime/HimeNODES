@@ -1,0 +1,56 @@
+# HimeNODES SUPER-LIGHT grimoire: plain text boxes only.
+# Same groups as the LIGHT version, so their recipes are interchangeable.
+file_priority = 3
+
+
+["UPPER BODY"]
+type = "group"
+frame = ["UPPER BODY", "LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["TORSO", "CORE"]
+
+["torso"]
+type = "multiline"
+label = "torso"
+
+["core"]
+type = "multiline"
+label = "core"
+
+["LOWER BODY"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+includes = ["ASS", "LEGS"]
+
+["ass"]
+type = "multiline"
+label = "ass"
+
+["legs"]
+type = "multiline"
+label = "legs"
+
+["BREAST"]
+type = "group"
+frame = ["UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["NAKED"]
+includes = ["BREAST"]
+
+["breast"]
+type = "multiline"
+label = "breast"
+
+["GENITALS"]
+type = "group"
+frame = ["LOWER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["NAKED"]
+includes = ["GENITALS", "ANUS"]
+
+["genitals"]
+type = "multiline"
+label = "genitals"
+
+["anus"]
+type = "multiline"
+label = "anus"

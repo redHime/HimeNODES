@@ -1,0 +1,316 @@
+file_priority = 2
+
+["HAIR COLOR"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[hair_color]
+aqua_hair = "aqua_hair"
+black_hair = "black_hair"
+blonde_hair = "blonde_hair"
+blue_hair = "blue_hair"
+brown_hair = "brown_hair"
+green_hair = "green_hair"
+grey_hair = "grey_hair"
+orange_hair = "orange_hair"
+pink_hair = "pink_hair"
+purple_hair = "purple_hair"
+red_hair = "red_hair"
+white_hair = "white_hair"
+
+[hair_effects]
+translucent_hair = "translucent_hair"
+colored_inner_hair = "multicolored_hair, colored_inner_hair"
+colored_tips = "multicolored_hair, colored_tips"
+"roots_hair (need roots on negative prompt)" = "multicolored_hair, roots_(hair)"
+gradient_hair = "multicolored_hair, gradient_hair"
+patterned_hair = "multicolored_hair, patterned_hair"
+rainbow_hair = "multicolored_hair, rainbow_hair"
+split_color_hair = "multicolored_hair, split_color_hair"
+spotted_hair = "multicolored_hair, spotted_hair"
+streaked_hair = "multicolored_hair, streaked_hair"
+striped_hair = "multicolored_hair, striped_hair"
+two_tone_hair = "multicolored_hair, two_tone_hair"
+
+[secondary_hair_color_and_notes]
+type = "multiline"
+
+["HAIR STYLE"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[hair_lenght]
+very_short_hair = "very_short_hair"
+short_hair = "short_hair"
+medium_hair = "medium_hair"
+long_hair = "long_hair"
+very_long_hair = "very_long_hair"
+absurdly_long_hair = "absurdly_long_hair"
+big_hair = "big_hair"
+bald = "bald"
+bald_girl = "bald_girl"
+balding = "balding"
+
+[hair_textures]
+curly_hair = "curly_hair"
+drill_hair = "drill_hair"
+twin_drills = "twin_drills"
+tri_drills = "tri_drills"
+hair_flaps = "hair_flaps"
+messy_hair = "messy_hair"
+pointy_hair = "pointy_hair"
+ringlets = "ringlets"
+spiked_hair = "spiked_hair"
+straight_hair = "straight_hair"
+wavy_hair = "wavy_hair"
+
+[hairstyles]
+"====GENERIC_HAIR====" = ""
+buzz_cut = "buzz_cut"
+chonmage = "chonmage"
+crew_cut = "crew_cut"
+undercut = "undercut"
+flattop = "flattop"
+pixie_cut = "pixie_cut"
+flipped_hair = "flipped_hair"
+wolf_cut = "wolf_cut"
+mullet = "mullet"
+hime_cut = "hime_cut"
+
+"====BOB_CUT====" = ""
+bob_cut = "bob_cut"
+bowl_cut = "bowl_cut"
+inverted_bob = "inverted_bob"
+
+"====BRAIDS====" = ""
+african_braids = "african_braids"
+braid = "braid"
+braided_bangs = "braided_bangs"
+cornrows = "cornrows"
+crown_braid = "crown_braid"
+dreadlocks = "dreadlocks"
+front_braid = "front_braid"
+low_twin_braids = "low_twin_braids"
+multiple_braids = "multiple_braids"
+quad_braids = "quad_braids"
+side_braid = "side_braid"
+single_braid = "single_braid"
+tri_braids = "tri_braids"
+twin_braids = "twin_braids"
+half_up_braid = "half_up_braid"
+half_up_half_down_braid = "half_up_half_down_braid"
+low_braided_long_hair = "low_braided_long_hair"
+
+"====BUNS====" = ""
+braided_bun = "braided_bun"
+cone_hair_bun = "cone_hair_bun"
+donut_hair_bun = "donut_hair_bun"
+double_bun = "double_bun"
+hair_bun = "hair_bun"
+heart_hair_bun = "heart_hair_bun"
+single_hair_bun = "single_hair_bun"
+triple_bun = "triple_bun"
+
+"====TIED_HAIR====" = ""
+low_tied_long_hair = "low_tied_long_hair"
+multi_tied_hair = "multi_tied_hair"
+tied_hair = "tied_hair"
+half_updo = "half_updo"
+one_side_up = "one_side_up"
+two_side_up = "two_side_up"
+
+"====PONYTAILS====" = ""
+folded_ponytail = "folded_ponytail"
+front_ponytail = "front_ponytail"
+high_ponytail = "high_ponytail"
+ponytail = "ponytail"
+short_ponytail = "short_ponytail"
+side_ponytail = "side_ponytail"
+split_ponytail = "split_ponytail"
+
+"====TWINTAILS====" = ""
+low_twintails = "low_twintails"
+quad_tails = "quad_tails"
+quin_tails = "quin_tails"
+short_twintails = "short_twintails"
+tri_tails = "tri_tails"
+twintails = "twintails"
+uneven_twintails = "uneven_twintails"
+
+"====SPECIAL====" = ""
+afro = "afro"
+bantu_knots = "bantu_knots"
+beehive_hairdo = "beehive_hairdo"
+bow_shaped_hair = "bow_shaped_hair"
+crested_hair = "crested_hair"
+feixianji = "feixianji"
+flower_shaped_hair = "flower_shaped_hair"
+hair_rings = "hair_rings"
+huge_afro = "huge_afro"
+katsuyamamage = "katsuyamamage"
+liangbatou = "liangbatou"
+mizura = "mizura"
+nihongami = "nihongami"
+pompadour = "pompadour"
+quiff = "quiff"
+shouten_pegasus_mix_mori = "shouten_pegasus_mix_mori"
+shuangyaji = "shuangyaji"
+single_hair_ring = "single_hair_ring"
+star_shaped_hair = "star_shaped_hair"
+tall_hair = "tall_hair"
+twisted_hair = "twisted_hair"
+
+[front_of_the_head]
+"====BANGS====" = ""
+bangs = "bangs"
+arched_bangs = "arched_bangs"
+asymmetrical_bangs = "asymmetrical_bangs"
+bangs_pinned_back = "bangs_pinned_back"
+blunt_bangs = "blunt_bangs"
+braided_bangs = "braided_bangs"
+crossed_bangs = "crossed_bangs"
+choppy_bangs = "choppy_bangs"
+wispy_bangs = "wispy_bangs"
+diagonal_bangs = "diagonal_bangs"
+fanged_bangs = "fanged_bangs"
+short_bangs = "short_bangs"
+long_bangs = "long_bangs"
+swept_bangs = "swept_bangs"
+colored_bangs = "colored_bangs"
+parted_bangs = "parted_bangs"
+
+"====HAIR_OVER_EYES====" = ""
+hair_between_eyes = "hair_between_eyes"
+hair_over_one_eye = "hair_over_one_eye"
+hair_over_eyes = "hair_over_eyes"
+
+"====INTAKES====" = ""
+hair_intakes = "hair_intakes"
+single_hair_intake = "single_hair_intake"
+curtained_hair = "curtained_hair"
+widows_peak = "widows_peak"
+
+"====SIDELOCKS====" = ""
+sidelocks = "sidelocks"
+asymmetrical_sidelocks = "asymmetrical_sidelocks"
+drill_sidelocks = "drill_sidelocks"
+low_tied_sidelocks = "low_tied_sidelocks"
+sidelocks_tied_back = "sidelocks_tied_back"
+single_sidelock = "single_sidelock"
+
+[top_of_the_head]
+ahoge = "ahoge"
+heart_ahoge = "heart_ahoge"
+huge_ahoge = "huge_ahoge"
+antenna_hair = "antenna_hair"
+heart_antenna_hair = "heart_antenna_hair"
+comb_over = "comb_over"
+hair_pulled_back = "hair_pulled_back"
+hair_slicked_back = "hair_slicked_back"
+mohawk = "mohawk"
+oseledets = "oseledets"
+
+[back_of_the_head]
+lone_nape_hair = "lone_nape_hair"
+
+[misc_hair]
+asymmetrical_hair = "asymmetrical_hair"
+sidecut = "sidecut"
+blunt_ends = "blunt_ends"
+
+[fantasy]
+cloud_hair = "cloud_hair"
+chocolate_hair = "chocolate_hair"
+crystal_hair = "crystal_hair"
+energy_hair = "energy_hair"
+feather_hair = "feather_hair"
+fiery_hair = "fiery_hair"
+food_themed_hair = "food_themed_hair"
+glowing_hair = "glowing_hair"
+intestine_air = "intestine_hair"
+liquid_hair = "liquid_hair"
+mechanical_hair = "mechanical_hair"
+plant_hair = "plant_hair"
+prehensile_hair = "prehensile_hair"
+helicopter_hair = "helicopter_hair"
+tentacle_hair = "tentacle_hair"
+living_hair = "living_hair"
+snake_hair = "snake_hair"
+starry_hair = "starry_hair"
+
+[hairstyle_notes]
+type = "multiline"
+
+["FACIAL HAIR"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[beard]
+beard = "beard"
+goatee = "goatee"
+soul_patch = "soul_patch"
+stubble = "stubble"
+
+"====BEARD_SHAPE====" = ""
+chinstrap_beard = "chinstrap_beard"
+connected_beard = "connected_beard"
+full_beard = "full_beard"
+neckbeard = "neckbeard"
+
+"====BEARD_LENGTH_AND_VOLUME====" = ""
+beard_stubble = "beard_stubble"
+goatee_stubble = "goatee_stubble"
+sparse_stubble = "sparse_stubble"
+thick_beard = "thick_beard"
+beard_over_mouth = "beard_over_mouth"
+long_beard = "long_beard"
+very_long_beard = "very_long_beard"
+
+"====BEARD_STYLE====" = ""
+braided_beard = "braided_beard"
+tied_beard = "tied_beard"
+tentacle_beard = "tentacle_beard"
+
+"====BEARD_COLOR====" = ""
+white_beard = "white_beard"
+two-tone_beard = "two-tone_beard"
+streaked_beard = "streaked_beard"
+
+"====RARE_BEARD_DETAILS====" = ""
+mismatched_beard = "mismatched_beard"
+gradient_beard = "gradient_beard"
+
+[mustache]
+
+mustache = "mustache"
+
+"====MUSTACHE_LENGTH_AND_VOLUME====" = ""
+mustache_stubble = "mustache_stubble"
+pencil_mustache = "pencil_mustache"
+thick_mustache = "thick_mustache"
+long_mustache = "long_mustache"
+very_long_mustache = "very_long_mustache"
+
+"====MUSTACHE_STYLE====" = ""
+handlebar_mustache = "handlebar_mustache"
+horseshoe_mustache = "horseshoe_mustache"
+toothbrush_mustache = "toothbrush_mustache"
+fu_manchu = "fu_manchu_(mustache)"
+braided_mustache = "braided_mustache"
+
+[sideburns]
+
+sideburns = "sideburns"
+mutton_chops = "mutton_chops"
+
+"====SIDEBURNS_LENGTH====" = ""
+short_sideburns = "short_sideburns"
+medium_sideburns = "medium_sideburns"
+long_sideburns = "long_sideburns"
+sideburns_stubble = "sideburns_stubble"
+
+[facial_hair_notes]
+type = "multiline"

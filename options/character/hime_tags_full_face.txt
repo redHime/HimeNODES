@@ -1,0 +1,141 @@
+file_priority = 3
+
+["EYES_AREA"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[eyebrows]
+no_eyebrows = "no_eyebrows"
+short_eyebrows  = "short_eyebrows"
+thick_eyebrows  = "thick_eyebrows"
+huge_eyebrows  = "huge_eyebrows"
+long_eyebrows  = "long_eyebrows"
+unibrow = "unibrow"
+forked_eyebrows = "forked_eyebrows"
+curly_eyebrows = "curly_eyebrows"
+hikimayu = "hikimayu"
+eyebrow_cut = "eyebrow_cut"
+scar_across_eyebrow = "scar_across_eyebrow"
+
+[eyeslashes]
+eyelashes = "eyelashes"
+long_eyelashes = "long_eyelashes"
+thick_eyelashes = "thick_eyelashes"
+
+[eyeslashes_color]
+colored_eyelashes = "colored_eyelashes"
+white_eyelashes = "white_eyelashes"
+
+[around_eyes]
+bags_under_eyes = "bags_under_eyes"
+aegyo_sal = "aegyo_sal"
+bruised_eye = "bruised_eye"
+scar_across_eye = "scar_across_eye"
+mole_above_eye = "mole_above_eye"
+mole_under_eye = "mole_under_eye"
+mole_under_each_eye = "mole_under_each_eye"
+multiple_moles_under_one_eye = "multiple_moles_under_one_eye"
+
+[eyes_area__notes]
+type = "multiline"
+
+["EYES"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[eyes_shape]
+big_eyes = "big_eyes"
+jitome = "jitome"
+tareme = "tareme"
+tsurime = "tsurime"
+sanpaku = "sanpaku"
+
+[sclera]
+blue_sclera = "blue_sclera"
+black_sclera = "black_sclera"
+blank_eyes = "blank_eyes"
+bloodshot_eyes = "bloodshot_eyes"
+green_sclera = "green_sclera"
+orange_sclera = "orange_sclera"
+red_sclera = "red_sclera"
+yellow_sclera = "yellow_sclera"
+
+[eyes_color]
+aqua_eyes = "aqua_eyes"
+black_eyes = "black_eyes"
+blue_eyes = "blue_eyes"
+brown_eyes = "brown_eyes"
+green_eyes = "green_eyes"
+grey_eyes = "grey_eyes"
+orange_eyes = "orange_eyes"
+purple_eyes = "purple_eyes"
+pink_eyes = "pink_eyes"
+red_eyes = "red_eyes"
+white_eyes = "white_eyes"
+yellow_eyes = "yellow_eyes"
+
+[eyes_effects]
+heterochromia = "heterochromia"
+multicolored_eyes = "multicolored_eyes"
+gradient_eyes = "gradient_eyes"
+two_tone_eyes = "two_tone_eyes"
+rainbow_eyes = "rainbow_eyes"
+
+[eyes_notes]
+type = "multiline"
+label = "manually add the secondary color, use less strength for gradient_eyes"
+
+["FACE"]
+type = "group"
+frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
+clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
+
+[nose_shape]
+aquiline_nose = "aquiline_nose"
+dot_nose = "dot_nose"
+large_nose = "large_nose"
+long_nose = "long_nose"
+pointy_nose = "pointy_nose"
+animal_nose = "animal_nose"
+fake_nose = "fake_nose"
+clown_nose = "clown_nose"
+nose_shade = "nose_shade"
+
+[nose_color]
+blue_nose = "blue_nose"
+red_nose = "red_nose"
+pink_nose = "pink_nose"
+
+[lips]
+thick_lips = "thick_lips"
+"huge lips (parody risk)" = "huge lips"
+
+[chin]
+cleft_chin = "cleft_chin"
+double_chin = "double_chin"
+pointy_chin = "pointy_chin"
+comically_sharp_chin = "comically_sharp_chin"
+
+[face_scar]
+scar_on_face = "scar_on_face"
+scar_on_forehead = "scar_on_forehead"
+scar_on_nose = "scar_on_nose"
+scar_on_cheek = "scar_on_cheek"
+scar_on_mouth = "scar_on_mouth"
+scar_on_chin = "scar_on_chin"
+glasgow_smile = "glasgow_smile"
+
+[face_mole]
+mole_above_mouth = "mole_above_mouth"
+mole_beside_mouth = "mole_beside_mouth"
+mole_under_mouth = "mole_under_mouth"
+mole_under_nose = "mole_under_nose"
+mole_on_forehead = "mole_on_forehead"
+mole_on_cheek = "mole_on_cheek"
+mole_on_nose = "mole_on_nose"
+mole_on_ear = "mole_on_ear"
+
+[face_notes]
+type = "multiline"

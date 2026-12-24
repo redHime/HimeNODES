@@ -1,0 +1,153 @@
+# HimeNODES LIGHT grimoire, generated from the full grimoires.
+# Each group lists the full-version groups it replaces in "includes",
+# so the LIGHT composer can also read recipes made with the full nodes.
+file_priority = 5
+
+
+["POSITIONING"]
+type = "group"
+includes = ["PLACEMENT", "SPACING", "INTERACTION"]
+
+["on_surface"]
+"on_bed" = "on_bed"
+"on_chair" = "on_chair"
+"on_couch" = "on_couch"
+"on_desk" = "on_desk"
+"on_floor" = "on_floor"
+"on_ground" = "on_ground"
+"on_bench" = "on_bench"
+"on_throne" = "on_throne"
+"on_table" = "on_table"
+"on_stool" = "on_stool"
+"on_roof" = "on_roof"
+"on_stairs" = "on_stairs"
+"on_box" = "on_box"
+"on_pillow" = "on_pillow"
+"on_railing" = "on_railing"
+"on_swing" = "on_swing"
+"on_hammock" = "on_hammock"
+"on_windowsill" = "on_windowsill"
+"on_counter" = "on_counter"
+"on_branch" = "on_branch"
+"on_tree" = "on_tree"
+"on_rock" = "on_rock"
+"on_water" = "on_water"
+
+["against_surface"]
+"against_wall" = "against_wall"
+"against_glass" = "against_glass"
+"against_railing" = "against_railing"
+"against_tree" = "against_tree"
+"against_window" = "against_window"
+"against_fence" = "against_fence"
+"against_table" = "against_table"
+"against_door" = "against_door"
+"against_rock" = "against_rock"
+"against_mirror" = "against_mirror"
+"against_desk" = "against_desk"
+"against_locker" = "against_locker"
+"against_pillar" = "against_pillar"
+
+["standing_on"]
+"standing_on_bed" = "standing_on_bed"
+"standing_on_chair" = "standing_on_chair"
+"standing_on_desk" = "standing_on_desk"
+"standing_on_roof" = "standing_on_roof"
+"standing_on_object" = "standing_on_object"
+"standing_on_person" = "standing_on_person"
+"standing_on_weapon" = "standing_on_weapon"
+"standing_on_liquid" = "standing_on_liquid"
+
+["under_or_covered"]
+"under_covers" = "under_covers"
+"under_table" = "under_table"
+"under_tree" = "under_tree"
+"under_kotatsu" = "under_kotatsu"
+"under_umbrella" = "under_umbrella"
+"under_bridge" = "under_bridge"
+"under_bed" = "under_bed"
+
+["on_vehicle"]
+"on_boat" = "on_boat"
+"on_bus" = "on_bus"
+"on_car" = "on_car"
+"on_motorcycle" = "on_motorcycle"
+"on_train" = "on_train"
+"on_truck" = "on_truck"
+"on_van" = "on_van"
+
+["group_arrangement"]
+"lineup" = "lineup"
+"column_lineup" = "column_lineup"
+"grid_lineup" = "grid_lineup"
+"circle_formation" = "circle_formation"
+"group_pose" = "group_pose"
+"crowded" = "crowded"
+"surrounded" = "surrounded"
+"behind_another" = "behind_another"
+"hiding_behind_another" = "hiding_behind_another"
+
+["depth_spacing"]
+"blurry_foreground" = "blurry_foreground"
+"distance" = "distance"
+"distant" = "distant"
+
+["relative_position"]
+"ass_to_ass" = "ass-to-ass"
+"back_to_back" = "back-to-back"
+"belly_to_belly" = "belly-to-belly"
+"cheek_to_breast" = "cheek-to-breast"
+"cheek_to_cheek" = "cheek-to-cheek"
+"face_to_face" = "face-to-face"
+"forehead_to_forehead" = "forehead-to-forehead"
+"head_on_chest" = "head_on_chest"
+"heads_together" = "heads_together"
+"holding_hands" = "holding_hands"
+"leg_lock" = "leg_lock"
+"locked_arms" = "locked_arms"
+"over_the_knee" = "over_the_knee"
+"nipple_to_nipple" = "nipple-to-nipple"
+"noses_touching" = "noses_touching"
+"tail_lock" = "tail_lock"
+
+["on_another"]
+"leaning_on_person" = "leaning_on_person"
+"lying_on_person" = "lying_on_person"
+"lying_on_lap" = "lying_on_lap"
+"sitting_on_person" = "sitting_on_person"
+"sitting_on_head" = "sitting_on_head"
+"sitting_on_lap" = "sitting_on_lap"
+"sitting_on_shoulder" = "sitting_on_shoulder"
+"standing_on_shoulder" = "standing_on_shoulder"
+"on_lap" = "on_lap"
+"on_person" = "on_person"
+"on_head" = "on_head"
+"on_shoulder" = "on_shoulder"
+"on_animal" = "on_animal"
+"human_chair" = "human_chair"
+"straddling" = "straddling"
+"thigh_straddling" = "thigh_straddling"
+"upright_straddle" = "upright_straddle"
+
+["hugging"]
+"hug" = "hug"
+"hugging_object" = "hugging_object"
+"hugging_tail" = "hugging_tail"
+"wing_hug" = "wing_hug"
+"arm_hug" = "arm_hug"
+"hug_from_behind" = "hug_from_behind"
+"waist_hug" = "waist_hug"
+"group_hug" = "group_hug"
+
+["carrying"]
+"carrying" = "carrying"
+"carried_breast_rest" = "carried_breast_rest"
+"carrying_over_shoulder" = "carrying_over_shoulder"
+"carrying_under_arm" = "carrying_under_arm"
+"firemans_carry" = "fireman's_carry"
+"piggyback" = "piggyback"
+"princess_carry" = "princess_carry"
+"shoulder_carry" = "shoulder_carry"
+
+["positioning_notes"]
+type = "multiline"
