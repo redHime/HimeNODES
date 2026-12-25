@@ -41,7 +41,7 @@ type = "group"
 frame = ["PORTRAIT", "UPPER BODY", "COWBOY SHOT", "FEET OUT", "FULL BODY"]
 clothing = ["DRESSED", "UNDERWEAR", "NAKED"]
 
-[hair_lenght]
+[hair_length]
 very_short_hair = "very_short_hair"
 short_hair = "short_hair"
 medium_hair = "medium_hair"

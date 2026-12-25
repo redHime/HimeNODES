@@ -176,7 +176,7 @@ includes = ["HAIR COLOR", "HAIR STYLE"]
 "striped_hair" = "multicolored_hair, striped_hair"
 "two_tone_hair" = "multicolored_hair, two_tone_hair"
 
-["hair_lenght"]
+["hair_length"]
 "very_short_hair" = "very_short_hair"
 "short_hair" = "short_hair"
 "medium_hair" = "medium_hair"

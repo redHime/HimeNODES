@@ -97,7 +97,7 @@ tassel_earrings = "tassel_earrings"
 tooth_earrings = "tooth_earrings"
 yin_yang_earrings = "yin_yang_earrings"
 
-[head_accesory]
+[head_accessory]
 eyebrow_piercing = "eyebrow_piercing"
 anti_eyebrow_piercing = "anti_eyebrow_piercing"
 eyelid_piercing = "eyelid_piercing"

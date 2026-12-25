@@ -19,6 +19,13 @@ Three books, same magic. Take one, or take them all.
 
 The utility nodes (HimePOSITIVE, HimeNEGATIVE, HimeLATENT, HimeSLIDER, HimeSTRENGTH) are in every download. Each one also includes redHime as an example character, and example workflows.
 
+The character nodes in each version (click a picture to enlarge it; the explicit fields are covered in the pictures):
+
+<table>
+<tr><th>Full</th><th>Light</th><th>Super-light</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_full.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_full.png" width="270" alt="Full character nodes"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_light.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_light.png" width="270" alt="Light character nodes"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_superlight.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_superlight.png" width="270" alt="Super-light character nodes"></a></td></tr>
+</table>
+
 ## Installation
 
 1. Download a zip and extract it.
@@ -42,6 +49,10 @@ The nodes are in the `HimeNODES` category.
 3. Use a *loader* node to open a saved recipe.
 4. Use a *composer* node to choose which parts come from the loaded or the assembled recipe.
 5. Connect the result to HimePOSITIVE and HimeNEGATIVE.
+
+The prompt part of an example workflow, with HimeSTRENGTH, HimePOSITIVE and HimeNEGATIVE connected:
+
+<a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_prompt.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_prompt.png" width="600" alt="HimeSTRENGTH, HimePOSITIVE and HimeNEGATIVE connected"></a>
 
 ## Example workflows
 
@@ -79,6 +90,18 @@ These are standard starting values. If your model's page recommends others, use 
 | **HimeSLIDER** | *Because every LoRA deserves its own dial.* One node for each subfolder of `models/loras/slider/`. Any LoRA works. Strength 0 is skipped. Folders inside the subfolders are ignored. |
 | **HimeSTRENGTH** | *The enchanted scale of weighted whispers.* Ten text blocks, each with a strength. 1.00 adds plain text, 0 leaves the block out. `combine_same_strength` merges equal blocks: `(a, b:1.20)`. |
 
+<table>
+<tr><th>HimePOSITIVE ILLUSTRIOUS</th><th>HimeNEGATIVE</th><th>HimeSTRENGTH</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_positiveillustrious.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_positiveillustrious.png" width="270" alt="HimePOSITIVE ILLUSTRIOUS node"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_negative.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_negative.png" width="270" alt="HimeNEGATIVE node"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_strength.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_strength.png" width="270" alt="HimeSTRENGTH node"></a></td></tr>
+</table>
+
+<table>
+<tr><th>HimeLATENT</th><th>HimeSLIDER</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_latent.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_latent.png" width="400" alt="HimeLATENT node"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_slider.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_slider.png" width="400" alt="HimeSLIDER node"></a></td></tr>
+</table>
+
+The LoRA names in the HimeSLIDER picture are examples. No LoRA is included.
+
 ## Character and scene nodes
 
 | Node | What it does |
@@ -87,6 +110,36 @@ These are standard starting values. If your model's page recommends others, use 
 | **assemble** | *The recipe workshop.* Joins the connected groups into one recipe. The SAVE button writes it to `CHARACTERS/` or `SCENES/`. |
 | **loader** | *The index of recipes.* Loads a saved recipe. Subfolders work too. |
 | **composer** | *The melting pot that brings a character to life.* Takes each section from the loaded or the assembled recipe. |
+
+One tag node from each version:
+
+<table>
+<tr><th>Full: hair</th><th>Light: top</th><th>Super-light: subject</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_hair_full.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_hair_full.png" width="270" alt="HimeCHARACTER hair node"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_top_light.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_top_light.png" width="270" alt="HimeCHARACTER LIGHT top node"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_subject_superlight.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_subject_superlight.png" width="270" alt="HimeCHARACTER SUPERLIGHT subject node"></a></td></tr>
+</table>
+
+The nodes that build and combine the recipes:
+
+<table>
+<tr><th>Character assemble</th><th>Character composer</th><th>Scene composer</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_assemble.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_assemble.png" width="270" alt="HimeCHARACTER assemble node"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_composer.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_composer.png" width="270" alt="HimeCHARACTER composer node"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_scene_composer.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_scene_composer.png" width="270" alt="HimeSCENE composer node"></a></td></tr>
+</table>
+
+The scene nodes in each version:
+
+**Full**
+
+<a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_scene_full.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_scene_full.png" alt="Full scene nodes"></a>
+
+**Light**
+
+<a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_scene_light.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_scene_light.png" alt="Light scene nodes"></a>
+
+**Super-light**
+
+<a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_scene_superlight.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_scene_superlight.png" alt="Super-light scene nodes"></a>
+
+**Good to know**
 
 - Saving never overwrites a recipe. A repeated name gets `_(1)`, `_(2)` and so on.
 - To add a preview image to a character, put a PNG, JPG, JPEG or WEBP next to its recipe, with the same file name.

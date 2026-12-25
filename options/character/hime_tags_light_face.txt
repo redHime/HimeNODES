@@ -27,12 +27,12 @@ includes = ["EYES_AREA", "EYES"]
 "eyebrow_cut" = "eyebrow_cut"
 "scar_across_eyebrow" = "scar_across_eyebrow"
 
-["eyeslashes"]
+["eyelashes"]
 "eyelashes" = "eyelashes"
 "long_eyelashes" = "long_eyelashes"
 "thick_eyelashes" = "thick_eyelashes"
 
-["eyeslashes_color"]
+["eyelashes_color"]
 "colored_eyelashes" = "colored_eyelashes"
 "white_eyelashes" = "white_eyelashes"
 
@@ -286,7 +286,7 @@ includes = ["MAKE_UP", "FACE_JEWELRY", "NAILS"]
 "tooth_earrings" = "tooth_earrings"
 "yin_yang_earrings" = "yin_yang_earrings"
 
-["head_accesory"]
+["head_accessory"]
 "eyebrow_piercing" = "eyebrow_piercing"
 "anti_eyebrow_piercing" = "anti_eyebrow_piercing"
 "eyelid_piercing" = "eyelid_piercing"

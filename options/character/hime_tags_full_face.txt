@@ -18,12 +18,12 @@ hikimayu = "hikimayu"
 eyebrow_cut = "eyebrow_cut"
 scar_across_eyebrow = "scar_across_eyebrow"
 
-[eyeslashes]
+[eyelashes]
 eyelashes = "eyelashes"
 long_eyelashes = "long_eyelashes"
 thick_eyelashes = "thick_eyelashes"
 
-[eyeslashes_color]
+[eyelashes_color]
 colored_eyelashes = "colored_eyelashes"
 white_eyelashes = "white_eyelashes"
 
@@ -37,7 +37,7 @@ mole_under_eye = "mole_under_eye"
 mole_under_each_eye = "mole_under_each_eye"
 multiple_moles_under_one_eye = "multiple_moles_under_one_eye"
 
-[eyes_area__notes]
+[eyes_area_notes]
 type = "multiline"
 
 ["EYES"]

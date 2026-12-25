@@ -296,11 +296,11 @@
      "link": null
     },
     {
-     "localized_name": "hair_lenght",
-     "name": "hair_lenght",
+     "localized_name": "hair_length",
+     "name": "hair_length",
      "type": "COMBO",
      "widget": {
-      "name": "hair_lenght"
+      "name": "hair_length"
      },
      "link": null
     },
@@ -457,7 +457,7 @@
      "hair_effects": "none",
      "secondary_hair_color_and_notes": "",
      "HAIR STYLE": "",
-     "hair_lenght": "long_hair",
+     "hair_length": "long_hair",
      "hair_textures": "none",
      "hairstyles": "hime_cut",
      "front_of_the_head": "none",
@@ -502,7 +502,7 @@
     "hair_effects": "none",
     "secondary_hair_color_and_notes": "",
     "HAIR STYLE": "",
-    "hair_lenght": "long_hair",
+    "hair_length": "long_hair",
     "hair_textures": "none",
     "hairstyles": "hime_cut",
     "front_of_the_head": "none",
@@ -563,20 +563,20 @@
      "link": null
     },
     {
-     "localized_name": "eyeslashes",
-     "name": "eyeslashes",
+     "localized_name": "eyelashes",
+     "name": "eyelashes",
      "type": "COMBO",
      "widget": {
-      "name": "eyeslashes"
+      "name": "eyelashes"
      },
      "link": null
     },
     {
-     "localized_name": "eyeslashes_color",
-     "name": "eyeslashes_color",
+     "localized_name": "eyelashes_color",
+     "name": "eyelashes_color",
      "type": "COMBO",
      "widget": {
-      "name": "eyeslashes_color"
+      "name": "eyelashes_color"
      },
      "link": null
     },
@@ -590,11 +590,11 @@
      "link": null
     },
     {
-     "localized_name": "eyes_area__notes",
-     "name": "eyes_area__notes",
+     "localized_name": "eyes_area_notes",
+     "name": "eyes_area_notes",
      "type": "STRING",
      "widget": {
-      "name": "eyes_area__notes"
+      "name": "eyes_area_notes"
      },
      "link": null
     },
@@ -757,10 +757,10 @@
      "tidy_tags": "yes",
      "EYES_AREA": "",
      "eyebrows": "none",
-     "eyeslashes": "thick_eyelashes",
-     "eyeslashes_color": "none",
+     "eyelashes": "thick_eyelashes",
+     "eyelashes_color": "none",
      "around_eyes": "none",
-     "eyes_area__notes": "",
+     "eyes_area_notes": "",
      "EYES": "",
      "eyes_shape": "none",
      "sclera": "none",
@@ -804,10 +804,10 @@
     "tidy_tags": "yes",
     "EYES_AREA": "",
     "eyebrows": "none",
-    "eyeslashes": "thick_eyelashes",
-    "eyeslashes_color": "none",
+    "eyelashes": "thick_eyelashes",
+    "eyelashes_color": "none",
     "around_eyes": "none",
-    "eyes_area__notes": "",
+    "eyes_area_notes": "",
     "EYES": "",
     "eyes_shape": "none",
     "sclera": "none",
@@ -932,11 +932,11 @@
      "link": null
     },
     {
-     "localized_name": "head_accesory",
-     "name": "head_accesory",
+     "localized_name": "head_accessory",
+     "name": "head_accessory",
      "type": "COMBO",
      "widget": {
-      "name": "head_accesory"
+      "name": "head_accessory"
      },
      "link": null
     },
@@ -1025,7 +1025,7 @@
      "FACE_JEWELRY": "",
      "earring_type": "none",
      "earring_design": "crescent_earrings",
-     "head_accesory": "none",
+     "head_accessory": "none",
      "face_jewelry_notes": "",
      "NAILS": "",
      "fingernails": "long_fingernails",
@@ -1062,7 +1062,7 @@
     "FACE_JEWELRY": "",
     "earring_type": "none",
     "earring_design": "crescent_earrings",
-    "head_accesory": "none",
+    "head_accessory": "none",
     "face_jewelry_notes": "",
     "NAILS": "",
     "fingernails": "long_fingernails",
