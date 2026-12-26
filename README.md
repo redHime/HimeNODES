@@ -26,6 +26,12 @@ The character nodes in each version (click a picture to enlarge it; the explicit
 <tr><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_full.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_full.png" width="270" alt="Full character nodes"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_light.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_light.png" width="270" alt="Light character nodes"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_superlight.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/group_character_superlight.png" width="270" alt="Super-light character nodes"></a></td></tr>
 </table>
 
+## ✨ HimeGRIMOIRE: write your own nodes ✨
+
+**Every tag node is a plain text file. Write a page, and the book grows a new spell.**
+
+The character and scene nodes are not written in code. HimeNODES reads the `.txt` and `.toml` files in `options/` and builds the nodes from them when ComfyUI starts. Edit a file to change its node, add a file to get a new node, delete a file to remove one. No Python needed. [See how it works](#the-himegrimoire-system).
+
 ## Installation
 
 1. Download a zip and extract it.
@@ -149,9 +155,75 @@ The scene nodes in each version:
 - Light and super-light recipes are interchangeable, and both composers can read recipes made with the full nodes.
 - In the light clothing nodes, each colour, pattern or material makes its own tag: shirt + red + plaid gives `red_shirt, plaid_shirt`. Not every tag made this way is an official Danbooru tag.
 
-## Custom tag files (grimoires)
+## The HimeGRIMOIRE system
 
-Every `.txt` or `.toml` file in `options/` uses TOML syntax (plain text with `name = "value"` lines). Restart ComfyUI after any change to these files, or to the folders and LoRAs in `models/loras/slider/`. Saved recipes don't need a restart.
+A *grimoire* is a text file that describes one node: its groups, its dropdowns, its text boxes, and the tags they write in the prompt. You can edit it with any text editor, such as Notepad.
+
+### Your first grimoire
+
+1. Create a text file in `options/scene/` and call it `hime_tags_full_magic.txt`.
+2. Paste the text on the left, and save.
+3. Restart ComfyUI and refresh the browser page. The node on the right is in `HimeNODES/scene`.
+
+<table>
+<tr><th>The file</th><th>The node</th></tr>
+<tr><td valign="top">
+
+```toml
+["MAGIC"]
+type = "group"
+
+[spell]
+fireball = "fire, casting_spell"
+lightning = "lightning, electricity"
+magic_circle = "magic_circle, glowing"
+
+[magic_tool]
+wand = "holding_wand"
+staff = "holding_staff"
+old_book = "holding_book, open_book"
+
+[familiar]
+"====CATS====" = ""
+black_cat = "black_cat"
+white_cat = "white_cat"
+"====BIRDS====" = ""
+owl = "owl"
+crow = "crow"
+
+[magic_notes]
+type = "multiline"
+```
+
+</td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/grimoire_example.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/grimoire_example.png" width="352" alt="The HimeSCENE magic node made by the example file"></a></td></tr>
+</table>
+
+Choose `fireball`, `old_book` and `owl`, and the node writes `fire, casting_spell, holding_book, open_book, owl`.
+
+The scene *assemble* and *composer* nodes get a `magic` section automatically, so your new tags are saved in recipes like all the others. Connect the composer's `magic` output to the `extra` field of HimePOSITIVE ILLUSTRIOUS, ANIMA or KREA 2, or add `magic` to a [prompt order file](#prompt-order).
+
+### Edit, add, delete
+
+| You want to | What to do |
+|---|---|
+| Add a tag | Write a new line in a dropdown: `name_in_the_list = "tag_one, tag_two"` |
+| Rename a choice or change its tags | Edit that line. The left side is what you see, the right side is what goes in the prompt. |
+| Add a dropdown | Write a new `[name]` line, with its choices below it. |
+| Add a text box | Write a new `[name]` line, with `type = "multiline"` below it. |
+| Make a new node | Add a new file. |
+| Remove a tag, a dropdown or a node | Delete the line, the `[name]` part or the file. |
+
+Restart ComfyUI after any change to these files, or to the folders and LoRAs in `models/loras/slider/`. Saved recipes don't need a restart.
+
+Good to know:
+
+- `.txt` and `.toml` files work the same way. Both use TOML, a simple format made of `[titles]` and `name = "value"` lines.
+- If a name has spaces or symbols, put it in quotes: `"old book" = "holding_book"`.
+- Each `[name]` can appear only once in a file.
+- If a file has a mistake, only that file is skipped, and the ComfyUI console says why.
+- If you rename or delete a choice, a dropdown or a node, check the workflows that already use it.
+- Keep a copy of the files you edit: an update replaces the ones that have the same name, and brings back the ones you deleted. Files you added stay.
+- If you use only Light or Super-light, write `light` or `superlight` instead of `full` in the file name.
 
 ### File names
 
@@ -166,24 +238,15 @@ Every `.txt` or `.toml` file in `options/` uses TOML syntax (plain text with `na
 
 The version is the word before the next `_`. You can invent new ones: each version gets its own assemble and composer nodes. A file without a version (`hime_tags_body.txt`) counts as full.
 
-### Tags
+### Parts of a file
 
-```toml
-file_priority = 1
-
-["GENERAL"]
-type = "group"
-
-[weather]
-sunny = "sunny"
-rainy = "rain"
-
-[notes]
-type = "multiline"
-```
-
-- `type = "group"` starts a group. A table without a type is a dropdown. `multiline` is a text box.
-- `"====TITLE====" = ""` adds a title inside a dropdown. It produces no tag.
+| Part | What it makes |
+|---|---|
+| `file_priority = 1` | Optional, on the first line. Lower numbers come first in the assemble and composer nodes. |
+| `["NAME"]` with `type = "group"` | A group title. Every file needs at least one, before its dropdowns. In character nodes, each group has its own output. |
+| `[name]` without a type | A dropdown. |
+| `[name]` with `type = "multiline"` | A text box for free text. |
+| `"====TITLE====" = ""` | A title inside a dropdown. It writes no tag. |
 
 ### Composer rules (inside a group)
 
