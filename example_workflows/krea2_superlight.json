@@ -1,8 +1,8 @@
 {
  "id": "f5399ca0-19b0-41a2-9c8d-4769e14a4689",
  "revision": 0,
- "last_node_id": 36,
- "last_link_id": 51,
+ "last_node_id": 38,
+ "last_link_id": 53,
  "nodes": [
   {
    "id": 1,
@@ -1127,7 +1127,8 @@
      "name": "loaded_character",
      "type": "STRING",
      "links": [
-      17
+      17,
+      52
      ]
     },
     {
@@ -2361,7 +2362,8 @@
      "name": "loaded_scene",
      "type": "STRING",
      "links": [
-      28
+      28,
+      53
      ]
     }
    ],
@@ -2381,7 +2383,7 @@
    "id": 21,
    "type": "HimeSCENEcomposerSUPERLIGHT",
    "pos": [
-    1850,
+    2200,
     870
    ],
    "size": [
@@ -2790,7 +2792,7 @@
    "id": 26,
    "type": "HimeSTRENGTH",
    "pos": [
-    2450,
+    2800,
     130
    ],
    "size": [
@@ -3243,7 +3245,7 @@
    "id": 27,
    "type": "HimeSTRENGTH",
    "pos": [
-    2450,
+    2800,
     1320
    ],
    "size": [
@@ -3696,7 +3698,7 @@
    "id": 28,
    "type": "CLIPTextEncode",
    "pos": [
-    2900,
+    3250,
     130
    ],
    "size": [
@@ -3750,7 +3752,7 @@
    "id": 29,
    "type": "ConditioningZeroOut",
    "pos": [
-    2900,
+    3250,
     300
    ],
    "size": [
@@ -3788,7 +3790,7 @@
    "id": 30,
    "type": "HimePOSITIVEkrea_2",
    "pos": [
-    2900,
+    3250,
     410
    ],
    "size": [
@@ -4116,7 +4118,7 @@
    "id": 31,
    "type": "LoadImage",
    "pos": [
-    3600,
+    3950,
     130
    ],
    "size": [
@@ -4180,7 +4182,7 @@
    "id": 32,
    "type": "HimeLATENT",
    "pos": [
-    4050,
+    4400,
     130
    ],
    "size": [
@@ -4303,7 +4305,7 @@
    "id": 33,
    "type": "Note",
    "pos": [
-    4050,
+    4400,
     430
    ],
    "size": [
@@ -4329,7 +4331,7 @@
    "id": 34,
    "type": "VAEDecode",
    "pos": [
-    3600,
+    3950,
     1020
    ],
    "size": [
@@ -4373,7 +4375,7 @@
    "id": 35,
    "type": "KSampler",
    "pos": [
-    3600,
+    3950,
     1150
    ],
    "size": [
@@ -4501,7 +4503,7 @@
    "id": 36,
    "type": "SaveImage",
    "pos": [
-    3950,
+    4300,
     1020
    ],
    "size": [
@@ -4545,6 +4547,82 @@
    },
    "color": "#223",
    "bgcolor": "#335"
+  },
+  {
+   "id": 37,
+   "type": "PreviewAny",
+   "pos": [
+    1500,
+    2600
+   ],
+   "size": [
+    300,
+    750
+   ],
+   "flags": {},
+   "order": 36,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 52
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
+  },
+  {
+   "id": 38,
+   "type": "PreviewAny",
+   "pos": [
+    1850,
+    870
+   ],
+   "size": [
+    300,
+    420
+   ],
+   "flags": {},
+   "order": 37,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 53
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#232",
+   "bgcolor": "#353"
   }
  ],
  "links": [
@@ -4955,6 +5033,22 @@
    36,
    0,
    "IMAGE"
+  ],
+  [
+   52,
+   8,
+   0,
+   37,
+   0,
+   "STRING"
+  ],
+  [
+   53,
+   20,
+   0,
+   38,
+   0,
+   "STRING"
   ]
  ],
  "groups": [
@@ -4976,7 +5070,7 @@
    "bounding": [
     0,
     600,
-    2250,
+    2600,
     910
    ],
    "color": "#8A8",
@@ -4989,7 +5083,7 @@
     0,
     1610,
     2250,
-    1560
+    1790
    ],
    "color": "#3f789e",
    "flags": {}
@@ -4998,7 +5092,7 @@
    "id": 4,
    "title": "PROMPT",
    "bounding": [
-    2350,
+    2700,
     0,
     1050,
     2530
@@ -5010,7 +5104,7 @@
    "id": 5,
    "title": "LOAD IMAGE and LATENT",
    "bounding": [
-    3500,
+    3850,
     0,
     1050,
     790
@@ -5022,7 +5116,7 @@
    "id": 6,
    "title": "GENERATION",
    "bounding": [
-    3500,
+    3850,
     890,
     1050,
     1300

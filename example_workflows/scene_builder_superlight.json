@@ -1,8 +1,8 @@
 {
  "id": "36c72d5b-36ca-4206-a58c-d1e07a655d30",
  "revision": 0,
- "last_node_id": 13,
- "last_link_id": 18,
+ "last_node_id": 14,
+ "last_link_id": 19,
  "nodes": [
   {
    "id": 1,
@@ -914,7 +914,8 @@
      "name": "loaded_scene",
      "type": "STRING",
      "links": [
-      10
+      10,
+      19
      ]
     }
    ],
@@ -934,7 +935,7 @@
    "id": 11,
    "type": "HimeSCENEcomposerSUPERLIGHT",
    "pos": [
-    1850,
+    2200,
     270
    ],
    "size": [
@@ -1141,7 +1142,7 @@
    "id": 12,
    "type": "Note",
    "pos": [
-    2450,
+    2800,
     130
    ],
    "size": [
@@ -1167,7 +1168,7 @@
    "id": 13,
    "type": "HimeSTRENGTH",
    "pos": [
-    2800,
+    3150,
     130
    ],
    "size": [
@@ -1611,6 +1612,44 @@
     "enable_10": false,
     "strength_10": 1
    }
+  },
+  {
+   "id": 14,
+   "type": "PreviewAny",
+   "pos": [
+    1850,
+    270
+   ],
+   "size": [
+    300,
+    420
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 19
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#232",
+   "bgcolor": "#353"
   }
  ],
  "links": [
@@ -1757,6 +1796,14 @@
    13,
    23,
    "STRING"
+  ],
+  [
+   19,
+   10,
+   0,
+   14,
+   0,
+   "STRING"
   ]
  ],
  "groups": [
@@ -1766,7 +1813,7 @@
    "bounding": [
     0,
     0,
-    2250,
+    2600,
     910
    ],
    "color": "#8A8",
@@ -1776,7 +1823,7 @@
    "id": 2,
    "title": "HOW TO USE",
    "bounding": [
-    2350,
+    2700,
     0,
     850,
     1340

@@ -1,8 +1,8 @@
 {
  "id": "7e9799d3-4c54-4be2-b483-72935b99068b",
  "revision": 0,
- "last_node_id": 34,
- "last_link_id": 52,
+ "last_node_id": 36,
+ "last_link_id": 54,
  "nodes": [
   {
    "id": 1,
@@ -2471,7 +2471,8 @@
      "name": "loaded_character",
      "type": "STRING",
      "links": [
-      17
+      17,
+      53
      ]
     },
     {
@@ -5049,7 +5050,8 @@
      "name": "loaded_scene",
      "type": "STRING",
      "links": [
-      28
+      28,
+      54
      ]
     }
    ],
@@ -5069,7 +5071,7 @@
    "id": 21,
    "type": "HimeSCENEcomposerLIGHT",
    "pos": [
-    3250,
+    3600,
     800
    ],
    "size": [
@@ -5367,7 +5369,7 @@
    "id": 24,
    "type": "HimeSTRENGTH",
    "pos": [
-    3850,
+    4200,
     130
    ],
    "size": [
@@ -5820,7 +5822,7 @@
    "id": 25,
    "type": "CLIPTextEncode",
    "pos": [
-    4300,
+    4650,
     130
    ],
    "size": [
@@ -5873,7 +5875,7 @@
    "id": 26,
    "type": "HimePOSITIVEillustrious",
    "pos": [
-    4300,
+    4650,
     300
    ],
    "size": [
@@ -6227,7 +6229,7 @@
    "id": 27,
    "type": "CLIPTextEncode",
    "pos": [
-    4750,
+    5100,
     130
    ],
    "size": [
@@ -6280,7 +6282,7 @@
    "id": 28,
    "type": "HimeNEGATIVE",
    "pos": [
-    4750,
+    5100,
     300
    ],
    "size": [
@@ -6453,7 +6455,7 @@
    "id": 29,
    "type": "LoadImage",
    "pos": [
-    5450,
+    5800,
     130
    ],
    "size": [
@@ -6517,7 +6519,7 @@
    "id": 30,
    "type": "HimeLATENT",
    "pos": [
-    5900,
+    6250,
     130
    ],
    "size": [
@@ -6640,7 +6642,7 @@
    "id": 31,
    "type": "Note",
    "pos": [
-    5900,
+    6250,
     430
    ],
    "size": [
@@ -6666,7 +6668,7 @@
    "id": 32,
    "type": "VAEDecode",
    "pos": [
-    5450,
+    5800,
     1020
    ],
    "size": [
@@ -6710,7 +6712,7 @@
    "id": 33,
    "type": "KSampler",
    "pos": [
-    5450,
+    5800,
     1150
    ],
    "size": [
@@ -6838,7 +6840,7 @@
    "id": 34,
    "type": "SaveImage",
    "pos": [
-    5800,
+    6150,
     1020
    ],
    "size": [
@@ -6882,6 +6884,82 @@
    },
    "color": "#223",
    "bgcolor": "#335"
+  },
+  {
+   "id": 35,
+   "type": "PreviewAny",
+   "pos": [
+    1500,
+    2860
+   ],
+   "size": [
+    300,
+    800
+   ],
+   "flags": {},
+   "order": 34,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 53
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
+  },
+  {
+   "id": 36,
+   "type": "PreviewAny",
+   "pos": [
+    3250,
+    800
+   ],
+   "size": [
+    300,
+    670
+   ],
+   "flags": {},
+   "order": 35,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 54
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#232",
+   "bgcolor": "#353"
   }
  ],
  "links": [
@@ -7300,6 +7378,22 @@
    34,
    0,
    "IMAGE"
+  ],
+  [
+   53,
+   8,
+   0,
+   35,
+   0,
+   "STRING"
+  ],
+  [
+   54,
+   20,
+   0,
+   36,
+   0,
+   "STRING"
   ]
  ],
  "groups": [
@@ -7321,7 +7415,7 @@
    "bounding": [
     0,
     530,
-    3650,
+    4000,
     1040
    ],
    "color": "#8A8",
@@ -7343,7 +7437,7 @@
    "id": 4,
    "title": "PROMPT",
    "bounding": [
-    3750,
+    4100,
     0,
     1500,
     1630
@@ -7355,7 +7449,7 @@
    "id": 5,
    "title": "LOAD IMAGE and LATENT",
    "bounding": [
-    5350,
+    5700,
     0,
     1050,
     790
@@ -7367,7 +7461,7 @@
    "id": 6,
    "title": "GENERATION",
    "bounding": [
-    5350,
+    5700,
     890,
     1050,
     830

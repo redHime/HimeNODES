@@ -1,8 +1,8 @@
 {
  "id": "d26cf7b3-3602-4f8b-a8dc-6159c74f142d",
  "revision": 0,
- "last_node_id": 11,
- "last_link_id": 18,
+ "last_node_id": 12,
+ "last_link_id": 19,
  "nodes": [
   {
    "id": 1,
@@ -1127,7 +1127,8 @@
      "name": "loaded_character",
      "type": "STRING",
      "links": [
-      17
+      17,
+      19
      ]
     },
     {
@@ -1474,6 +1475,44 @@
    },
    "color": "#432",
    "bgcolor": "#653"
+  },
+  {
+   "id": 12,
+   "type": "PreviewAny",
+   "pos": [
+    1500,
+    990
+   ],
+   "size": [
+    300,
+    750
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 19
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#2a363b",
+   "bgcolor": "#3f5159"
   }
  ],
  "links": [
@@ -1620,6 +1659,14 @@
    9,
    0,
    "IMAGE"
+  ],
+  [
+   19,
+   8,
+   0,
+   12,
+   0,
+   "STRING"
   ]
  ],
  "groups": [
@@ -1630,7 +1677,7 @@
     0,
     0,
     2250,
-    1560
+    1790
    ],
    "color": "#3f789e",
    "flags": {}

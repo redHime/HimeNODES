@@ -32,6 +32,10 @@ A set of small nodes to set the strength of each part of the prompt, manage your
 
 `3d render` and `holding_book, library` are still written there, but switched off, so they are not in the prompt. Switch them on when you want them back.
 
+---
+
+# 🔮 EXPLANATION OF NODES 🔮
+
 ## HimeCHARACTER and HimeSCENE nodes
 
 Both families work in the same way, in four steps. HimeCHARACTER describes who is in the picture. HimeSCENE describes everything around them.
@@ -93,13 +97,15 @@ moonlight, lantern
 ### 3. loader: open a saved recipe
 
 <table>
-<tr><td valign="top" width="270"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_loader.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_loader.png" width="250" alt="HimeCHARACTER loader node with the preview of the example character"></a></td><td valign="top">
+<tr><td valign="top" width="270"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_loader.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/node_character_loader.png" width="250" alt="HimeCHARACTER loader node with the picture and the full text of the example character"></a></td><td valign="top">
 
 Choose a recipe from the list, and it's ready to use. Subfolders work too, so you can sort your recipes.
 
 The character loader can also show a picture. Put a PNG, JPG, JPEG or WEBP next to the recipe, with the same file name, and connect `character_preview` to a Preview Image node.
 
-**Goes out:** the recipe, for the *composer*, and the picture (characters only).
+To read the full recipe, connect `loaded_character` (or `loaded_scene`) to **Preview as Text**, a node already included in ComfyUI. The text appears when you press Run. The example workflows are already connected this way.
+
+**Goes out:** the recipe, for the *composer* and the text preview, and the picture (characters only).
 
 **Try it:** every download includes the example character redHime.
 
@@ -138,46 +144,56 @@ A *grimoire* is a text file that describes one node: its groups, its dropdowns, 
 
 ### Your first grimoire
 
-1. Create a text file in `options/scene/` and call it `hime_tags_full_magic.txt`.
+Let's make a small version of the hair node.
+
+1. Create a text file in `options/character/` and call it `hime_tags_mine_hair.txt`.
 2. Paste the text on the left, and save.
-3. Restart ComfyUI and refresh the browser page. The node on the right is in `HimeNODES/scene`.
+3. Restart ComfyUI and refresh the browser page. The node on the right is in `HimeNODES/character mine`.
 
 <table>
 <tr><th>The file</th><th>The node</th></tr>
 <tr><td valign="top">
 
 ```toml
-["MAGIC"]
+["HAIR"]
 type = "group"
 
-[spell]
-fireball = "fire, casting_spell"
-lightning = "lightning, electricity"
-magic_circle = "magic_circle, glowing"
+[hair_color]
+black_hair = "black_hair"
+blonde_hair = "blonde_hair"
+red_hair = "red_hair"
 
-[magic_tool]
-wand = "holding_wand"
-staff = "holding_staff"
-old_book = "holding_book, open_book"
+[hair_length]
+short_hair = "short_hair"
+long_hair = "long_hair"
 
-[familiar]
-"====CATS====" = ""
-black_cat = "black_cat"
-white_cat = "white_cat"
-"====BIRDS====" = ""
-owl = "owl"
-crow = "crow"
+[hairstyles]
+"====LOOSE====" = ""
+bob_cut = "bob_cut"
+hime_cut = "hime_cut"
+"====TIED====" = ""
+ponytail = "ponytail"
+twintails = "twintails"
 
-[magic_notes]
+[hair_notes]
 type = "multiline"
 ```
 
-</td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/grimoire_example.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/grimoire_example.png" width="352" alt="The HimeSCENE magic node made by the example file"></a></td></tr>
+</td><td valign="top"><a href="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/grimoire_example.png"><img src="https://raw.githubusercontent.com/redHime/HimeNODES/main/screenshots/grimoire_example.png" width="352" alt="The HimeCHARACTER MINE hair node made by the example file"></a></td></tr>
 </table>
 
-Choose `fireball`, `old_book` and `owl`, and the node writes `fire, casting_spell, holding_book, open_book, owl`.
+Each part of the file is a part of the node:
 
-The scene *assemble* and *composer* nodes get a `magic` section automatically, so your new tags are saved in recipes like all the others. Connect the composer's `magic` output to the `extra` field of HimePOSITIVE ILLUSTRIOUS, ANIMA or KREA 2, or add `magic` to a [prompt order file](#prompt-order).
+- `["HAIR"]` is the title of the group, and the name of its output.
+- `[hair_color]`, `[hair_length]` and `[hairstyles]` are the dropdowns, with their choices below.
+- `"====LOOSE===="` and `"====TIED===="` are titles inside the dropdown.
+- `[hair_notes]` is the text box.
+
+Choose `red_hair`, `long_hair` and `ponytail`, and the node writes `red_hair, long_hair, ponytail`.
+
+The word `mine` in the file name keeps your node separate from the original ones. It also gives you a HimeCHARACTER MINE *assemble* and *composer*, so you can save your recipes. To add more nodes to your version, add more files, such as `hime_tags_mine_face.txt`.
+
+HimeSCENE works the same way, in `options/scene/`. If you add a new topic there, connect its composer output to the `extra` field of HimePOSITIVE ILLUSTRIOUS, ANIMA or KREA 2, or add it to a [prompt order file](#prompt-order).
 
 ### Edit, add, delete
 
@@ -200,7 +216,7 @@ Good to know:
 - If a file has a mistake, only that file is skipped, and the ComfyUI console says why.
 - If you rename or delete a choice, a dropdown or a node, check the workflows that already use it.
 - Keep a copy of the files you edit: an update replaces the ones that have the same name, and brings back the ones you deleted. Files you added stay.
-- If you use only Light or Super-light, write `light` or `superlight` instead of `full` in the file name.
+- To add a node to a version you already use, write `full`, `light` or `superlight` instead of `mine` in the file name.
 
 ### File names
 
@@ -394,6 +410,10 @@ To change the list of sizes, edit `options/hime_latent_resolution.txt`.
 </td></tr>
 </table>
 
+---
+
+# 📜 DOWNLOAD AND INSTALLATION 📜
+
 ## Which version to choose
 
 The utility nodes are the same in every version. What changes is how detailed the HimeCHARACTER and HimeSCENE nodes are.
@@ -486,9 +506,11 @@ These are standard starting values. If your model's page recommends others, use 
 | HimeSLIDER does not appear | Put at least one LoRA in a subfolder of `models/loras/slider/`, then restart. |
 | SAVE says there is nothing to save | Run the workflow once, then press SAVE again. |
 
-## Questions and feedback
+## Feedback, community and support
 
-Found a bug, or have an idea? [Open an issue](https://github.com/redHime/HimeNODES/issues). Feedback is very welcome.
+- **Found a bug, or have an idea?** [Open an issue](https://github.com/redHime/HimeNODES/issues). Feedback is very welcome.
+- **[Join the HimeWORLD](https://discord.gg/CJvH7Bqyqh)** on Discord: AI generation + human creation.
+- **If you like my work,** you can [treat me to a tiramisu on Ko-fi](https://ko-fi.com/redhime_ai). 🍰
 
 ## License
 
